@@ -1,0 +1,166 @@
+[
+  {
+    "id": "kampanyalar",
+    "label": "Kampanyalar",
+    "banners": [
+      {
+        "id": "b1",
+        "title": "Evini Yenileyenlere",
+        "highlight": "Gece Fırsatları! 🕰️",
+        "buttonText": "ALIŞVERİŞE BAŞLA",
+        "to": "/kampanya/gece-firsatlari",
+        "artTitle": "GECEYE ÖZEL İNDİRİM",
+        "artSubtitle": "22.00 – 08.00 saatleri arasında",
+        "image": {
+          "name": "banner-b1",
+          "icon": "🌙",
+          "background": "linear-gradient(135deg, #0b1445, #27408f)"
+        }
+      },
+      {
+        "id": "b2",
+        "title": "Yeni Yıla Hazırlık",
+        "highlight": "Kış Sıcaklığı Evinde ⚡️",
+        "buttonText": "HEMEN İNCELE",
+        "to": "/kampanya/yil-sonu",
+        "artTitle": "YIL SONU ŞENLİĞİ",
+        "artSubtitle": "Seçili ürünlerde geçerli",
+        "image": {
+          "name": "banner-b2",
+          "icon": "🎄",
+          "background": "linear-gradient(135deg, #0f4d3a, #2f8f6b)"
+        }
+      },
+      {
+        "id": "b3",
+        "title": "Ustanın Tercihi",
+        "highlight": "El Aletlerinde Fırsat",
+        "buttonText": "HEMEN KEŞFET",
+        "to": "/kampanya/el-aletleri",
+        "artTitle": "TAMİR ZAMANI",
+        "artSubtitle": "Setlerde avantajlı fiyatlar",
+        "image": {
+          "name": "banner-b3",
+          "icon": "🧰",
+          "background": "linear-gradient(135deg, #c2410c, #fb8b3c)"
+        }
+      },
+      {
+        "id": "b4",
+        "title": "Tatlı Uykular",
+        "highlight": "Yatak Odası Günleri",
+        "buttonText": "ÜRÜNLERİ GÖR",
+        "to": "/kampanya/yatak-odasi",
+        "artTitle": "RAHAT BİR UYKU",
+        "artSubtitle": "Yatak, baza ve tekstil",
+        "image": {
+          "name": "banner-b4",
+          "icon": "🛏️",
+          "background": "linear-gradient(135deg, #5b2a6e, #a35bb5)"
+        }
+      },
+      {
+        "id": "b5",
+        "title": "Hediye Arayanlara",
+        "highlight": "En Güzel Seçenekler 🎁",
+        "buttonText": "HEDİYENİ SEÇ",
+        "to": "/kampanya/hediye",
+        "artTitle": "HEDİYE REHBERİ",
+        "artSubtitle": "Her bütçeye uygun",
+        "image": {
+          "name": "banner-b5",
+          "icon": "🎁",
+          "background": "linear-gradient(135deg, #7f1d1d, #dc5a4a)"
+        }
+      },
+      {
+        "id": "b6",
+        "title": "Herkesin Aldığı",
+        "highlight": "Yılın Çok Satanları",
+        "buttonText": "LİSTEYE BAK",
+        "to": "/kampanya/cok-satanlar",
+        "artTitle": "ÇOK SATANLAR",
+        "artSubtitle": "Yıl boyunca en sevilenler",
+        "image": {
+          "name": "banner-b6",
+          "icon": "🏆",
+          "background": "linear-gradient(135deg, #1d4ed8, #60a5fa)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "asistan",
+    "label": "Asistan'a Sor 👈",
+    "banners": [
+      {
+        "id": "b7",
+        "title": "Aklına Takılanı",
+        "highlight": "Asistan'a Sor",
+        "buttonText": "SORMAYA BAŞLA",
+        "to": "/asistan",
+        "artTitle": "SANA NASIL YARDIM EDEYİM?",
+        "artSubtitle": "Ürün seçiminde yanındayız",
+        "image": {
+          "name": "banner-b7",
+          "icon": "🤖",
+          "background": "linear-gradient(135deg, #b45309, #fbbf24)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "duzenle",
+    "label": "🧥 Depola, Değiştir, Yenile! 🪑",
+    "banners": [
+      {
+        "id": "b8",
+        "title": "Dağınıklığa Son",
+        "highlight": "Akıllı Saklama Çözümleri",
+        "buttonText": "DÜZENLEMEYE BAŞLA",
+        "to": "/kampanya/duzenleme",
+        "artTitle": "HER ŞEY YERİNDE",
+        "artSubtitle": "Kutu, raf ve dolaplar",
+        "image": {
+          "name": "banner-b8",
+          "icon": "📦",
+          "background": "linear-gradient(135deg, #8a5a2b, #d9a566)"
+        }
+      },
+      {
+        "id": "b9",
+        "title": "Küçük Alanlar İçin",
+        "highlight": "Yer Kazandıran Mobilya",
+        "buttonText": "MODELLERİ GÖR",
+        "to": "/kampanya/kucuk-alanlar",
+        "artTitle": "AZ YER, ÇOK İŞ",
+        "artSubtitle": "Katlanan ve modüler ürünler",
+        "image": {
+          "name": "banner-b9",
+          "icon": "🪑",
+          "background": "linear-gradient(135deg, #1f5f74, #58a9bf)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ilham",
+    "label": "İlham & Öneri 💫",
+    "banners": [
+      {
+        "id": "b10",
+        "title": "Duvarlara Yeni Renk",
+        "highlight": "Boya Seçme Rehberi",
+        "buttonText": "İLHAM AL",
+        "to": "/blog",
+        "artTitle": "RENGİNİ BUL",
+        "artSubtitle": "Oda oda renk önerileri",
+        "image": {
+          "name": "banner-b10",
+          "icon": "🎨",
+          "background": "linear-gradient(135deg, #be185d, #f59e8b)"
+        }
+      }
+    ]
+  }
+]

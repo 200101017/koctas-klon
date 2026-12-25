@@ -1,0 +1,485 @@
+{
+  "topPromos": [
+    {
+      "id": "p1",
+      "title": "Sıcacık Dokunuşlar 🧣",
+      "artTitle": "Tekstil Ürünleri",
+      "to": "/kategori/dekorasyon-ve-ev-gerecleri",
+      "image": {
+        "name": "vitrin-p1",
+        "icon": "🛋️",
+        "background": "linear-gradient(160deg, #7c4a2d, #d9a27a)"
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Şık ve Leziz Sofralar 😍",
+      "artTitle": "Sofra ve Sunum",
+      "to": "/kategori/mutfak",
+      "image": {
+        "name": "vitrin-p2",
+        "icon": "🕯️",
+        "background": "linear-gradient(160deg, #6b1420, #c8505c)"
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Isınma Zamanı 🔥",
+      "artTitle": "Şömine & Aksesuarları",
+      "to": "/kategori/isitma-ve-sogutma",
+      "image": {
+        "name": "vitrin-p3",
+        "icon": "🔥",
+        "background": "linear-gradient(160deg, #3b2a20, #a8642f)"
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Işıl Işıl Evler 🎄",
+      "artTitle": "Yılbaşı Süsleri",
+      "to": "/kategori/dekorasyon-ve-ev-gerecleri",
+      "image": {
+        "name": "vitrin-p4",
+        "icon": "🎄",
+        "background": "linear-gradient(160deg, #1f4d3a, #7fae8a)"
+      }
+    }
+  ],
+  "showcases": [
+    {
+      "id": "cok-satan",
+      "title": "Çok Satan Ürünler",
+      "to": "/kampanya/cok-satanlar",
+      "productIds": [
+        "1001",
+        "1002",
+        "1003",
+        "1004",
+        "1005",
+        "1006",
+        "1007",
+        "1008"
+      ],
+      "promos": [
+        {
+          "id": "p5",
+          "title": "Çok Amaçlı Dolaplarda Fırsat",
+          "artTitle": "Düzenli Evler",
+          "to": "/kategori/mobilya",
+          "image": {
+            "name": "vitrin-p5",
+            "icon": "🗄️",
+            "background": "linear-gradient(160deg, #a08060, #e2cdb5)"
+          }
+        },
+        {
+          "id": "p6",
+          "title": "Elektrikli Isıtıcılar İndirimde",
+          "artTitle": "Sıcak Odalar",
+          "to": "/kategori/isitma-ve-sogutma",
+          "image": {
+            "name": "vitrin-p6",
+            "icon": "♨️",
+            "background": "linear-gradient(160deg, #9a3412, #fdba74)"
+          }
+        },
+        {
+          "id": "p7",
+          "title": "Tabaklarda Sepet İndirimi",
+          "artTitle": "Zarif Tabaklar",
+          "to": "/kategori/mutfak",
+          "image": {
+            "name": "vitrin-p7",
+            "icon": "🍽️",
+            "background": "linear-gradient(160deg, #475569, #cbd5e1)"
+          }
+        },
+        {
+          "id": "p8",
+          "title": "Halılarda Özel Fiyatlar",
+          "artTitle": "Yumuşak Adımlar",
+          "to": "/kategori/dekorasyon-ve-ev-gerecleri",
+          "image": {
+            "name": "vitrin-p8",
+            "icon": "🧶",
+            "background": "linear-gradient(160deg, #86198f, #f0abfc)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "isitma",
+      "title": "Isıtma Kategorisinin Yıldızları ☀️",
+      "to": "/kategori/isitma-ve-sogutma",
+      "productIds": [
+        "1101",
+        "1102",
+        "1103",
+        "1104",
+        "1105",
+        "1106",
+        "1107"
+      ],
+      "promos": [
+        {
+          "id": "p9",
+          "title": "El Aletlerinde Sepette %20 İndirim",
+          "artTitle": "120 Parça Set",
+          "to": "/kategori/hirdavat-el-aletleri-ve-oto",
+          "image": {
+            "name": "vitrin-p9",
+            "icon": "🧰",
+            "background": "linear-gradient(160deg, #1f2937, #94a3b8)"
+          }
+        },
+        {
+          "id": "p10",
+          "title": "Çalışma Masalarında Özel Fırsatlar",
+          "artTitle": "Raflı Masa",
+          "to": "/kategori/mobilya",
+          "image": {
+            "name": "vitrin-p10",
+            "icon": "🖥️",
+            "background": "linear-gradient(160deg, #3f6212, #bef264)"
+          }
+        },
+        {
+          "id": "p11",
+          "title": "Halı Yıkamada Sepet İndirimi",
+          "artTitle": "Yıkama Makinesi",
+          "to": "/kategori/elektronik",
+          "image": {
+            "name": "vitrin-p11",
+            "icon": "🧽",
+            "background": "linear-gradient(160deg, #0e7490, #a5f3fc)"
+          }
+        },
+        {
+          "id": "p12",
+          "title": "Portmantolarla Antrene Düzen Kat!",
+          "artTitle": "Vestiyer",
+          "to": "/kategori/mobilya",
+          "image": {
+            "name": "vitrin-p12",
+            "icon": "🧥",
+            "background": "linear-gradient(160deg, #78350f, #d6b48c)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "banyo",
+      "title": "Banyo Kategorisinin Yıldızları 🤩",
+      "to": "/kategori/banyo",
+      "productIds": [
+        "1201",
+        "1202",
+        "1203",
+        "1204",
+        "1205",
+        "1206",
+        "1207"
+      ],
+      "promos": [
+        {
+          "id": "p13",
+          "title": "Kamp Malzemelerinde %20'ye Varan İndirim",
+          "artTitle": "Doğaya Çık",
+          "to": "/kategori/bahce-ve-balkon",
+          "image": {
+            "name": "vitrin-p13",
+            "icon": "🏕️",
+            "background": "linear-gradient(160deg, #14532d, #86efac)"
+          }
+        },
+        {
+          "id": "p14",
+          "title": "Her Evin İhtiyacı Ayakkabılıklar",
+          "artTitle": "Düzenli Antre",
+          "to": "/kategori/mobilya",
+          "image": {
+            "name": "vitrin-p14",
+            "icon": "👟",
+            "background": "linear-gradient(160deg, #57534e, #e7e5e4)"
+          }
+        },
+        {
+          "id": "p15",
+          "title": "Mobilyada Sepette %20 İndirim",
+          "artTitle": "Modern Çizgiler",
+          "to": "/kategori/mobilya",
+          "image": {
+            "name": "vitrin-p15",
+            "icon": "🪟",
+            "background": "linear-gradient(160deg, #334155, #a8b8cc)"
+          }
+        },
+        {
+          "id": "p16",
+          "title": "Depolama Ürünlerinde Kış Fiyatları",
+          "artTitle": "Bahçe Sandığı",
+          "to": "/kategori/bahce-ve-balkon",
+          "image": {
+            "name": "vitrin-p16",
+            "icon": "📦",
+            "background": "linear-gradient(160deg, #3f3f46, #a1a1aa)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bahce",
+      "title": "Bahçe Kategorisinin Yıldızları 🤩",
+      "to": "/kategori/bahce-ve-balkon",
+      "productIds": [
+        "1301",
+        "1302",
+        "1303",
+        "1304",
+        "1305",
+        "1306",
+        "1307"
+      ],
+      "promos": [
+        {
+          "id": "p17",
+          "title": "Eviye ve Bataryalarda Sepette %25",
+          "artTitle": "Lavabo Bataryası",
+          "to": "/kategori/banyo",
+          "image": {
+            "name": "vitrin-p17",
+            "icon": "🚰",
+            "background": "linear-gradient(160deg, #57534e, #d6d3d1)"
+          }
+        },
+        {
+          "id": "p18",
+          "title": "Banyo Yenileten İndirimler!",
+          "artTitle": "Lavabolu Dolap",
+          "to": "/kategori/banyo",
+          "image": {
+            "name": "vitrin-p18",
+            "icon": "🛁",
+            "background": "linear-gradient(160deg, #0f766e, #99f6e4)"
+          }
+        },
+        {
+          "id": "p19",
+          "title": "Güvenlik Ürünlerinde Sepette %20",
+          "artTitle": "Yangın Tüpü",
+          "to": "/kategori/hirdavat-el-aletleri-ve-oto",
+          "image": {
+            "name": "vitrin-p19",
+            "icon": "🧯",
+            "background": "linear-gradient(160deg, #991b1b, #fca5a5)"
+          }
+        },
+        {
+          "id": "p20",
+          "title": "Çok Amaçlı Mutfak Dolapları",
+          "artTitle": "Raflı Dolap",
+          "to": "/kategori/mutfak",
+          "image": {
+            "name": "vitrin-p20",
+            "icon": "🍳",
+            "background": "linear-gradient(160deg, #713f12, #eab308)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "firsat",
+      "title": "Fırsat Ürünleri 🎯",
+      "to": "/kampanya/firsat-urunleri",
+      "productIds": [
+        "1401",
+        "1402",
+        "1403",
+        "1404",
+        "1405",
+        "1406",
+        "1407"
+      ],
+      "promos": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "author": "E** E**",
+      "initials": "E.E",
+      "rating": 5,
+      "text": "İki kişi yarım günde kurduk. Sağlam duruyor, parçaları tamdı.",
+      "productId": "1501"
+    },
+    {
+      "id": "r2",
+      "author": "T** K**",
+      "initials": "T.K",
+      "rating": 5,
+      "text": "Gücü yeterli, fiyatına göre iyi. Uzun süre kullanınca biraz ısınıyor.",
+      "productId": "1502"
+    },
+    {
+      "id": "r3",
+      "author": "H** E**",
+      "initials": "H.E",
+      "rating": 5,
+      "text": "Açılı kesimlerde işimi çok kolaylaştırdı, tavsiye ederim.",
+      "productId": "1503"
+    },
+    {
+      "id": "r4",
+      "author": "C** Ç**",
+      "initials": "C.Ç",
+      "rating": 5,
+      "text": "Hafif ve rahat. Çantasıyla geldiği için taşıması kolay.",
+      "productId": "1504"
+    },
+    {
+      "id": "r5",
+      "author": "E** T**",
+      "initials": "E.T",
+      "rating": 5,
+      "text": "Montajı kolaydı, küçük bahçe için gayet yeterli bir makine.",
+      "productId": "1505"
+    },
+    {
+      "id": "r6",
+      "author": "İ** U**",
+      "initials": "İ.U",
+      "rating": 5,
+      "text": "Kuru dalları zorlanmadan kesiyor, eli de yormuyor.",
+      "productId": "1506"
+    },
+    {
+      "id": "r7",
+      "author": "S** A**",
+      "initials": "S.A",
+      "rating": 5,
+      "text": "Işığı sıcak ve göz yormuyor. Salona çok yakıştı.",
+      "productId": "1507"
+    }
+  ],
+  "popularCategories": [
+    {
+      "slug": "matkaplar",
+      "name": "Matkaplar",
+      "image": {
+        "name": "kategori-matkaplar",
+        "icon": "🪛",
+        "background": "#fbe8dc"
+      }
+    },
+    {
+      "slug": "elektrikli-isiticilar",
+      "name": "Elektrikli Isıtıcılar",
+      "image": {
+        "name": "kategori-elektrikli-isiticilar",
+        "icon": "♨️",
+        "background": "#fbe8dc"
+      }
+    },
+    {
+      "slug": "elektrik-malzemeleri",
+      "name": "Elektrik Malzemeleri",
+      "image": {
+        "name": "kategori-elektrik-malzemeleri",
+        "icon": "🔌",
+        "background": "#fbe8dc"
+      }
+    },
+    {
+      "slug": "hirdavat-malzemeleri",
+      "name": "Hırdavat Malzemeleri",
+      "image": {
+        "name": "kategori-hirdavat-malzemeleri",
+        "icon": "🔩",
+        "background": "#fbe8dc"
+      }
+    },
+    {
+      "slug": "silikon-ve-mastikler",
+      "name": "Silikon ve Mastikler",
+      "image": {
+        "name": "kategori-silikon-ve-mastikler",
+        "icon": "🧴",
+        "background": "#fbe8dc"
+      }
+    },
+    {
+      "slug": "boya-malzemeleri",
+      "name": "Boya ve Boya Malzemeleri",
+      "image": {
+        "name": "kategori-boya-malzemeleri",
+        "icon": "🖌️",
+        "background": "#fbe8dc"
+      }
+    },
+    {
+      "slug": "yilbasi-urunleri",
+      "name": "Yılbaşı Ürünleri",
+      "image": {
+        "name": "kategori-yilbasi-urunleri",
+        "icon": "🎄",
+        "background": "#fbe8dc"
+      }
+    },
+    {
+      "slug": "insaat-ve-izolasyon",
+      "name": "İnşaat ve İzolasyon",
+      "image": {
+        "name": "kategori-insaat-ve-izolasyon",
+        "icon": "🧱",
+        "background": "#fbe8dc"
+      }
+    },
+    {
+      "slug": "avizeler",
+      "name": "Avizeler",
+      "image": {
+        "name": "kategori-avizeler",
+        "icon": "💡",
+        "background": "#fbe8dc"
+      }
+    },
+    {
+      "slug": "halilar",
+      "name": "Halılar",
+      "image": {
+        "name": "kategori-halilar",
+        "icon": "🧶",
+        "background": "#fbe8dc"
+      }
+    }
+  ],
+  "blogPosts": [
+    {
+      "slug": "kahve-kosesi",
+      "title": "Evde Kahve Köşesi Kurmanın Yolları",
+      "image": {
+        "name": "blog-kahve-kosesi",
+        "icon": "☕",
+        "background": "linear-gradient(135deg, #a8927c, #e7dccf)"
+      }
+    },
+    {
+      "slug": "tv-duvari",
+      "title": "TV Duvarını Güzelleştiren Fikirler",
+      "image": {
+        "name": "blog-tv-duvari",
+        "icon": "📺",
+        "background": "linear-gradient(135deg, #57432f, #b7a28a)"
+      }
+    },
+    {
+      "slug": "avize-secimi",
+      "title": "Avize Seçerken Nelere Bakmalı?",
+      "image": {
+        "name": "blog-avize-secimi",
+        "icon": "💡",
+        "background": "linear-gradient(135deg, #854d0e, #fde68a)"
+      }
+    }
+  ]
+}

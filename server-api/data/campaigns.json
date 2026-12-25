@@ -1,0 +1,256 @@
+[
+  {
+    "slug": "uygulama-indirimi",
+    "title": "Uygulamayı İndir, İndirimi Kap!",
+    "artTitle": "UYGULAMAYA ÖZEL %10",
+    "image": {
+      "name": "kampanya-uygulama-indirimi",
+      "icon": "📱",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "sort": "best-selling"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "operator-indirimi",
+    "title": "Operatörüne Özel İndirim Seni Bekliyor!",
+    "artTitle": "KODUNU AL, KAZAN",
+    "image": {
+      "name": "kampanya-operator-indirimi",
+      "icon": "📶",
+      "background": "linear-gradient(135deg, #075985, #38bdf8)"
+    },
+    "filter": {
+      "category": "elektronik"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "kart-indirimi",
+    "title": "Kartlılara Özel Ek İndirim!",
+    "artTitle": "KARTINA ÖZEL",
+    "image": {
+      "name": "kampanya-kart-indirimi",
+      "icon": "💳",
+      "background": "linear-gradient(135deg, #b91c1c, #f87171)"
+    },
+    "filter": {
+      "discounted": "true"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "taksit-firsati",
+    "title": "7 Aya Varan Taksit Fırsatı",
+    "artTitle": "PEŞİN FİYATINA TAKSİT",
+    "image": {
+      "name": "kampanya-taksit-firsati",
+      "icon": "🛍️",
+      "background": "linear-gradient(135deg, #7e22ce, #fb923c)"
+    },
+    "filter": {
+      "minPrice": "5000"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "okul-indirimi",
+    "title": "Öğrencilere Özel Çalışma Odası",
+    "artTitle": "ÇALIŞMA KÖŞENİ KUR",
+    "image": {
+      "name": "kampanya-okul-indirimi",
+      "icon": "📚",
+      "background": "linear-gradient(135deg, #166534, #86efac)"
+    },
+    "filter": {
+      "category": "calisma-masalari"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "trend-urunler",
+    "title": "Turuncu Trend Alarmı",
+    "artTitle": "TREND ÜRÜNLER",
+    "image": {
+      "name": "kampanya-trend-urunler",
+      "icon": "🚨",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "sort": "rating"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "yeni-urunler",
+    "title": "Yeni Ürünler",
+    "artTitle": "YENİ GELENLER",
+    "image": {
+      "name": "kampanya-yeni-urunler",
+      "icon": "🔔",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "sort": "newest"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "outlet",
+    "title": "Koçtaş Outlet",
+    "artTitle": "OUTLET FİYATLARI",
+    "image": {
+      "name": "kampanya-outlet",
+      "icon": "⭐",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "discounted": "true",
+      "sort": "price-asc"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "cok-satanlar",
+    "title": "Çok Satanlar",
+    "artTitle": "ÇOK SATANLAR",
+    "image": {
+      "name": "kampanya-cok-satanlar",
+      "icon": "✨",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "sort": "best-selling"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "sahane-cuma",
+    "title": "Şahane Cuma",
+    "artTitle": "ŞAHANE CUMA",
+    "image": {
+      "name": "kampanya-sahane-cuma",
+      "icon": "🛒",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "discounted": "true"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "firsat-urunleri",
+    "title": "Fırsat Ürünleri",
+    "artTitle": "FIRSATI KAÇIRMA",
+    "image": {
+      "name": "kampanya-firsat-urunleri",
+      "icon": "🎯",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "discounted": "true"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "gece-firsatlari",
+    "title": "Gece Fırsatları",
+    "artTitle": "GECEYE ÖZEL",
+    "image": {
+      "name": "kampanya-gece-firsatlari",
+      "icon": "🌙",
+      "background": "linear-gradient(135deg, #0b1445, #27408f)"
+    },
+    "filter": {
+      "discounted": "true"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "yil-sonu",
+    "title": "Yıl Sonu Şenliği",
+    "artTitle": "YIL SONU",
+    "image": {
+      "name": "kampanya-yil-sonu",
+      "icon": "🎄",
+      "background": "linear-gradient(135deg, #0f4d3a, #2f8f6b)"
+    },
+    "filter": {
+      "category": "yilbasi-urunleri"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "el-aletleri",
+    "title": "El Aletlerinde Fırsat",
+    "artTitle": "TAMİR ZAMANI",
+    "image": {
+      "name": "kampanya-el-aletleri",
+      "icon": "🧰",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "category": "elektrikli-el-aletleri"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "yatak-odasi",
+    "title": "Yatak Odası Günleri",
+    "artTitle": "RAHAT BİR UYKU",
+    "image": {
+      "name": "kampanya-yatak-odasi",
+      "icon": "🛏️",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "category": "mobilya"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "hediye",
+    "title": "Hediye Rehberi",
+    "artTitle": "HEDİYE SEÇ",
+    "image": {
+      "name": "kampanya-hediye",
+      "icon": "🎁",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "category": "dekorasyon-ve-ev-gerecleri"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "duzenleme",
+    "title": "Akıllı Saklama Çözümleri",
+    "artTitle": "HER ŞEY YERİNDE",
+    "image": {
+      "name": "kampanya-duzenleme",
+      "icon": "📦",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "category": "saklama-kutulari"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "kucuk-alanlar",
+    "title": "Yer Kazandıran Mobilya",
+    "artTitle": "AZ YER, ÇOK İŞ",
+    "image": {
+      "name": "kampanya-kucuk-alanlar",
+      "icon": "🪑",
+      "background": "linear-gradient(135deg, #c2410c, #fdba74)"
+    },
+    "filter": {
+      "category": "mobilya",
+      "sort": "price-asc"
+    },
+    "isFeatured": false
+  }
+]
