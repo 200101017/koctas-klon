@@ -176,3 +176,14 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** Yeni sayfaların hepsi açıldı. Formlar, oyunlar, blog araması, çerez izni ve e-arşiv denendi. 21 sayfada telefon genişliğinde taşma yok. Testler (32), `typecheck`, `build` ve `generate` hatasız.
 - **Değerlendirme:** Koçtaş'ta kataloglar sayfası açılmıyor (404); usta bul, asistan ve bilgi toplumu başka sitelere gidiyor. Bu yüzden bu dördü karşılaştırılamadı. Canlı yayın ve ödeme adımları da görülmedi.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 18: Teslim öncesi eksik kontrolü
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci her şeyin eklenip eklenmediğinin ve her butonun bir işe yarayıp yaramadığının kontrol edilmesini istedi.
+- **Yöntem:** Ajan sitedeki 372 iç bağlantıyı açtı, butonları kodda taradı ve Koçtaş'ın ana sayfa, kategori, ürün listesi, ürün ve mağaza sayfalarına tarayıcıda baktı.
+- **Bulunan eksikler ve üretilen çıktı:** Geri sayımlı haftalık fırsat kutusu, konum seçme penceresi, alt kategorileri satır satır gösteren ana kategori sayfası, "Mağaza Bul" düzeni, renk ve "Yeni Ürün" filtreleri eklendi. Alt menüdeki sosyal medya simgeleri bağlantı değildi, bağlandı.
+- **Bulunan ve düzeltilen hatalar:** Bozuk bağlantı çıkmadı. Kaydırılacak ürün yokken görünen oklar gizlendi; ana kategoride "Temizle" listeden çıkarıyordu.
+- **Doğrulama:** Yeni bölümler tarayıcıda denendi. Testler (35), `typecheck`, `build` ve `generate` hatasız.
+- **Değerlendirme:** Kategori satırlarında alt başlık yerine o kategorinin ürünleri görünür; örnek veride üçüncü kategori düzeyi yoktur. Konum penceresinde ilçe ve mahalle listeden seçilmez, yazılır. Koçtaş'ın ödeme adımları yine görülmedi.
+- **Elle yapılan düzeltmeler:** Yok.
