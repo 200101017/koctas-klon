@@ -1,0 +1,70 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isUser(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+    function ownsSaved() {
+      return isUser(resource.data.userId);
+    }
+    function ownsNew(id) {
+      return isUser(request.resource.data.userId) && request.resource.data.id == id;
+    }
+
+    // Belge id'si kullanıcının id'sidir
+    match /users/{uid} {
+      allow read: if isUser(uid);
+      allow create, update: if isUser(uid)
+        && request.resource.data.firstName is string
+        && request.resource.data.firstName.size() <= 50
+        && request.resource.data.email == request.auth.token.email;
+    }
+    match /carts/{uid} {
+      allow read: if isUser(uid);
+      allow create, update: if isUser(uid)
+        && request.resource.data.items is list
+        && request.resource.data.items.size() <= 100;
+    }
+    match /favorites/{uid} {
+      allow read: if isUser(uid);
+      allow create, update: if isUser(uid)
+        && request.resource.data.productIds is list
+        && request.resource.data.productIds.size() <= 500;
+    }
+
+    match /addresses/{id} {
+      allow read, delete: if ownsSaved();
+      allow create: if ownsNew(id);
+      allow update: if ownsSaved() && ownsNew(id);
+    }
+
+    // Verilen sipariş değiştirilemez; yalnızca hazırlanırken iptal edilebilir
+    match /orders/{id} {
+      allow read: if ownsSaved();
+      allow create: if ownsNew(id)
+        && request.resource.data.status == 'preparing'
+        && request.resource.data.items.size() > 0;
+      allow update: if ownsSaved()
+        && resource.data.status == 'preparing'
+        && request.resource.data.status == 'cancelled'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']);
+    }
+
+    // Yorumlar ürün sayfasında herkese görünür. Id "kullanıcı_ürün" olduğu için ürün başına bir yorum yazılır
+    match /reviews/{id} {
+      allow read: if true;
+      allow create: if validReview(id);
+      allow update: if ownsSaved() && validReview(id);
+      allow delete: if ownsSaved();
+
+      function validReview(reviewId) {
+        let review = request.resource.data;
+        return ownsNew(reviewId)
+          && reviewId == review.userId + '_' + review.productId
+          && review.rating is int && review.rating >= 1 && review.rating <= 5
+          && review.text is string && review.text.size() >= 10 && review.text.size() <= 1000;
+      }
+    }
+  }
+}
