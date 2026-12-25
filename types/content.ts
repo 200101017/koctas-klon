@@ -5,6 +5,18 @@ export interface InfoSection {
   items?: string[]
 }
 
+/** Kurumsal bölümündeki kısa bir alt sayfa */
+export interface CorporatePage {
+  slug: string
+  title: string
+  group: 'hakkimizda' | 'kariyer' | 'medya-merkezi' | 'politikalarimiz'
+  /** Kutucuktaki simgenin veya fotoğrafın adı */
+  icon?: string
+  /** Politikalar listesindeki başlık */
+  category?: string
+  sections: InfoSection[]
+}
+
 export interface FaqItem {
   question: string
   answer: string
@@ -30,7 +42,7 @@ export interface Feature {
   text: string
 }
 
-export type ApplicationType = 'wholesale' | 'b2b' | 'export' | 'seller' | 'supplier' | 'career'
+export type ApplicationType = 'wholesale' | 'b2b' | 'export' | 'seller' | 'supplier' | 'contact'
 
 export interface Application {
   type: ApplicationType

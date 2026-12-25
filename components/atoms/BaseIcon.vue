@@ -24,6 +24,10 @@ const paths: Record<string, string> = {
   truck: 'M2 6h12v11H2zM14 10h4l4 4v3h-8M6 17.500a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM18 17.500a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',
   headset: 'M4 14v-2a8 8 0 0 1 16 0v2M4 13h3v6H4zM17 13h3v6h-3zM18 19c0 2-2 3-5 3',
   shield: 'M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5',
+  file: 'M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h5',
+  clock: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2',
+  calendar: 'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5',
+  plus: 'M12 5v14M5 12h14',
   // İçi dolu çizilen simgeler
   'cart-fill': 'M1 3h4l1 3h16l-3 9H8.500L5 5H1zM9 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',
   'pin-fill': 'M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13zM12 6.500a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5z',

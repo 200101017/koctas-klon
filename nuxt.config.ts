@@ -1,5 +1,12 @@
+import { corporatePages } from './config/corporate'
+
 // İçeriği nadiren değişen bilgilendirme sayfaları (SSG)
 const staticPages = [
+  ...corporatePages.map((page) => `/kurumsal/${page.slug}`),
+  '/kurumsal',
+  '/kurumsal/tedarikci-iliskileri',
+  '/kurumsal/neler-var',
+  '/taksitler',
   '/kurumsal/hakkimizda',
   '/kurumsal/iletisim',
   '/kurumsal/gizlilik-politikasi',

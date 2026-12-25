@@ -1,17 +1,30 @@
 <script setup lang="ts">
-import { infoLinks } from '~/config/navigation'
+import { corporateMenu } from '~/config/corporate'
 import type { InfoSection } from '~/types/content'
 
-// Bilgilendirme sayfalarının ortak görünümü: solda sayfa listesi, sağda metin
+// Bilgilendirme sayfalarının ortak görünümü: solda kurumsal menü, sağda beyaz kutu
 defineProps<{ title: string; intro?: string; sections?: InfoSection[] }>()
+const route = useRoute()
+
+const menu = computed(() =>
+  corporateMenu.map((item) => ({
+    ...item,
+    isOpen: route.path === item.to || Boolean(item.children?.some((child) => child.to === route.path)),
+  })),
+)
 </script>
 
 <template>
-  <div class="container">
-    <AppBreadcrumb :items="[{ label: title }]" />
-    <div class="info">
-      <nav class="info__nav" aria-label="Bilgi sayfaları">
-        <NuxtLink v-for="link in infoLinks" :key="link.to" :to="link.to">{{ link.label }}</NuxtLink>
+  <div class="background">
+    <div class="container info">
+      <nav class="info__nav" aria-label="Kurumsal menü">
+        <NuxtLink class="info__title" to="/kurumsal">KURUMSAL</NuxtLink>
+        <template v-for="item in menu" :key="item.to">
+          <NuxtLink :to="item.to">{{ item.label }} <BaseIcon name="chevron-right" :size="13" /></NuxtLink>
+          <template v-if="item.isOpen">
+            <NuxtLink v-for="child in item.children" :key="child.to" class="info__child" :to="child.to">{{ child.label }} <BaseIcon name="chevron-right" :size="13" /></NuxtLink>
+          </template>
+        </template>
       </nav>
       <article>
         <h1>{{ title }}</h1>
@@ -30,43 +43,69 @@ defineProps<{ title: string; intro?: string; sections?: InfoSection[] }>()
 </template>
 
 <style scoped>
+.background {
+  padding-block: 28px 56px;
+  background: var(--color-surface);
+}
+
 .info {
   display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
+  grid-template-columns: 350px minmax(0, 1fr);
   align-items: start;
-  gap: 32px;
-  padding-bottom: 56px;
+  gap: 48px;
 }
 
 .info__nav {
-  display: grid;
-  border: 1px solid var(--color-border);
-  border-radius: 4px;
+  background: #fff;
 }
 
 .info__nav a {
-  padding: 13px 16px;
-  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  border-top: 1px solid #f1f1f1;
+  color: var(--color-text-strong);
+  font-weight: 500;
 }
 
-.info__nav a:last-child {
-  border-bottom: 0;
+.info__nav svg {
+  display: none;
 }
 
-.info__nav .router-link-active {
-  color: var(--color-primary);
-  font-weight: 700;
+.info__nav .info__title {
+  padding-block: 18px;
+  border-top: 0;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.info__nav .info__child {
+  padding-left: 30px;
+}
+
+.info__nav .router-link-exact-active:not(.info__title) {
+  padding-left: 36px;
+  color: #3b76e0;
+}
+
+.router-link-exact-active svg {
+  display: block;
 }
 
 article {
   display: grid;
   gap: 24px;
+  min-height: 330px;
+  padding: 20px 16px 32px;
+  align-content: start;
+  background: #fff;
   font-size: 15px;
   line-height: 1.6;
 }
 
 h1 {
-  font-size: 26px;
+  font-size: 22px;
 }
 
 h2 {
@@ -87,7 +126,7 @@ ul {
 @media (max-width: 1023px) {
   .info {
     grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
+    gap: 16px;
   }
 
   .info__nav {
@@ -95,9 +134,17 @@ ul {
     overflow-x: auto;
   }
 
-  .info__nav a {
+  .info__nav a,
+  .info__nav .info__child,
+  .info__nav .router-link-exact-active:not(.info__title) {
     flex: none;
-    border-bottom: 0;
+    padding: 14px 16px;
+    border-top: 0;
+  }
+
+  .info__nav svg,
+  .info__title {
+    display: none;
   }
 }
 </style>

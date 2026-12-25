@@ -1,67 +1,94 @@
 <script setup lang="ts">
 const title = 'İletişim'
-const description = 'Siparişiniz veya ürünlerle ilgili bize ulaşmanın yolları.'
+const description = 'Adres, telefon ve iletişim formu.'
 useSeoMeta({ title, description, ogTitle: title, ogDescription: description })
 
-// Telefon ve e-posta örnektir, gerçek bir hatta bağlı değildir
-const channels = [
-  { icon: 'headset', title: 'Müşteri Hizmetleri', text: '0850 000 00 00', note: 'Her gün 09.00 – 21.00 (örnek numara)' },
-  { icon: 'card', title: 'E-posta', text: 'destek@example.com', note: 'Örnek adres' },
-]
-const shortcuts = [
-  { icon: 'truck', title: 'Siparişim nerede?', to: '/hesabim/siparisler', label: 'Siparişlerime git' },
-  { icon: 'return', title: 'İade etmek istiyorum', to: '/kurumsal/iade-kosullari', label: 'İade koşulları' },
-  { icon: 'store', title: 'Mağaza arıyorum', to: '/magazalar', label: 'Mağazalar' },
-  { icon: 'search', title: 'Başka bir sorum var', to: '/sss', label: 'Sıkça sorulan sorular' },
-]
+// Adres ve telefon örnektir
+const lines = ['Örnek Mahallesi, Yapı Caddesi No: 1', '34000 İstanbul', 'Telefon: 0850 000 00 00', 'E-posta: destek@example.com']
 </script>
 
 <template>
-  <InfoPage :title="title" intro="Aşağıdaki kısa yollar çoğu soruyu hemen yanıtlar. Aradığınızı bulamazsanız bize ulaşın.">
-    <ul class="cards">
-      <li v-for="shortcut in shortcuts" :key="shortcut.to">
-        <BaseIcon :name="shortcut.icon" :size="28" />
-        <h2>{{ shortcut.title }}</h2>
-        <NuxtLink :to="shortcut.to">{{ shortcut.label }}</NuxtLink>
-      </li>
-    </ul>
-    <ul class="cards">
-      <li v-for="channel in channels" :key="channel.title">
-        <BaseIcon :name="channel.icon" :size="28" />
-        <h2>{{ channel.title }}</h2>
-        <strong>{{ channel.text }}</strong>
-        <span>{{ channel.note }}</span>
-      </li>
-    </ul>
+  <InfoPage title="İLETİŞİM">
+    <div class="office">
+      <div>
+        <h2>GENEL MÜDÜRLÜK</h2>
+        <p v-for="line in lines" :key="line">{{ line }}</p>
+        <p class="links"><NuxtLink to="/magazalar">Tüm mağazalarımız için tıklayınız</NuxtLink><NuxtLink to="/kurumsal/bilgi-toplumu-hizmetleri">Bilgi Toplumu Hizmetleri</NuxtLink></p>
+        <BaseButton variant="dark" @click="navigateTo('/destek')">Bize Ulaşın</BaseButton>
+      </div>
+      <!-- Gerçek harita yerine çizim: dış servise istek gitmez -->
+      <div class="map" role="img" aria-label="Örnek konum çizimi"><BaseIcon name="pin-fill" :size="48" /></div>
+    </div>
+    <details>
+      <summary>Müşteri ve Telefonla Sipariş Hattı</summary>
+      <p>Her gün 09.00 – 21.00 arasında 0850 000 00 00 numarasından ulaşabilirsiniz (örnek numara).</p>
+    </details>
+    <details>
+      <summary>Gizlilik Sözleşmesi</summary>
+      <p>Bilgilerinizi nasıl koruduğumuzu <NuxtLink to="/kurumsal/gizlilik-politikasi">Gizlilik Politikası</NuxtLink> sayfasında okuyabilirsiniz.</p>
+    </details>
   </InfoPage>
 </template>
 
 <style scoped>
-.cards {
+.office {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 16px;
-}
-
-li {
-  display: grid;
-  justify-items: start;
-  gap: 8px;
-  padding: 20px;
-  border: 1px solid var(--color-border);
-  border-radius: 4px;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
 }
 
 h2 {
-  font-size: 16px;
+  margin-bottom: 14px;
+  font-size: 13px;
 }
 
-svg,
-a {
-  color: var(--color-primary);
+.office p {
+  font-size: 13px;
 }
 
-a {
+.links {
+  display: grid;
+  gap: 8px;
+  margin-block: 24px;
+  font-weight: 500;
+}
+
+.map {
+  display: grid;
+  place-items: center;
+  min-height: 350px;
+  background:
+    linear-gradient(32deg, transparent 48%, #fff 48% 52%, transparent 52%),
+    linear-gradient(-58deg, transparent 30%, #fff 30% 33%, transparent 33% 70%, #fff 70% 72%, transparent 72%),
+    #dfe7ee;
+  color: #d93025;
+}
+
+details {
+  background: #ededed;
+}
+
+details + details {
+  margin-top: -14px;
+}
+
+summary {
+  padding: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+details p {
+  padding: 0 14px 14px;
+}
+
+details a {
   text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .office {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 </style>
