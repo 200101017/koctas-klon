@@ -11,7 +11,7 @@ defineProps<{ campaign: Campaign }>()
       <strong>{{ campaign.artTitle }}</strong>
     </span>
     <b>{{ campaign.title }}</b>
-    <span class="campaign__cta">Alışverişe Başla</span>
+    <span class="campaign__cta">Alışverişe Başla <BaseCircleArrow :size="22" /></span>
   </NuxtLink>
 </template>
 
@@ -42,7 +42,9 @@ defineProps<{ campaign: Campaign }>()
 
 .campaign__cta {
   font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   font-weight: 500;
-  text-decoration: underline;
 }
 </style>

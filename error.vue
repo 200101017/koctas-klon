@@ -4,7 +4,7 @@ import type { NuxtError } from '#app'
 const props = defineProps<{ error: NuxtError }>()
 
 const isNotFound = computed(() => props.error.statusCode === 404)
-const title = computed(() => (isNotFound.value ? 'Sayfa bulunamadı' : 'Bir hata oluştu'))
+const title = computed(() => (isNotFound.value ? 'Bu sayfayı bulamadık' : 'Bir hata oluştu'))
 const text = computed(() =>
   isNotFound.value ? 'Aradığınız sayfa taşınmış veya kaldırılmış olabilir.' : 'Şu an sayfayı gösteremiyoruz. Lütfen biraz sonra tekrar deneyin.',
 )
@@ -18,7 +18,7 @@ const reload = () => window.location.reload()
 <template>
   <NuxtLayout name="default">
     <div class="container error">
-      <strong aria-hidden="true">{{ error.statusCode }}</strong>
+      <div class="error__art" aria-hidden="true"><BaseIcon name="home" :size="170" /><strong>{{ error.statusCode }}</strong></div>
       <h1>{{ title }}</h1>
       <p>{{ text }}</p>
       <div class="error__actions">
@@ -26,6 +26,7 @@ const reload = () => window.location.reload()
         <BaseButton v-if="!isNotFound" variant="outline" @click="reload">Tekrar Dene</BaseButton>
       </div>
     </div>
+    <RecentlyViewed current-id="" />
   </NuxtLayout>
 </template>
 
@@ -38,9 +39,15 @@ const reload = () => window.location.reload()
   text-align: center;
 }
 
-strong {
+.error__art {
+  position: relative;
   color: var(--color-primary);
-  font-size: 88px;
+}
+
+strong {
+  position: absolute;
+  inset: 78px 0 auto;
+  font-size: 40px;
   line-height: 1;
 }
 
