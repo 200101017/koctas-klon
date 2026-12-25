@@ -4,6 +4,7 @@ import { mainLinks, topBarLinks } from '~/config/navigation'
 const ui = useUiStore()
 const route = useRoute()
 const { getSuggestions } = useCatalog()
+const { location } = useDeliveryLocation()
 
 const searchTerm = ref('')
 const debouncedTerm = useDebounce(searchTerm)
@@ -47,9 +48,11 @@ function search(term: string) {
       <NuxtLink class="main__logo" to="/" aria-label="Koçtaş ana sayfa"><BaseLogo /></NuxtLink>
       <SearchBar v-model="searchTerm" class="main__search" :suggestions="suggestions" @search="search" />
       <div class="main__actions">
-        <NuxtLink to="/magazalar" aria-label="Konum seç">
-          <BaseIcon name="pin" :size="26" /><span><b>Konum</b>Konum Seç</span>
-        </NuxtLink>
+        <button class="main__location" type="button" @click="ui.isLocationOpen = true">
+          <BaseIcon name="pin" :size="26" />
+          <!-- Seçim çerezde durur; önceden üretilen sayfaların HTML'inde bulunmaz -->
+          <span><b>Konum</b><ClientOnly fallback="Konum Seç">{{ location ? location.district : 'Konum Seç' }}</ClientOnly></span>
+        </button>
         <AccountMenu />
         <CartMenu />
       </div>
@@ -67,6 +70,7 @@ function search(term: string) {
     <MegaMenu />
     <MobileMenu />
     <MiniCart />
+    <LocationModal />
   </header>
 </template>
 
@@ -151,16 +155,19 @@ function search(term: string) {
   margin-left: auto;
 }
 
-.main__actions > a {
+.main__actions > a,
+.main__location {
   position: relative;
   display: flex;
   align-items: center;
   gap: 8px;
   font-size: 11px;
+  text-align: left;
   white-space: nowrap;
 }
 
-.main__actions > a b {
+.main__actions > a b,
+.main__location b {
   display: block;
   font-size: 12px;
   font-weight: 500;
@@ -213,7 +220,8 @@ function search(term: string) {
 @media (max-width: 1023px) {
   .top__links,
   .nav,
-  .main__actions > a span {
+  .main__actions > a span,
+  .main__location > span {
     display: none;
   }
 

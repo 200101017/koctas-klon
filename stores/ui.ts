@@ -10,6 +10,7 @@ export const useUiStore = defineStore('ui', () => {
   const isMegaMenuOpen = ref(false)
   const isFilterOpen = ref(false)
   const isMiniCartOpen = ref(false)
+  const isLocationOpen = ref(false)
   /** Hızlı bakış penceresinde açık olan ürün */
   const quickViewId = ref<string | null>(null)
   /** "Sepetinize eklendi" penceresinde gösterilen ürün */
@@ -23,6 +24,7 @@ export const useUiStore = defineStore('ui', () => {
     isMobileMenuOpen.value = false
     isMegaMenuOpen.value = false
     isMiniCartOpen.value = false
+    isLocationOpen.value = false
     quickViewId.value = null
     addedProduct.value = null
   }
@@ -35,5 +37,5 @@ export const useUiStore = defineStore('ui', () => {
     }, 3000)
   }
 
-  return { isMobileMenuOpen, isMegaMenuOpen, isFilterOpen, isMiniCartOpen, quickViewId, addedProduct, isWelcomeOpen, toasts, closeMenus, showToast }
+  return { isMobileMenuOpen, isMegaMenuOpen, isFilterOpen, isMiniCartOpen, isLocationOpen, quickViewId, addedProduct, isWelcomeOpen, toasts, closeMenus, showToast }
 })
