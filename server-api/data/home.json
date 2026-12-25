@@ -452,34 +452,5 @@
         "background": "#fbe8dc"
       }
     }
-  ],
-  "blogPosts": [
-    {
-      "slug": "kahve-kosesi",
-      "title": "Evde Kahve Köşesi Kurmanın Yolları",
-      "image": {
-        "name": "blog-kahve-kosesi",
-        "icon": "☕",
-        "background": "linear-gradient(135deg, #a8927c, #e7dccf)"
-      }
-    },
-    {
-      "slug": "tv-duvari",
-      "title": "TV Duvarını Güzelleştiren Fikirler",
-      "image": {
-        "name": "blog-tv-duvari",
-        "icon": "📺",
-        "background": "linear-gradient(135deg, #57432f, #b7a28a)"
-      }
-    },
-    {
-      "slug": "avize-secimi",
-      "title": "Avize Seçerken Nelere Bakmalı?",
-      "image": {
-        "name": "blog-avize-secimi",
-        "icon": "💡",
-        "background": "linear-gradient(135deg, #854d0e, #fde68a)"
-      }
-    }
   ]
 }

@@ -2,7 +2,7 @@ import { Router } from 'express'
 import type { ApiResponse } from '../../types/api'
 import type { BannerGroup, Brand, Campaign, Category, CategoryDetail, HomeData, Product } from '../../types/catalog'
 import { notFound } from '../errors'
-import { banners, brands, campaigns, categories, home, products, toProduct } from '../store'
+import { banners, blog, brands, campaigns, categories, home, products, toProduct } from '../store'
 
 export const catalogRoutes = Router()
 
@@ -75,7 +75,7 @@ catalogRoutes.get('/home', (_req, res) => {
     reviews: home.reviews.map(({ productId, ...review }) => ({ ...review, product: getProduct(productId) })),
     campaigns: campaigns.filter((campaign) => campaign.isFeatured),
     popularCategories: home.popularCategories,
-    blogPosts: home.blogPosts,
+    blogPosts: blog.slice(0, 3).map(({ slug, title, image }) => ({ slug, title, image })),
   }
   const body: ApiResponse<HomeData> = { data }
   res.json(body)

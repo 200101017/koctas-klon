@@ -1,6 +1,8 @@
 import cors from 'cors'
 import express from 'express'
 import { errorHandler, notFound } from './errors'
+import { applicationRoutes } from './routes/applications'
+import { blogRoutes } from './routes/blog'
 import { catalogRoutes } from './routes/catalog'
 import { productRoutes } from './routes/products'
 import { searchRoutes } from './routes/search'
@@ -14,6 +16,8 @@ app.use(cors({ origin: allowedOrigin }))
 
 app.use('/api/products', productRoutes)
 app.use('/api/search', searchRoutes)
+app.use('/api/blog', blogRoutes)
+app.use('/api/applications', applicationRoutes)
 app.use('/api', catalogRoutes)
 
 app.use(() => {

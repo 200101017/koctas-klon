@@ -1,3 +1,5 @@
+import type { InfoSection } from './content'
+
 export interface CategoryChild {
   slug: string
   name: string
@@ -146,6 +148,18 @@ export interface BlogPost {
   title: string
   image: ImageSource
 }
+
+/** Blog yazısının tamamı; listelerde bölümler gönderilmez */
+export interface BlogArticle extends BlogPost {
+  category: string
+  /** YYYY-AA-GG */
+  date: string
+  readingMinutes: number
+  summary: string
+  sections: InfoSection[]
+}
+
+export type BlogSummary = Omit<BlogArticle, 'sections'>
 
 export interface PopularCategory extends CategoryChild {
   image: ImageSource

@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "kahve-kosesi",
+    "title": "Evde Kahve Köşesi Kurmanın Yolları",
+    "image": {
+      "name": "blog-kahve-kosesi",
+      "icon": "☕",
+      "background": "linear-gradient(135deg, #a8927c, #e7dccf)"
+    },
+    "category": "Dekorasyon",
+    "date": "2026-12-18",
+    "readingMinutes": 4,
+    "summary": "Küçük bir alanda, birkaç doğru parçayla kendi kahve köşenizi kurabilirsiniz.",
+    "sections": [
+      {
+        "title": "Doğru yeri seçin",
+        "paragraphs": [
+          "Prize ve suya yakın, günlük geçişi engellemeyen bir köşe işinizi kolaylaştırır. Altmış santimlik bir konsol çoğu makine için yeterlidir."
+        ]
+      },
+      {
+        "title": "Düzeni dikey kurun",
+        "paragraphs": [
+          "Fincanları askıya, kahveleri kapaklı kavanozlarla rafa taşıyın. Tezgahta yalnızca her gün kullandıklarınız kalsın."
+        ]
+      },
+      {
+        "title": "Işıkla tamamlayın",
+        "paragraphs": [
+          "Sıcak renkli küçük bir duvar lambası köşeyi mutfaktan ayırır ve akşamları hoş bir ortam yaratır."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tv-duvari",
+    "title": "TV Duvarını Güzelleştiren Fikirler",
+    "image": {
+      "name": "blog-tv-duvari",
+      "icon": "📺",
+      "background": "linear-gradient(135deg, #57432f, #b7a28a)"
+    },
+    "category": "Dekorasyon",
+    "date": "2026-12-10",
+    "readingMinutes": 5,
+    "summary": "TV duvarı salonun en çok bakılan yeridir. Kabloları gizleyip dengeyi kurmak yeter.",
+    "sections": [
+      {
+        "title": "Yüksekliği ayarlayın",
+        "paragraphs": [
+          "Otururken göz hizanız ekranın ortasına yakın olmalı. Asmadan önce ölçüyü duvara kağıt bantla işaretleyin."
+        ]
+      },
+      {
+        "title": "Kabloları saklayın",
+        "paragraphs": [
+          "Kablo kanalını duvar rengine boyayın veya kabloları ünitenin arkasından geçirin."
+        ]
+      },
+      {
+        "title": "Duvarı canlandırın",
+        "paragraphs": [
+          "Ahşap panel, koyu bir boya ya da iki açık raf televizyonu tek başına bırakmaz. Hepsini aynı anda kullanmayın."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "avize-secimi",
+    "title": "Avize Seçerken Nelere Bakmalı?",
+    "image": {
+      "name": "blog-avize-secimi",
+      "icon": "💡",
+      "background": "linear-gradient(135deg, #854d0e, #fde68a)"
+    },
+    "category": "Aydınlatma",
+    "date": "2026-12-02",
+    "readingMinutes": 4,
+    "summary": "Odanın ölçüsü, tavan yüksekliği ve ampulün rengi doğru avizeyi belirler.",
+    "sections": [
+      {
+        "title": "Ölçüyle başlayın",
+        "paragraphs": [
+          "Odanın enini ve boyunu metre olarak toplayıp on ile çarpın. Çıkan sayı, avize çapı için santimetre cinsinden iyi bir başlangıçtır."
+        ]
+      },
+      {
+        "title": "Yüksekliğe dikkat edin",
+        "paragraphs": [
+          "Yemek masasında avize ile masa arasında yetmiş beş santim kadar boşluk bırakın. Geçiş yerlerinde baş hizasının üstünde kalmalı."
+        ]
+      },
+      {
+        "title": "Ampulü unutmayın",
+        "paragraphs": [
+          "Salon ve yatak odasında sıcak beyaz, çalışma alanında daha nötr bir ışık rahat eder. Montajdan önce sigortayı mutlaka kapatın."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "duvar-boyama",
+    "title": "Duvar Boyamanın Püf Noktaları",
+    "image": {
+      "name": "kategori-boya-malzemeleri",
+      "icon": "🎨",
+      "background": "linear-gradient(135deg, #f9dcc4, #fff7f0)"
+    },
+    "category": "Kendin Yap",
+    "date": "2026-11-24",
+    "readingMinutes": 6,
+    "summary": "İyi bir sonuç, boyadan çok hazırlığa bağlıdır.",
+    "sections": [
+      {
+        "title": "Yüzeyi hazırlayın",
+        "paragraphs": [
+          "Çatlakları macunla doldurun, kuruyunca zımparalayın ve tozu silin. Prizleri ve süpürgelikleri bantlayın."
+        ]
+      },
+      {
+        "title": "Astarı atlamayın",
+        "paragraphs": [
+          "Astar, boyanın eşit tutunmasını sağlar. Koyu bir duvarı açık renge çevirirken daha da önemlidir."
+        ]
+      },
+      {
+        "title": "İki ince kat sürün",
+        "paragraphs": [
+          "Rulo ile W çizerek boyayı yayın ve ıslak kenarı kurutmadan devam edin. İkinci kat için kutudaki bekleme süresine uyun."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ilk-matkap",
+    "title": "İlk Matkabınızı Seçerken",
+    "image": {
+      "name": "kategori-matkaplar",
+      "icon": "🔩",
+      "background": "linear-gradient(135deg, #f9dcc4, #fff7f0)"
+    },
+    "category": "El Aletleri",
+    "date": "2026-11-12",
+    "readingMinutes": 5,
+    "summary": "Evde raf asmak veya mobilya kurmak için hangi matkap yeter?",
+    "sections": [
+      {
+        "title": "Ne delecekseniz ona göre seçin",
+        "paragraphs": [
+          "Ahşap ve alçıpan için akülü vidalama yeterlidir. Beton duvarda darbeli matkap gerekir."
+        ]
+      },
+      {
+        "title": "Uçları tanıyın",
+        "paragraphs": [
+          "Beton, ahşap ve metal uçları farklıdır. Yanlış uç hem duvarı hem makineyi yorar."
+        ]
+      },
+      {
+        "title": "Güvenli çalışın",
+        "paragraphs": [
+          "Gözlük takın ve delmeden önce duvarda elektrik ya da su hattı olup olmadığını kontrol edin."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kis-hazirligi",
+    "title": "Evinizi Kışa Hazırlayın",
+    "image": {
+      "name": "kategori-elektrikli-isiticilar",
+      "icon": "🔥",
+      "background": "linear-gradient(135deg, #f9dcc4, #fff7f0)"
+    },
+    "category": "Isıtma",
+    "date": "2026-11-03",
+    "readingMinutes": 4,
+    "summary": "Birkaç küçük önlemle evinizi daha sıcak, faturanızı daha düşük tutun.",
+    "sections": [
+      {
+        "title": "Hava kaçaklarını bulun",
+        "paragraphs": [
+          "Elinizi pencere ve kapı kenarında gezdirin. Esinti varsa bant fitil veya silikonla kapatın."
+        ]
+      },
+      {
+        "title": "Radyatörün önünü açın",
+        "paragraphs": [
+          "Koltuk ve kalın perde ısının odaya yayılmasını engeller. Radyatörün havasını sezon başında alın."
+        ]
+      },
+      {
+        "title": "Ek ısıtıcıyı doğru kullanın",
+        "paragraphs": [
+          "Isıtıcıyı perdeden uzak tutun, uzatma kablosuna takmayın ve uyurken açık bırakmayın."
+        ]
+      }
+    ]
+  }
+]

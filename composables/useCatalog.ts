@@ -1,5 +1,6 @@
+import type { Application, ApplicationReceipt } from '~/types/content'
 import type { ApiResponse, ProductListResponse } from '~/types/api'
-import type { Brand, Campaign, Category, CategoryDetail, CustomerReview, HomeData, Product, ProductDetail, ProductQuery, SearchSuggestions } from '~/types/catalog'
+import type { BlogArticle, BlogSummary, Brand, Campaign, Category, CategoryDetail, CustomerReview, HomeData, Product, ProductDetail, ProductQuery, SearchSuggestions } from '~/types/catalog'
 
 /** Katalog verisine tek giriş noktası: Express API'nin adresini yalnızca bu dosya bilir */
 export function useCatalog() {
@@ -22,6 +23,12 @@ export function useCatalog() {
     getSimilarProducts: (id: string) => get<Product[]>(`/products/${encodeURIComponent(id)}/similar`),
     getBoughtTogether: (id: string) => get<Product[]>(`/products/${encodeURIComponent(id)}/bought-together`),
     getReviews: (id: string) => get<CustomerReview[]>(`/products/${encodeURIComponent(id)}/reviews`),
+    getBlog: () => get<BlogSummary[]>('/blog'),
+    getArticle: (slug: string) => get<BlogArticle>(`/blog/${encodeURIComponent(slug)}`),
+    sendApplication: (application: Application) =>
+      $fetch<ApiResponse<ApplicationReceipt>>('/applications', { baseURL, method: 'POST', body: application }).then(
+        (response) => response.data,
+      ),
     getProducts: (query: ProductQuery) => $fetch<ProductListResponse>('/products', { baseURL, query }),
     searchProducts: (query: ProductQuery) => $fetch<ProductListResponse>('/search', { baseURL, query }),
     getSuggestions: (term: string) =>
