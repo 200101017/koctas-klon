@@ -165,3 +165,14 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** 26 sayfa masaüstü genişliğinde açıldı; taşma ve konsol uyarısı yok. Başvuru formu, asistan, çerez kaydı ve fatura sorgulama denendi. Testler (32), `typecheck`, `build` ve `generate` hatasız.
 - **Değerlendirme:** Bu sayfaların Koçtaş'taki hâlleri görülmeden, ajan tarafından yazıldı; düzenleri Koçtaş'tan farklı olabilir. Mobil görünümleri kontrol edilmedi.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 17: Sayfaların Koçtaş'taki hâlleriyle karşılaştırılması
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci, görülmeden yazılan sayfaların Koçtaş'taki hâllerine ajanın bakmasını istedi; yalnız farklı olanların değil, eksik olanların da eklenmesi gerektiğini belirtti.
+- **Yöntem:** Ajan yaklaşık 25 sayfayı tarayıcıda açıp ekranına baktı ve kurumsal menüdeki başlık ve bağlantı listesini okudu. API'lerine istek atılmadı, form gönderilmedi; logo, fotoğraf ve metin alınmadı. Kurumsal menü başlıkları benzer tutuldu, sayfa metinlerini ajan yazdı.
+- **Üretilen çıktı:** Blog (slayt, arama, kategoriler, içindekiler), satıcı ol, toptan satış, B2B, Export, Fix, Yanı Başında, hizmetler, tedarikçi formu, e-arşiv, iletişim, markalar ve hata sayfası yeniden düzenlendi. Eksik olan 34 kurumsal alt sayfa, taksit seçenekleri, dört kısa oyun, başvuru sorgulama, çerez izni penceresi ve iki hesap sayfası eklendi.
+- **Bulunan ve düzeltilen hatalar:** "Yanı Başında" ilk hâlinde mağazadan teslim sanılmıştı; aslında okullarla ilgili bir programdır, sayfa baştan yazıldı. Hizmetler sayfasındaki soru balonları ve tedarikçi formunun geniş alanları bozuktu; ekran görüntüsünde görüldü.
+- **Doğrulama:** Yeni sayfaların hepsi açıldı. Formlar, oyunlar, blog araması, çerez izni ve e-arşiv denendi. 21 sayfada telefon genişliğinde taşma yok. Testler (32), `typecheck`, `build` ve `generate` hatasız.
+- **Değerlendirme:** Koçtaş'ta kataloglar sayfası açılmıyor (404); usta bul, asistan ve bilgi toplumu başka sitelere gidiyor. Bu yüzden bu dördü karşılaştırılamadı. Canlı yayın ve ödeme adımları da görülmedi.
+- **Elle yapılan düzeltmeler:** Yok.

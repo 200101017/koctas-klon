@@ -60,10 +60,11 @@ Toplam: SSR 8, SSG 8, CSR 15. Ayrıca `error.vue` hem 404 hem genel hata ekranı
 ### Ek sayfalar
 
 Koçtaş'ta bulunan diğer sayfalar. Metinleri örnektir; tanıtım sayfaları `LandingPage`, bilgi sayfaları `InfoPage` bileşenini kullanır.
+Kurumsal bölümünün kısa alt sayfaları `config/corporate.ts` verisinden tek dosyayla (`kurumsal/[slug].vue`) üretilir.
 
-- **SSG:** kariyer, medya merkezi, aydınlatma metni, kişisel veriler, etik ilkeler, sürdürülebilirlik, politikalarımız, bilgi toplumu, toptan satış, B2B, satıcı ol, Koçtaş Fix, Export, yanı başında, usta bul, kataloglar, mobil uygulama
+- **SSG:** kariyer, medya merkezi, aydınlatma metni, kişisel veriler, etik ilkeler, sürdürülebilirlik, politikalarımız, bilgi toplumu, toptan satış, B2B, satıcı ol, Koçtaş Fix, Export, yanı başında, usta bul, kataloglar, mobil uygulama, taksitler, tedarikçi ilişkileri, neler var, kurumsal alt sayfalar
 - **SSR:** blog (liste ve yazı), canlı yayın, asistan, destek, sürpriz ürün, fatura sorgulama, tedarikçi başvuru, çerez tercihleri
-- **CSR:** kuponlar, şifre, mesajlar, iadeler, satıcı soruları ve değerlendirmeleri, montaj ve hijyen iadeleri
+- **CSR:** kuponlar, şifre, mesajlar, iadeler, satıcı soruları ve değerlendirmeleri, montaj ve hijyen iadeleri, üyeliğim, tercihlerim
 
 Yukarıdaki 31 sayfanın tamamı yapıldı.
 
@@ -71,7 +72,7 @@ Yukarıdaki 31 sayfanın tamamı yapıldı.
 
 ## 3. Bileşenler
 
-İlk plandır. Şu anki sayılar: 15 atom, 32 molecule, 49 organism.
+İlk plandır. Şu anki sayılar: 15 atom, 35 molecule, 54 organism.
 
 - **Atom (16):** BaseButton, BaseInput, BaseSelect, BaseCheckbox, BaseRadio, BaseBadge, BaseIcon, BaseImage, BaseSpinner, BaseSkeleton, BaseTag, BaseLabel, BasePrice, BaseRating, BaseDivider, BaseLogo
 - **Molecule (14):** SearchBar, ProductCard, ProductPrice, QuantitySelector, FormField, AppBreadcrumb, CartItem, PriceRangeFilter, FilterGroup, SortSelect, AppPagination, AddressCard, ReviewItem, EmptyState
@@ -81,7 +82,7 @@ Yukarıdaki 31 sayfanın tamamı yapıldı.
 ## 4. Mantık katmanı
 
 - **Store (10):** auth, cart, favorites, catalog, ui, checkout, addresses, orders, reviews, recentlyViewed
-- **Composable (11):** useAuth, useCart, useProducts, useCatalog, useDebounce, useFormValidation, useToast, useOrders, useAddresses, useReviews, useIsPast
+- **Composable (13):** useAuth, useCart, useProducts, useCatalog, useDebounce, useFormValidation, useToast, useOrders, useAddresses, useReviews, useIsPast, useCookieConsent, useDailyGames
 - **Servis:** `services/` Firebase'e erişen tek yerdir (`firebase`, `auth`, `userData`); yalnızca tarayıcıda, gerektiğinde yüklenir
 - **Middleware (4):** auth, guest, cart-not-empty, address-selected
 - **Tip (en az 12):** Product, ProductVariant, Category, Brand, Campaign, Banner, CartItem, Order, OrderStatus, User, Address, Review, ApiResponse, PaginatedResponse
