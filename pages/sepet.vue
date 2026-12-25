@@ -34,9 +34,12 @@ function proceed() {
 
 <template>
   <div>
-    <EmptyState v-if="!cart.items.length" icon="🛍️" title="Sepetiniz Henüz Boş">
-      <BaseButton variant="success" @click="navigateTo('/')">Alışverişe Başla</BaseButton>
-    </EmptyState>
+    <template v-if="!cart.items.length">
+      <h1 class="visually-hidden">Sepetim</h1>
+      <EmptyState icon="🛍️" title="Sepetiniz Henüz Boş">
+        <BaseButton variant="success" @click="navigateTo('/')">Alışverişe Başla</BaseButton>
+      </EmptyState>
+    </template>
 
     <div v-else class="container checkout-grid">
       <div class="left">
