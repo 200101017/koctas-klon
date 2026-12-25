@@ -1,5 +1,67 @@
 [
   {
+    "slug": "kucuk-salon",
+    "title": "Küçük Salonu Ferah Göstermek",
+    "image": {
+      "name": "banner-b6",
+      "icon": "🛋️",
+      "background": "linear-gradient(135deg, #f9dcc4, #fff7f0)"
+    },
+    "category": "Yaşam Alanı",
+    "date": "2026-12-22",
+    "readingMinutes": 5,
+    "summary": "Doğru ölçü, açık renk ve az eşya küçük salonu büyütür.",
+    "sections": [
+      {
+        "title": "Önce boşluk bırakın",
+        "paragraphs": [
+          "Yürüyüş yollarında en az yetmiş santim boşluk kalsın. Koltuğu duvardan birkaç santim ayırmak da odayı rahatlatır."
+        ]
+      },
+      {
+        "title": "Dikey alanı kullanın",
+        "paragraphs": [
+          "Alçak dolap yerine duvara asılan raflar zemini açık bırakır."
+        ]
+      },
+      {
+        "title": "Işığı çoğaltın",
+        "paragraphs": [
+          "Pencerenin karşısına ayna koyun, ağır perde yerine tül seçin."
+        ]
+      }
+    ],
+    "views": 640
+  },
+  {
+    "slug": "raf-duzeni",
+    "title": "Raflarda Düzen Kurmanın Kolay Yolu",
+    "image": {
+      "name": "banner-b8",
+      "icon": "🗄️",
+      "background": "linear-gradient(135deg, #f9dcc4, #fff7f0)"
+    },
+    "category": "Ürün Rehberi",
+    "date": "2026-12-20",
+    "readingMinutes": 3,
+    "summary": "Doğru raf ve birkaç kutuyla dağınıklık kendiliğinden azalır.",
+    "sections": [
+      {
+        "title": "Ayırarak başlayın",
+        "paragraphs": [
+          "Sık kullanılanları göz hizasına, mevsimlikleri en üste koyun."
+        ]
+      },
+      {
+        "title": "Ağırlığa dikkat edin",
+        "paragraphs": [
+          "Rafın taşıma sınırını ve duvarın türünü kontrol edin; ağır eşyayı en alta yerleştirin."
+        ]
+      }
+    ],
+    "views": 390
+  },
+  {
     "slug": "kahve-kosesi",
     "title": "Evde Kahve Köşesi Kurmanın Yolları",
     "image": {
@@ -7,7 +69,7 @@
       "icon": "☕",
       "background": "linear-gradient(135deg, #a8927c, #e7dccf)"
     },
-    "category": "Dekorasyon",
+    "category": "Ev Dekorasyonu",
     "date": "2026-12-18",
     "readingMinutes": 4,
     "summary": "Küçük bir alanda, birkaç doğru parçayla kendi kahve köşenizi kurabilirsiniz.",
@@ -30,7 +92,42 @@
           "Sıcak renkli küçük bir duvar lambası köşeyi mutfaktan ayırır ve akşamları hoş bir ortam yaratır."
         ]
       }
-    ]
+    ],
+    "views": 1240
+  },
+  {
+    "slug": "bahce-bakimi",
+    "title": "Kışın Bahçede Yapılacaklar",
+    "image": {
+      "name": "vitrin-p16",
+      "icon": "🌿",
+      "background": "linear-gradient(135deg, #f9dcc4, #fff7f0)"
+    },
+    "category": "Kendin Yap",
+    "date": "2026-12-15",
+    "readingMinutes": 4,
+    "summary": "Soğuk aylar, bahar için hazırlık yapmanın tam zamanı.",
+    "sections": [
+      {
+        "title": "Aletleri toplayın",
+        "paragraphs": [
+          "Makas ve kürekleri temizleyip kurulayın, metal kısımları ince yağla koruyun."
+        ]
+      },
+      {
+        "title": "Toprağı örtün",
+        "paragraphs": [
+          "Kuru yaprak veya malç, kökleri dondan korur."
+        ]
+      },
+      {
+        "title": "Muslukları kapatın",
+        "paragraphs": [
+          "Dış muslukların suyunu kesip hortumu boşaltın."
+        ]
+      }
+    ],
+    "views": 520
   },
   {
     "slug": "tv-duvari",
@@ -40,7 +137,7 @@
       "icon": "📺",
       "background": "linear-gradient(135deg, #57432f, #b7a28a)"
     },
-    "category": "Dekorasyon",
+    "category": "Ev Dekorasyonu",
     "date": "2026-12-10",
     "readingMinutes": 5,
     "summary": "TV duvarı salonun en çok bakılan yeridir. Kabloları gizleyip dengeyi kurmak yeter.",
@@ -63,7 +160,36 @@
           "Ahşap panel, koyu bir boya ya da iki açık raf televizyonu tek başına bırakmaz. Hepsini aynı anda kullanmayın."
         ]
       }
-    ]
+    ],
+    "views": 980
+  },
+  {
+    "slug": "geri-donusum",
+    "title": "Tadilat Atıklarını Azaltmak",
+    "image": {
+      "name": "banner-b10",
+      "icon": "♻️",
+      "background": "linear-gradient(135deg, #f9dcc4, #fff7f0)"
+    },
+    "category": "Sürdürülebilirlik",
+    "date": "2026-12-08",
+    "readingMinutes": 3,
+    "summary": "Biraz plan, çöpe giden malzemeyi yarı yarıya azaltabilir.",
+    "sections": [
+      {
+        "title": "Doğru miktarı alın",
+        "paragraphs": [
+          "Alanı ölçüp fire payını ekleyin; açılmamış kutuları iade edin."
+        ]
+      },
+      {
+        "title": "Artanı değerlendirin",
+        "paragraphs": [
+          "Kalan boya küçük bir dolabı yeniler, kesilen ahşap raf olur."
+        ]
+      }
+    ],
+    "views": 275
   },
   {
     "slug": "avize-secimi",
@@ -73,7 +199,7 @@
       "icon": "💡",
       "background": "linear-gradient(135deg, #854d0e, #fde68a)"
     },
-    "category": "Aydınlatma",
+    "category": "Ev Dekorasyonu",
     "date": "2026-12-02",
     "readingMinutes": 4,
     "summary": "Odanın ölçüsü, tavan yüksekliği ve ampulün rengi doğru avizeyi belirler.",
@@ -96,7 +222,8 @@
           "Salon ve yatak odasında sıcak beyaz, çalışma alanında daha nötr bir ışık rahat eder. Montajdan önce sigortayı mutlaka kapatın."
         ]
       }
-    ]
+    ],
+    "views": 2110
   },
   {
     "slug": "duvar-boyama",
@@ -129,7 +256,8 @@
           "Rulo ile W çizerek boyayı yayın ve ıslak kenarı kurutmadan devam edin. İkinci kat için kutudaki bekleme süresine uyun."
         ]
       }
-    ]
+    ],
+    "views": 1875
   },
   {
     "slug": "ilk-matkap",
@@ -139,7 +267,7 @@
       "icon": "🔩",
       "background": "linear-gradient(135deg, #f9dcc4, #fff7f0)"
     },
-    "category": "El Aletleri",
+    "category": "Ürün Rehberi",
     "date": "2026-11-12",
     "readingMinutes": 5,
     "summary": "Evde raf asmak veya mobilya kurmak için hangi matkap yeter?",
@@ -162,7 +290,8 @@
           "Gözlük takın ve delmeden önce duvarda elektrik ya da su hattı olup olmadığını kontrol edin."
         ]
       }
-    ]
+    ],
+    "views": 760
   },
   {
     "slug": "kis-hazirligi",
@@ -172,7 +301,7 @@
       "icon": "🔥",
       "background": "linear-gradient(135deg, #f9dcc4, #fff7f0)"
     },
-    "category": "Isıtma",
+    "category": "Yaşam Alanı",
     "date": "2026-11-03",
     "readingMinutes": 4,
     "summary": "Birkaç küçük önlemle evinizi daha sıcak, faturanızı daha düşük tutun.",
@@ -195,6 +324,7 @@
           "Isıtıcıyı perdeden uzak tutun, uzatma kablosuna takmayın ve uyurken açık bırakmayın."
         ]
       }
-    ]
+    ],
+    "views": 1430
   }
 ]

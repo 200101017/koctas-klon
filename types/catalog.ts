@@ -155,6 +155,7 @@ export interface BlogArticle extends BlogPost {
   /** YYYY-AA-GG */
   date: string
   readingMinutes: number
+  views: number
   summary: string
   sections: InfoSection[]
 }
