@@ -4,7 +4,7 @@ import type { ApplicationReceipt } from '../../types/content'
 import { emailAddress, phoneNumber } from '../../utils/validators'
 import { badRequest } from '../errors'
 
-const types = ['wholesale', 'b2b', 'export', 'seller', 'supplier', 'career']
+const types = ['wholesale', 'b2b', 'export', 'seller', 'supplier', 'contact']
 
 export const applicationRoutes = Router()
 
