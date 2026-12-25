@@ -1,35 +1,39 @@
 <script setup lang="ts">
-import { accountLinks } from '~/config/navigation'
+import { accountMenuLinks } from '~/config/navigation'
 
 const { auth, logout } = useAuth()
+const couponCount = Object.keys(coupons).length
 </script>
 
 <template>
-  <div class="account">
-    <NuxtLink v-if="auth.user" class="account__link" to="/hesabim/siparisler" aria-label="Hesabım">
-      <BaseIcon name="user" :size="26" /><span><b>{{ auth.user.firstName || 'Merhaba' }}</b>Hesabım</span>
-    </NuxtLink>
-    <NuxtLink v-else class="account__link" to="/giris" aria-label="Giriş yap veya üye ol">
-      <BaseIcon name="user" :size="26" /><span><b>Giriş Yap</b>veya Üye Ol</span>
-    </NuxtLink>
+  <HeaderDropdown :width="200">
+    <template #trigger>
+      <NuxtLink v-if="auth.user" class="trigger" to="/hesabim/siparisler" aria-label="Hesabım">
+        <BaseIcon name="user" :size="26" /><span><b>Hesabım</b>{{ auth.user.firstName }} {{ auth.user.lastName }}</span>
+      </NuxtLink>
+      <NuxtLink v-else class="trigger" to="/giris" aria-label="Giriş yap veya üye ol">
+        <BaseIcon name="user" :size="26" /><span><b>Giriş Yap</b>veya Üye Ol</span>
+      </NuxtLink>
+    </template>
 
-    <div class="account__menu">
-      <template v-if="!auth.user">
-        <NuxtLink class="account__strong" to="/giris">Giriş Yap</NuxtLink>
-        <NuxtLink class="account__strong" to="/kayit">Üye Ol</NuxtLink>
-      </template>
-      <NuxtLink v-for="link in accountLinks" :key="link.to" :to="link.to">{{ link.label }}</NuxtLink>
-      <button v-if="auth.user" type="button" @click="logout">Çıkış Yap</button>
+    <div v-if="auth.user" class="hello">
+      <p>{{ auth.user.firstName }} {{ auth.user.lastName }}, Hoşgeldin</p>
+      <button type="button" @click="logout">Çıkış Yap</button>
     </div>
-  </div>
+    <template v-else>
+      <NuxtLink class="link" to="/giris">Giriş Yap</NuxtLink>
+      <NuxtLink class="link" to="/kayit">Üye Ol</NuxtLink>
+    </template>
+    <NuxtLink v-for="link in accountMenuLinks" :key="link.to" class="link" :to="link.to">
+      {{ link.label }}
+      <i v-if="auth.user && link.to === '/hesabim/kuponlarim'" class="count">{{ couponCount }}</i>
+      <i v-if="auth.user && link.to === '/hesabim/profil' && profileCompletion(auth.user) < 100" class="dot" title="Eksik bilgi var" />
+    </NuxtLink>
+  </HeaderDropdown>
 </template>
 
 <style scoped>
-.account {
-  position: relative;
-}
-
-.account__link {
+.trigger {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -37,64 +41,72 @@ const { auth, logout } = useAuth()
   white-space: nowrap;
 }
 
-.account__link span {
-  max-width: 110px;
+.trigger span {
+  max-width: 90px;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
-.account__link b {
+.trigger b {
   display: block;
-  overflow: hidden;
   font-size: 12px;
   font-weight: 500;
-  text-overflow: ellipsis;
 }
 
-/* Üst boşluk, fare bağlantıdan menüye geçerken menünün kapanmasını önler */
-.account__menu {
-  position: absolute;
-  z-index: 30;
-  top: 100%;
-  right: 0;
-  display: none;
-  width: 230px;
-  padding-top: 10px;
+.hello {
+  padding: 16px 20px 20px;
 }
 
-.account:hover .account__menu,
-.account:focus-within .account__menu {
-  display: grid;
+.hello p {
+  margin-bottom: 6px;
+  color: var(--color-text-strong);
+  font-size: 17px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
 }
 
-.account__menu > * {
-  padding: 10px 16px;
-  border-inline: 1px solid var(--color-border);
-  background: #fff;
-  text-align: left;
+.hello button {
+  color: var(--color-error);
 }
 
-.account__menu > :first-child {
+.link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 20px;
   border-top: 1px solid var(--color-border);
+  color: var(--color-text-strong);
+  font-size: 13px;
+  font-weight: 500;
 }
 
-.account__menu > :last-child {
-  border-bottom: 1px solid var(--color-border);
-}
-
-.account__menu > :hover {
-  background: var(--color-primary-soft);
+.link:hover {
   color: var(--color-primary);
 }
 
-.account__strong {
-  font-weight: 700;
+.count {
+  min-width: 18px;
+  height: 18px;
+  margin-left: auto;
+  border-radius: 9px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 11px;
+  font-style: normal;
+  line-height: 18px;
+  text-align: center;
+}
+
+.dot {
+  align-self: flex-start;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-error);
 }
 
 @media (max-width: 1023px) {
-  .account__link span,
-  .account:hover .account__menu,
-  .account:focus-within .account__menu {
+  .trigger span {
     display: none;
   }
 }

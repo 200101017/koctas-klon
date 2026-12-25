@@ -3,7 +3,6 @@ import { mainLinks, topBarLinks } from '~/config/navigation'
 
 const ui = useUiStore()
 const route = useRoute()
-const { cart } = useCart()
 const { getSuggestions } = useCatalog()
 
 const searchTerm = ref('')
@@ -14,8 +13,6 @@ const { data: suggestions } = useAsyncData(
   { server: false, lazy: true, watch: [debouncedTerm] },
 )
 
-// Sayfa değişince açık menüleri kapat
-watch(() => route.fullPath, () => ui.closeMenus())
 // Filtre seçmek yalnızca sorguyu değiştirir; panel o sırada açık kalmalı
 watch(() => route.path, () => {
   ui.isFilterOpen = false
@@ -54,9 +51,7 @@ function search(term: string) {
           <BaseIcon name="pin" :size="26" /><span><b>Konum</b>Konum Seç</span>
         </NuxtLink>
         <AccountMenu />
-        <NuxtLink to="/sepet" aria-label="Sepetim" class="main__cart">
-          <BaseIcon name="cart" :size="26" /><i>{{ cart.count }}</i><span><b>Sepetim</b></span>
-        </NuxtLink>
+        <CartMenu />
       </div>
     </div>
 
@@ -71,6 +66,7 @@ function search(term: string) {
 
     <MegaMenu />
     <MobileMenu />
+    <MiniCart />
   </header>
 </template>
 
@@ -168,20 +164,6 @@ function search(term: string) {
   display: block;
   font-size: 12px;
   font-weight: 500;
-}
-
-.main__cart i {
-  position: absolute;
-  top: -8px;
-  left: 14px;
-  min-width: 18px;
-  height: 18px;
-  border-radius: 9px;
-  background: var(--color-primary);
-  color: #fff;
-  font-style: normal;
-  line-height: 18px;
-  text-align: center;
 }
 
 .nav {

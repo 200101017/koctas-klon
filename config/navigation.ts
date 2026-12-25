@@ -130,13 +130,30 @@ export const otherCategories: NavLink[] = toLinks('/kategori', [
   ['Derz Dolgu', 'derz-dolgu'],
 ])
 
+/** Hesap sayfalarının yan menüsü */
 export const accountLinks: NavLink[] = [
+  { label: 'Siparişlerim', to: '/hesabim/siparisler', crumb: 'Sipariş Geçmişi' },
+  { label: 'Üyelik Bilgilerim', to: '/hesabim/profil', crumb: 'Profil' },
+  { label: 'İndirim Kuponlarım', to: '/hesabim/kuponlarim', crumb: 'Kuponlar' },
+  { label: 'Favori Listelerim', to: '/hesabim/favoriler' },
+  { label: 'Ürün Değerlendirmelerim', to: '/hesabim/yorumlar' },
+  { label: 'Satıcı Değerlendirmelerim', to: '/hesabim/satici-degerlendirmelerim' },
+  { label: 'Satıcı Sorularım', to: '/hesabim/sorularim' },
+  { label: 'Koçtaş Mesajlarım', to: '/hesabim/mesajlarim' },
+  { label: 'İadelerim / İptallerim', to: '/hesabim/iadelerim' },
+  { label: 'Montaj & Keşif İadelerim', to: '/hesabim/montaj-iadelerim' },
+  { label: 'Hijyen & Hizmet & Çiçek İadelerim', to: '/hesabim/hijyen-iadelerim' },
+  { label: 'Adres Bilgilerim', to: '/hesabim/adresler' },
+  { label: 'Şifre İşlemlerim', to: '/hesabim/sifre' },
+]
+
+/** Üst menüde "Hesabım" üzerine gelince açılan kısa liste */
+export const accountMenuLinks: NavLink[] = [
   { label: 'Siparişlerim', to: '/hesabim/siparisler' },
-  { label: 'Favorilerim', to: '/hesabim/favoriler' },
+  { label: 'Favori Listelerim', to: '/hesabim/favoriler' },
   { label: 'Satıcı Sorularım', to: '/hesabim/sorularim' },
   { label: 'İndirim Kuponlarım', to: '/hesabim/kuponlarim' },
   { label: 'Üyelik Bilgilerim', to: '/hesabim/profil' },
-  { label: 'Adreslerim', to: '/hesabim/adresler' },
   { label: 'Ürün Değerlendirmelerim', to: '/hesabim/yorumlar' },
 ]
 

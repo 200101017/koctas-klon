@@ -5,7 +5,5 @@
     <AppFooter />
     <FloatingActions />
     <ToastContainer />
-    <MiniCart />
-    <QuickViewModal />
   </div>
 </template>
