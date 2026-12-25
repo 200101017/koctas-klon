@@ -44,7 +44,7 @@ Nuxt 3, Vue 3 (`<script setup lang="ts">`), TypeScript (strict), Pinia, Express 
 ## Klasörler
 
 ```text
-components/   atoms (15), molecules (35), organisms (57)
+components/   atoms (15), molecules (35), organisms (58)
 layouts/      default, auth, checkout, account
 pages/        73 sayfa dosyası
 stores/       auth, cart, favorites, catalog, ui, checkout, addresses, orders, reviews, recentlyViewed
@@ -64,7 +64,7 @@ Modlar `nuxt.config.ts` içindeki `routeRules` ile belirlenir.
 
 | Mod | Sayfalar | Gerekçe |
 |---|---|---|
-| SSR | `/`, `/kategori/[slug]`, `/arama`, `/urun/[id]`, `/markalar`, `/marka/[slug]`, `/kampanyalar`, `/kampanya/[slug]`, `/blog`, `/blog/[slug]`, `/canli-yayin`, `/asistan`, `/destek`, `/surpriz-urun`, `/fatura-sorgulama`, `/tedarikci-basvuru-formu`, `/cerez-tercihleri` | Arama motorları içeriği görmeli, fiyat ve stok güncel olmalı |
+| SSR | `/`, `/kategori/[slug]`, `/arama`, `/urun/[id]`, `/markalar`, `/marka/[slug]`, `/kampanyalar`, `/kampanya/[slug]`, `/blog`, `/blog/[slug]`, `/canli-yayin`, `/kundu`, `/destek`, `/surpriz-urun`, `/fatura-sorgulama`, `/tedarikci-basvuru-formu`, `/cerez-tercihleri` | Arama motorları içeriği görmeli, fiyat ve stok güncel olmalı |
 | SSG | `/kurumsal/hakkimizda`, `/kurumsal/iletisim`, `/kurumsal/gizlilik-politikasi`, `/kurumsal/iade-kosullari`, `/kurumsal/kullanim-kosullari`, `/sss`, `/hizmetlerimiz`, `/magazalar`, `/kurumsal`, `/kurumsal/[slug]` (34 kısa alt sayfa), `/taksitler`, `/kurumsal/` altında `tedarikci-iliskileri`, `neler-var`, `aydinlatma-metni`, `kisisel-verilerin-korunmasi`, `etik-ilkeler`, `surdurulebilirlik`, `politikalarimiz`, `bilgi-toplumu-hizmetleri`, `kariyer`, `medya-merkezi`; `/toptan-satis`, `/b2b-satis`, `/satici-ol`, `/koctas-fix`, `/koctas-export`, `/yani-basinda`, `/usta-bul`, `/kataloglar`, `/mobil-uygulama` | İçerik nadiren değişir; build sırasında bir kez üretilir |
 | CSR | `/giris`, `/kayit`, `/sifre-sifirlama`, `/sepet`, `/odeme/teslimat`, `/odeme/kargo`, `/odeme/kart`, `/siparis-onayi/[id]`, `/hesabim` (`profil`, `siparisler`, `siparisler/[id]`, `adresler`, `favoriler`, `yorumlar`, `kuponlarim`, `sifre`, `mesajlarim`, `iadelerim`, `sorularim`, `satici-degerlendirmelerim`, `montaj-iadelerim`, `hijyen-iadelerim`, `uyeligim`, `tercihlerim`) | Kullanıcıya özeldir, sunucu bu bilgiyi bilmez; aramada çıkması gerekmez |
 
@@ -75,6 +75,7 @@ Modlar `nuxt.config.ts` içindeki `routeRules` ile belirlenir.
 ## Görseller
 
 `assets/images` içindeki fotoğraflar ücretsiz lisanslıdır; kaynak ve lisanslar
-[KAYNAKLAR.md](assets/images/KAYNAKLAR.md) dosyasındadır. Ürünler, fiyatlar, yorumlar ve mağazalar örnektir.
+[KAYNAKLAR.md](assets/images/KAYNAKLAR.md) dosyasındadır. Koçtaş logosu SVG olarak yeniden çizildi, Kundu görseli Koçtaş'a aittir;
+ikisi de yalnızca bu ödev için, öğretim üyesinin izniyle kullanılır. Ürünler, fiyatlar, yorumlar ve mağazalar örnektir.
 
 Yapay zeka kullanımı [AI-LOG.md](AI-LOG.md) dosyasında kayıtlıdır.

@@ -187,3 +187,13 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** Yeni bölümler tarayıcıda denendi. Testler (35), `typecheck`, `build` ve `generate` hatasız.
 - **Değerlendirme:** Kategori satırlarında alt başlık yerine o kategorinin ürünleri görünür; örnek veride üçüncü kategori düzeyi yoktur. Konum penceresinde ilçe ve mahalle listeden seçilmez, yazılır. Koçtaş'ın ödeme adımları yine görülmedi.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 19: Kundu, logo ve yukarı çıkma düğmesi
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci Koçtaş'ın Kundu sayfasıyla projedeki asistanı yan yana gösterdi; adının, logosunun ve açılan sayfanın aynı olmasını, Koçtaş logosunun düzeltilmesini ve sağ altta yukarı çıkma düğmesi bulunmasını istedi.
+- **Üretilen çıktı:** Asistan sayfası, kendi menüsü olan Kundu sayfasına dönüştü: dört konu, hazır sorular, tarayıcıda saklanan sohbet geçmişi. Koçtaş logosu SVG olarak yeniden çizildi. Yukarı çıkma düğmesi artık yalnız ana düzende değil, bütün sayfalarda ve daha erken görünür.
+- **Bulunan ve düzeltilen hatalar:** Konuya tıklanınca sohbet açılmıyordu; kayıtlı sohbetler ikinci kez okunup yenisini siliyordu. Testlerde değil, tarayıcıda denenince görüldü.
+- **Doğrulama:** Hazır soru, ürün arama, sohbet geçmişi ve eski `/asistan` adresinin yönlendirmesi denendi. Testler (35), `typecheck`, `build` ve `generate` hatasız.
+- **Değerlendirme:** Kundu görseli öğrencinin ekran görüntüsünden kesildiği için küçüktür. Koçtaş'taki sohbet ekranı görülemedi, çünkü sayfa insan doğrulaması istedi; sohbetin görünüşü ajanın tasarımıdır. Konu yanıtlarını ajan yazdı.
+- **Elle yapılan düzeltmeler:** Yok.

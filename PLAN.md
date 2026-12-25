@@ -63,7 +63,7 @@ Koçtaş'ta bulunan diğer sayfalar. Metinleri örnektir; tanıtım sayfaları `
 Kurumsal bölümünün kısa alt sayfaları `config/corporate.ts` verisinden tek dosyayla (`kurumsal/[slug].vue`) üretilir.
 
 - **SSG:** kariyer, medya merkezi, aydınlatma metni, kişisel veriler, etik ilkeler, sürdürülebilirlik, politikalarımız, bilgi toplumu, toptan satış, B2B, satıcı ol, Koçtaş Fix, Export, yanı başında, usta bul, kataloglar, mobil uygulama, taksitler, tedarikçi ilişkileri, neler var, kurumsal alt sayfalar
-- **SSR:** blog (liste ve yazı), canlı yayın, asistan, destek, sürpriz ürün, fatura sorgulama, tedarikçi başvuru, çerez tercihleri
+- **SSR:** blog (liste ve yazı), canlı yayın, Kundu, destek, sürpriz ürün, fatura sorgulama, tedarikçi başvuru, çerez tercihleri
 - **CSR:** kuponlar, şifre, mesajlar, iadeler, satıcı soruları ve değerlendirmeleri, montaj ve hijyen iadeleri, üyeliğim, tercihlerim
 
 Yukarıdaki 31 sayfanın tamamı yapıldı.
