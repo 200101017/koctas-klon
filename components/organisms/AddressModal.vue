@@ -46,14 +46,14 @@ async function save() {
 <template>
   <AppModal v-model="isOpen" :title="address ? 'Adresi Düzenle' : 'Yeni Adres Ekle'">
     <form class="form" novalidate @submit.prevent="save">
-      <FormField v-model="values.title" class="wide" label="Adres Adı" placeholder="Ev, iş..." :error="errors.title" @blur="touch('title')" />
+      <div class="wide"><FormField v-model="values.title" label="Adres Adı" placeholder="Ev, iş..." :error="errors.title" @blur="touch('title')" /></div>
       <FormField v-model="values.fullName" label="Ad Soyad" autocomplete="name" :error="errors.fullName" @blur="touch('fullName')" />
       <FormField v-model="values.phone" label="Telefon" type="tel" placeholder="05XX XXX XX XX" autocomplete="tel" :error="errors.phone" @blur="touch('phone')" />
       <FormField v-model="values.city" label="İl" :error="errors.city">
         <BaseSelect v-model="values.city" label="İl" :options="cityOptions" @blur="touch('city')" />
       </FormField>
       <FormField v-model="values.district" label="İlçe" :error="errors.district" @blur="touch('district')" />
-      <FormField v-model="values.line" class="wide" label="Açık Adres" placeholder="Mahalle, sokak, bina ve daire no" autocomplete="street-address" :error="errors.line" @blur="touch('line')" />
+      <div class="wide"><FormField v-model="values.line" label="Açık Adres" placeholder="Mahalle, sokak, bina ve daire no" autocomplete="street-address" :error="errors.line" @blur="touch('line')" /></div>
       <BaseButton type="submit" :disabled="isPending"><BaseSpinner v-if="isPending" /> Kaydet</BaseButton>
       <p v-if="failure" class="failure" role="alert">{{ failure }}</p>
     </form>

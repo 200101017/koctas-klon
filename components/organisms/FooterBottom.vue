@@ -1,11 +1,11 @@
 <script setup lang="ts">
 const cards = ['VISA', 'Mastercard', 'troy', 'World', 'Paraf', 'axess', 'bonus', 'maximum', 'QNB', 'advantage', 'bankkart']
 const socials = [
-  { name: 'Facebook', short: 'f' },
-  { name: 'X', short: 'X' },
-  { name: 'Instagram', short: 'ig' },
-  { name: 'YouTube', short: '▶' },
-  { name: 'LinkedIn', short: 'in' },
+  { name: 'Facebook', short: 'f', to: 'https://www.facebook.com/Koctas/' },
+  { name: 'X', short: 'X', to: 'https://www.twitter.com/Koctas/' },
+  { name: 'Instagram', short: 'ig', to: 'https://www.instagram.com/koctas/' },
+  { name: 'YouTube', short: '▶', to: 'https://www.youtube.com/user/TheKoctastv/' },
+  { name: 'LinkedIn', short: 'in', to: 'https://tr.linkedin.com/company/koctas' },
 ]
 </script>
 
@@ -18,7 +18,9 @@ const socials = [
       <div class="legal">
         <span>2026 Koçtaş | Tüm Hakları Saklıdır.</span>
         <ul class="socials">
-          <li v-for="social in socials" :key="social.name" role="img" :aria-label="social.name">{{ social.short }}</li>
+          <li v-for="social in socials" :key="social.name">
+            <a :href="social.to" target="_blank" rel="noopener" :aria-label="`${social.name} (yeni sekmede açılır)`">{{ social.short }}</a>
+          </li>
         </ul>
       </div>
     </div>
@@ -64,7 +66,7 @@ const socials = [
   gap: 24px;
 }
 
-.socials li {
+.socials a {
   display: grid;
   place-items: center;
   width: 32px;
