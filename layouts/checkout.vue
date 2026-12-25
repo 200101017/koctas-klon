@@ -1,8 +1,8 @@
 <script setup lang="ts">
 const steps = [
-  { label: 'Sepetim', icon: 'cart' },
-  { label: 'Teslimat', icon: 'pin' },
-  { label: 'Ödeme', icon: 'card' },
+  { label: 'Sepetim', icon: 'cart-fill' },
+  { label: 'Teslimat', icon: 'pin-fill' },
+  { label: 'Ödeme', icon: 'card-fill' },
 ]
 const route = useRoute()
 const activeStep = computed(() => {
@@ -73,14 +73,16 @@ li span {
   height: 32px;
   border-radius: 4px;
   background: var(--color-surface-strong);
+  color: #6b6b6b;
 }
 
 li:not(:first-child)::before {
   position: absolute;
   top: 16px;
-  right: calc(100% + 24px);
-  width: 90px;
-  border-top: 2px dotted #c9c9c9;
+  right: calc(100% + 60px);
+  width: 62px;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, #c9c9c9 0 2px, transparent 2px 8px);
   content: '';
 }
 

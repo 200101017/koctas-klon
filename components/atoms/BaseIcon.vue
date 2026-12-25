@@ -24,6 +24,11 @@ const paths: Record<string, string> = {
   truck: 'M2 6h12v11H2zM14 10h4l4 4v3h-8M6 17.500a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM18 17.500a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',
   headset: 'M4 14v-2a8 8 0 0 1 16 0v2M4 13h3v6H4zM17 13h3v6h-3zM18 19c0 2-2 3-5 3',
   shield: 'M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5',
+  // İçi dolu çizilen simgeler
+  'cart-fill': 'M1 3h4l1 3h16l-3 9H8.500L5 5H1zM9 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',
+  'pin-fill': 'M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13zM12 6.500a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5z',
+  'card-fill': 'M3 4h18a1 1 0 0 1 1 1v3H2V5a1 1 0 0 1 1-1zM2 11h20v8a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z',
+  'user-fill': 'M12 3a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9zM3 20c0-4 3-6 9-6s9 2 9 6z',
   return: 'M4 9h11a5 5 0 0 1 0 10H8M8 5L4 9l4 4',
 }
 </script>
@@ -31,6 +36,7 @@ const paths: Record<string, string> = {
 <template>
   <svg
     class="icon"
+    :class="{ 'icon--fill': props.name.endsWith('-fill') }"
     viewBox="0 0 24 24"
     :width="props.size"
     :height="props.size"
@@ -48,5 +54,11 @@ const paths: Record<string, string> = {
   stroke-width: 1.6;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+.icon--fill {
+  fill: currentColor;
+  fill-rule: evenodd;
+  stroke: none;
 }
 </style>

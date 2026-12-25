@@ -11,7 +11,7 @@ const couponCount = Object.keys(coupons).length
   <HeaderDropdown :width="200">
     <template #trigger>
       <NuxtLink v-if="auth.user" class="trigger" :class="{ 'trigger--right': iconRight }" to="/hesabim/siparisler" aria-label="Hesabım">
-        <BaseIcon name="user" :size="26" /><span><b>Hesabım</b>{{ auth.user.firstName }} {{ auth.user.lastName }}</span>
+        <BaseIcon :name="iconRight ? 'user-fill' : 'user'" :size="26" /><span><b>Hesabım</b>{{ auth.user.firstName }} {{ auth.user.lastName }}</span>
       </NuxtLink>
       <NuxtLink v-else class="trigger" :class="{ 'trigger--right': iconRight }" to="/giris" aria-label="Giriş yap veya üye ol">
         <BaseIcon name="user" :size="26" /><span><b>Giriş Yap</b>veya Üye Ol</span>
