@@ -9,6 +9,7 @@ const delivery = computed<string>({
   get: () => props.item.delivery,
   set: (value) => emit('delivery', value === 'store' ? 'store' : 'cargo'),
 })
+const shipDate = estimateShipDate()
 </script>
 
 <template>
@@ -19,6 +20,7 @@ const delivery = computed<string>({
       <div class="row__title">
         <NuxtLink :to="`/urun/${item.productId}`"><b>{{ item.brand }}</b> {{ item.name }}</NuxtLink>
         <p v-for="(value, name) in item.options" :key="name">{{ name }}: {{ value }}</p>
+        <p v-if="item.delivery === 'cargo'"><b>{{ shipDate }}</b> günü tahmini kargoya veriliş tarihidir.</p>
         <p v-if="item.stock <= 5" class="row__stock">Son {{ item.stock }} ürün!</p>
       </div>
       <QuantitySelector v-model="quantity" :max="item.stock" />
@@ -39,8 +41,7 @@ const delivery = computed<string>({
 .row {
   display: grid;
   gap: 16px;
-  padding: 12px;
-  border: 1px solid var(--color-border);
+  padding: 4px 4px 16px;
 }
 
 .row__free {
@@ -69,8 +70,9 @@ const delivery = computed<string>({
 }
 
 .row__title p {
-  margin-top: 6px;
+  margin-top: 8px;
   color: var(--color-muted);
+  font-size: 12px;
 }
 
 .row__title .row__stock {

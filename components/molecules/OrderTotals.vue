@@ -7,8 +7,8 @@ defineProps<{ summary: OrderSummary }>()
 <template>
   <dl class="totals">
     <div><dt>Ara Toplam:</dt><dd>{{ formatPrice(summary.subtotal) }}</dd></div>
-    <div v-if="summary.discount"><dt>Promosyon İndirimi:</dt><dd class="free">-{{ formatPrice(summary.discount) }}</dd></div>
     <div><dt>Kargo:</dt><dd :class="{ free: !summary.shipping }">{{ summary.shipping ? formatPrice(summary.shipping) : 'ÜCRETSİZ' }}</dd></div>
+    <div v-if="summary.discount" class="discount"><dt>İndirim:</dt><dd>- {{ formatPrice(summary.discount) }}</dd></div>
     <div class="total"><dt>Toplam (KDV Dahil)</dt><dd>{{ formatPrice(summary.total) }}</dd></div>
   </dl>
 </template>
@@ -31,6 +31,10 @@ dd {
 
 .free {
   color: var(--color-success-strong);
+}
+
+.discount {
+  color: var(--color-primary);
 }
 
 .total {

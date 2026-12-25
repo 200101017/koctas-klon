@@ -25,6 +25,7 @@ const activeStep = computed(() => {
       </div>
     </header>
     <main id="icerik" tabindex="-1"><slot /></main>
+    <footer><FooterBottom /></footer>
     <ToastContainer />
   </div>
 </template>
@@ -33,6 +34,10 @@ const activeStep = computed(() => {
 .checkout {
   min-height: 100vh;
   background: var(--color-surface);
+}
+
+main {
+  min-height: 60vh;
 }
 
 header {

@@ -2,20 +2,7 @@
 import type { Product } from '~/types/catalog'
 
 defineProps<{ products: Product[] }>()
-const cart = useCartStore()
-const catalog = useCatalogStore()
-const { showToast } = useToast()
-
-/** Liste yanıtında seçenekler yok; ilk seçenekle eklemek için ürünün ayrıntısı alınır */
-async function add(id: string) {
-  try {
-    const product = await catalog.loadProduct(id)
-    cart.add({ product, options: defaultOptions(product.variants), quantity: 1, delivery: 'cargo' })
-    showToast('Ürün sepetinize eklendi')
-  } catch {
-    showToast('Ürün eklenemedi, tekrar deneyin')
-  }
-}
+const { addById } = useCart()
 </script>
 
 <template>
@@ -26,8 +13,8 @@ async function add(id: string) {
         <NuxtLink :to="`/urun/${product.id}`"><BaseImage :image="product.image" :alt="product.name" /></NuxtLink>
         <div>
           <p><b>{{ product.brand }}</b> {{ product.name }}</p>
-          <p><del v-if="product.oldPrice">{{ formatPrice(product.oldPrice) }}</del> <strong>{{ formatPrice(product.price) }}</strong></p>
-          <BaseButton variant="outline" @click="add(product.id)">Sepete Ekle</BaseButton>
+          <p><strong>{{ formatPrice(product.oldPrice ?? product.price) }}</strong><mark v-if="product.oldPrice">Sepetine Özel {{ formatPrice(product.price) }}</mark></p>
+          <BaseButton variant="outline" @click="addById(product.id)">Sepete Ekle</BaseButton>
         </div>
       </article>
     </ScrollSlider>
@@ -66,8 +53,14 @@ article > div {
   gap: 6px;
 }
 
-del {
-  color: var(--color-muted);
+mark {
+  display: table;
+  margin-top: 4px;
+  padding: 3px 5px;
+  border-radius: 3px;
+  background: var(--color-success-button);
+  color: #fff;
   font-size: 12px;
+  font-weight: 500;
 }
 </style>

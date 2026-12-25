@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import type { CartItem } from '~/types/cart'
+import { getSeller } from '~/config/sellers'
+
 definePageMeta({ layout: 'checkout' })
 useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
 
@@ -25,6 +28,18 @@ const { error: syncError } = useAsyncData('cart-sync', async () => {
   return true
 }, { lazy: true })
 
+/** Sepet, satıcılara göre bölümlere ayrılır */
+const groups = computed(() => {
+  const bySeller = new Map<string, { name: string; score: number; items: CartItem[] }>()
+  for (const item of cart.items) {
+    const seller = getSeller(item.brand)
+    const group = bySeller.get(seller.name) ?? { ...seller, items: [] }
+    group.items.push(item)
+    bySeller.set(seller.name, group)
+  }
+  return [...bySeller.values()]
+})
+
 /** Ödeme üyelik ister: misafire önce giriş penceresi açılır */
 function proceed() {
   if (auth.user) navigateTo('/odeme/teslimat')
@@ -50,16 +65,19 @@ function proceed() {
             <button type="button" @click="cart.clear()"><BaseIcon name="trash" :size="16" /> Sepeti Boşalt</button>
           </div>
           <p v-if="syncError" role="alert">Güncel fiyatlar alınamadı; son bilinen fiyatlar gösteriliyor.</p>
-          <CartItemRow
-            v-for="item in cart.items"
-            :key="item.key"
-            :item="item"
-            :is-favorite="favorites.has(item.productId)"
-            @quantity="cart.setQuantity(item.key, $event)"
-            @delivery="cart.setDelivery(item.key, $event)"
-            @remove="cart.remove(item.key)"
-            @toggle-favorite="favorites.toggle(item.productId)"
-          />
+          <section v-for="group in groups" :key="group.name" class="seller">
+            <h2>{{ group.name }} <span :aria-label="`Satıcı puanı ${group.score}`">{{ group.score }}</span></h2>
+            <CartItemRow
+              v-for="item in group.items"
+              :key="item.key"
+              :item="item"
+              :is-favorite="favorites.has(item.productId)"
+              @quantity="cart.setQuantity(item.key, $event)"
+              @delivery="cart.setDelivery(item.key, $event)"
+              @remove="cart.remove(item.key)"
+              @toggle-favorite="favorites.toggle(item.productId)"
+            />
+          </section>
         </section>
         <NuxtLink class="continue" to="/"><BaseIcon name="chevron-left" :size="14" /> Alışverişe Devam Et</NuxtLink>
       </div>
@@ -71,6 +89,7 @@ function proceed() {
     <div v-if="lists?.bestSellers.length" class="best">
       <ProductSlider title="Çok Satan Ürünler 🧡" to="/kampanya/cok-satanlar" :products="lists.bestSellers" />
     </div>
+    <div class="services"><ServiceHighlights /></div>
   </div>
 </template>
 
@@ -100,6 +119,31 @@ h1 {
 h1 small {
   font-size: 15px;
   font-weight: 400;
+}
+
+.seller {
+  border: 1px solid #f1f1f1;
+}
+
+.seller h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  background: var(--color-surface);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.seller h2 span {
+  padding: 2px 7px;
+  background: #3f8f56;
+  color: #fff;
+  font-size: 13px;
+}
+
+.services {
+  background: #fff;
 }
 
 .continue {
