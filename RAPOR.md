@@ -1,6 +1,6 @@
 # Dönem Projesi Raporu: Koçtaş Ön Yüzü
 
-**Öğrenci:** ........................ **Numara:** ................ **Ders / Dönem:** ........................
+**Numara:** 200101017
 
 ## Proje
 
