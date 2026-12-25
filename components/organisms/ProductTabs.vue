@@ -57,6 +57,7 @@ const installments = computed(() => getInstallments(props.product.price))
         <CustomerReviewItem v-for="review in reviews" :key="review.id" :review="review" />
       </div>
       <table v-else-if="activeTab === 'installments'">
+        <caption><NuxtLink to="/taksitler"><u>Kartlara göre taksit seçenekleri</u></NuxtLink></caption>
         <thead><tr><th>Taksit</th><th>Aylık</th><th>Toplam</th></tr></thead>
         <tbody>
           <tr v-for="plan in installments" :key="plan.months">

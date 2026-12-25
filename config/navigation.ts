@@ -145,6 +145,11 @@ export const accountLinks: NavLink[] = [
   { label: 'Hijyen & Hizmet & Çiçek İadelerim', to: '/hesabim/hijyen-iadelerim' },
   { label: 'Adres Bilgilerim', to: '/hesabim/adresler' },
   { label: 'Şifre İşlemlerim', to: '/hesabim/sifre' },
+  { label: 'Koçtaş Üyeliğim', to: '/hesabim/uyeligim' },
+  { label: 'E-Arşiv', to: '/fatura-sorgulama' },
+  { label: 'Yardım', to: '/sss' },
+  { label: 'Tercihlerim', to: '/hesabim/tercihlerim' },
+  { label: 'İletişim Bilgileri', to: '/kurumsal/iletisim' },
 ]
 
 /** Üst menüde "Hesabım" üzerine gelince açılan kısa liste */
@@ -155,15 +160,4 @@ export const accountMenuLinks: NavLink[] = [
   { label: 'İndirim Kuponlarım', to: '/hesabim/kuponlarim' },
   { label: 'Üyelik Bilgilerim', to: '/hesabim/profil' },
   { label: 'Ürün Değerlendirmelerim', to: '/hesabim/yorumlar' },
-]
-
-export const infoLinks: NavLink[] = [
-  { label: 'Hakkımızda', to: '/kurumsal/hakkimizda' },
-  { label: 'İletişim', to: '/kurumsal/iletisim' },
-  { label: 'Sıkça Sorulan Sorular', to: '/sss' },
-  { label: 'Hizmetlerimiz', to: '/hizmetlerimiz' },
-  { label: 'Mağazalar', to: '/magazalar' },
-  { label: 'İade ve Değişim', to: '/kurumsal/iade-kosullari' },
-  { label: 'Gizlilik Politikası', to: '/kurumsal/gizlilik-politikasi' },
-  { label: 'Kullanım Koşulları', to: '/kurumsal/kullanim-kosullari' },
 ]

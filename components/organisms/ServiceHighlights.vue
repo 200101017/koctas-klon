@@ -1,9 +1,9 @@
 <script setup lang="ts">
 const services = [
-  { icon: 'tools', title: 'Montaj Hizmeti', text: 'Seçili illerde montaj desteği' },
-  { icon: 'card', title: "Peşin Fiyatına 7'ye Varan Taksit", text: 'Anlaşmalı bankalarda, 5.000 TL ve üzeri' },
-  { icon: 'return', title: 'Kolay İade', text: '14 gün içinde iade imkanı' },
-  { icon: 'shield', title: 'Güvenli Alışveriş', text: 'Güvenli ödeme altyapısı' },
+  { icon: 'tools', title: 'Montaj Hizmeti', to: '/hizmetlerimiz', text: 'Seçili illerde montaj desteği' },
+  { icon: 'card', title: "Peşin Fiyatına 7'ye Varan Taksit", to: '/taksitler', text: 'Anlaşmalı bankalarda, 5.000 TL ve üzeri' },
+  { icon: 'return', title: 'Kolay İade', to: '/kurumsal/iade-kosullari', text: '14 gün içinde iade imkanı' },
+  { icon: 'shield', title: 'Güvenli Alışveriş', to: '/kurumsal/gizlilik-politikasi', text: 'Güvenli ödeme altyapısı' },
 ]
 </script>
 
@@ -12,7 +12,7 @@ const services = [
     <ul class="services">
       <li v-for="service in services" :key="service.title">
         <span class="services__icon"><BaseIcon :name="service.icon" :size="52" /></span>
-        <b>{{ service.title }}</b>
+        <b><NuxtLink :to="service.to">{{ service.title }}</NuxtLink></b>
         <span>{{ service.text }}</span>
       </li>
     </ul>
