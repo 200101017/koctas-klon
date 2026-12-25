@@ -8,7 +8,7 @@ const search = () => navigateTo({ path: '/blog', query: term.value.trim() ? { q:
 <template>
   <div class="blog-header">
     <div>
-      <NuxtLink to="/blog"><BaseIcon name="home" :size="30" /> <span>YAŞAYAN<b>EVLER <i>Blog</i></b></span></NuxtLink>
+      <BlogLogo with-house />
       <p>Evinize ilham veren fikirler ve kolay uygulanan rehberler</p>
     </div>
     <form role="search" @submit.prevent="search">
@@ -26,24 +26,6 @@ const search = () => navigateTo({ path: '/blog', query: term.value.trim() ? { q:
   justify-content: space-between;
   gap: 16px;
   padding-block: 28px 22px;
-}
-
-a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--color-primary);
-  font-weight: 700;
-  line-height: 1.05;
-}
-
-b {
-  display: block;
-  font-size: 20px;
-}
-
-i {
-  color: #5b21b6;
 }
 
 p {

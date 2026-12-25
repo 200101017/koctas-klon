@@ -6,7 +6,7 @@ defineProps<{ posts: BlogPost[] }>()
 
 <template>
   <section class="container blog">
-    <SectionHeader title="Yaşayan Evler Blog" to="/blog" />
+    <h2><BlogLogo /></h2>
     <div class="blog__grid"><BlogCard v-for="post in posts" :key="post.slug" :post="post" /></div>
   </section>
 </template>
@@ -14,6 +14,10 @@ defineProps<{ posts: BlogPost[] }>()
 <style scoped>
 .blog {
   margin-block: 48px;
+}
+
+h2 {
+  margin-bottom: 16px;
 }
 
 .blog__grid {
