@@ -20,11 +20,11 @@ onMounted(update)
 
 <template>
   <div class="slider">
-    <button class="slider__arrow slider__arrow--left" type="button" aria-label="Önceki" :disabled="atStart" @click="move(-1)">
+    <button v-show="!atStart || !atEnd" class="slider__arrow slider__arrow--left" type="button" aria-label="Önceki" :disabled="atStart" @click="move(-1)">
       <BaseIcon name="chevron-left" :size="14" />
     </button>
     <div ref="track" class="slider__track" @scroll.passive="update"><slot /></div>
-    <button class="slider__arrow slider__arrow--right" type="button" aria-label="Sonraki" :disabled="atEnd" @click="move(1)">
+    <button v-show="!atStart || !atEnd" class="slider__arrow slider__arrow--right" type="button" aria-label="Sonraki" :disabled="atEnd" @click="move(1)">
       <BaseIcon name="chevron-right" :size="14" />
     </button>
   </div>
