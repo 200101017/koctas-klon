@@ -21,6 +21,7 @@ const crumbs = computed(() => {
       </div>
     </div>
     <AppFooter />
+    <CookieBanner />
     <ToastContainer />
   </div>
 </template>

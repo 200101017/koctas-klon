@@ -5,18 +5,13 @@ useSeoMeta({ title, description, ogTitle: title, ogDescription: description })
 
 const { showToast } = useToast()
 
-// Tercih bir yıl boyunca tarayıcıda saklanır
-const saved = useCookie<{ analytics: boolean; marketing: boolean }>('cerez-tercihi', {
-  default: () => ({ analytics: false, marketing: false }),
-  maxAge: 60 * 60 * 24 * 365,
-  sameSite: 'lax',
-})
-const analytics = ref(saved.value.analytics)
-const marketing = ref(saved.value.marketing)
+const { consent, save: saveConsent } = useCookieConsent()
+const analytics = ref(consent.value?.analytics ?? false)
+const marketing = ref(consent.value?.marketing ?? false)
 
 function save(all?: boolean) {
   if (all !== undefined) analytics.value = marketing.value = all
-  saved.value = { analytics: analytics.value, marketing: marketing.value }
+  saveConsent({ analytics: analytics.value, marketing: marketing.value })
   showToast('Çerez tercihiniz kaydedildi')
 }
 </script>
