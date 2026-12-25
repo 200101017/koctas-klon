@@ -1,44 +1,55 @@
 <script setup lang="ts">
 import { faqGroups } from '~/config/faq'
 
-const title = 'Sıkça Sorulan Sorular'
+const title = 'Yardım'
 const description = 'Sipariş, ödeme, teslimat ve üyelikle ilgili en çok sorulan soruların yanıtları.'
 useSeoMeta({ title, description, ogTitle: title, ogDescription: description })
 </script>
 
 <template>
   <InfoPage :title="title">
-    <section v-for="group in faqGroups" :key="group.title">
-      <h2>{{ group.title }}</h2>
-      <details v-for="item in group.items" :key="item.question">
-        <summary>{{ item.question }}</summary>
-        <p>{{ item.answer }}</p>
+    <div class="groups">
+      <details v-for="group in faqGroups" :key="group.title" class="group">
+        <summary>{{ group.title }} <BaseIcon name="plus" :size="16" /></summary>
+        <details v-for="item in group.items" :key="item.question">
+          <summary>{{ item.question }}</summary>
+          <p>{{ item.answer }}</p>
+        </details>
       </details>
-    </section>
+    </div>
   </InfoPage>
 </template>
 
 <style scoped>
-h2 {
-  margin-bottom: 8px;
-  font-size: 18px;
+.groups {
+  display: grid;
+  gap: 6px;
 }
 
-details {
-  border-bottom: 1px solid var(--color-border);
+.group > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 12px;
+  background: #ededed;
+  font-weight: 700;
 }
 
 summary {
-  padding-block: 14px;
+  padding: 14px 12px;
   font-weight: 500;
   cursor: pointer;
 }
 
-details[open] summary {
+details details {
+  border-bottom: 1px solid var(--color-border);
+}
+
+details details[open] summary {
   color: var(--color-primary);
 }
 
 p {
-  padding-bottom: 14px;
+  padding: 0 12px 14px;
 }
 </style>

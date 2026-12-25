@@ -11,7 +11,7 @@ export const faqGroups: FaqGroup[] = [
     ],
   },
   {
-    title: 'Teslimat',
+    title: 'Kargo & Teslimat',
     items: [
       { question: 'Kargo ücreti ne kadar?', answer: 'Sepetteki kargo ürünlerinin hepsinde "Kargo Bedava" yazıyorsa standart kargo ücretsizdir. Diğer durumlarda ücret sipariş özetinde görünür.' },
       { question: 'Mağazadan teslim alabilir miyim?', answer: 'Evet. Ürün sayfasında veya sepette "Mağazadan Ücretsiz Teslim" seçeneğini işaretleyin. Bu ürünler için kargo ücreti alınmaz.' },
@@ -19,11 +19,36 @@ export const faqGroups: FaqGroup[] = [
     ],
   },
   {
-    title: 'Üyelik',
+    title: 'Üyelik İşlemleri',
     items: [
       { question: 'Şifremi unuttum, ne yapmalıyım?', answer: 'Giriş sayfasındaki "Şifremi unuttum" bağlantısına basın ve e-posta adresinizi yazın. Size bir yenileme bağlantısı gönderilir.' },
       { question: 'Bilgilerimi nasıl değiştiririm?', answer: 'Ad ve telefonunuzu Hesabım > Üyelik Bilgilerim, şifrenizi Hesabım > Şifre İşlemlerim sayfasından güncelleyebilirsiniz.' },
       { question: 'Ürünü nasıl değerlendiririm?', answer: 'Satın aldığınız ürünler Hesabım > Ürün Değerlendirmelerim sayfasında listelenir. Puan verip yorum yazabilirsiniz.' },
+    ],
+  },
+  {
+    title: 'Kolay İade',
+    items: [
+      { question: 'İade süresi ne kadar?', answer: 'Uygun ürünleri teslim aldıktan sonra 14 gün içinde iade edebilirsiniz.' },
+      { question: 'Hangi ürünler iade edilemez?', answer: 'Ölçüye göre kesilen ve size özel hazırlanan ürünler iade edilemez. Ayrıntılar İade ve Değişim Koşulları sayfasındadır.' },
+    ],
+  },
+  {
+    title: 'Montaj Hizmetleri',
+    items: [
+      { question: 'Montaj hizmetini nasıl alırım?', answer: 'Hizmetlerimiz sayfasından kapsamı inceleyip Bize Ulaşın formuyla talep oluşturabilirsiniz.' },
+    ],
+  },
+  {
+    title: 'Fatura ve Garanti Belgesi',
+    items: [
+      { question: 'Faturamı nereden görürüm?', answer: 'Fatura Sorgulama sayfasına sipariş numaranızı ve teslimat telefonunuzu yazın.' },
+    ],
+  },
+  {
+    title: 'B2B, Toptan ve Export',
+    items: [
+      { question: 'Şirket adına nasıl alışveriş yaparım?', answer: 'B2B Satış veya Toptan Satış sayfasındaki formu doldurun. Yurt dışı alımlar için Koçtaş Export sayfasını kullanın.' },
     ],
   },
 ]
