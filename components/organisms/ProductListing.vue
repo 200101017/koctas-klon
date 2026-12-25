@@ -15,6 +15,7 @@ const props = defineProps<{
 }>()
 const emit = defineEmits<{ update: [changes: ProductFilters]; clear: [] }>()
 const ui = useUiStore()
+const { addById } = useCart()
 
 const sortOptions = [
   { value: 'recommended', label: 'Seçtiklerimiz' },
@@ -87,7 +88,7 @@ function changePage(page: number) {
         <BaseButton v-if="tags.length" @click="emit('clear')">Filtreleri Temizle</BaseButton>
       </EmptyState>
       <div v-else class="grid">
-        <ProductCard v-for="product in list.data" :key="product.id" :product="product" quick-view @quick-view="ui.quickViewId = $event" />
+        <ProductCard v-for="product in list.data" :key="product.id" :product="product" quick-view buyable @quick-view="ui.quickViewId = $event" @add="addById" />
       </div>
 
       <AppPagination v-if="list && !hasError" :page="list.pagination.page" :total-pages="list.pagination.totalPages" @change="changePage" />

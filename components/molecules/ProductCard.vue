@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { Product } from '~/types/catalog'
 
-defineProps<{ product: Product; hideRating?: boolean; quickView?: boolean }>()
-const emit = defineEmits<{ quickView: [id: string] }>()
+defineProps<{ product: Product; hideRating?: boolean; quickView?: boolean; buyable?: boolean }>()
+const emit = defineEmits<{ quickView: [id: string]; add: [id: string] }>()
 </script>
 
 <template>
@@ -24,6 +24,7 @@ const emit = defineEmits<{ quickView: [id: string] }>()
       </span>
     </NuxtLink>
     <button v-if="quickView" class="card__quick" type="button" :aria-label="`${product.brand} ${product.name}: hızlı bakış`" @click="emit('quickView', product.id)">Hızlı Bakış</button>
+    <button v-if="buyable && product.stock" class="card__add" type="button" :aria-label="`${product.brand} ${product.name}: sepete ekle`" @click="emit('add', product.id)">Sepete Ekle</button>
   </article>
 </template>
 
@@ -59,6 +60,21 @@ const emit = defineEmits<{ quickView: [id: string] }>()
   opacity: 0;
 }
 
+.card__add {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  left: 8px;
+  min-height: 40px;
+  border-radius: 4px;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 500;
+  opacity: 0;
+}
+
+.card:hover .card__add,
+.card__add:focus-visible,
 .card:hover .card__quick,
 .card__quick:focus-visible {
   opacity: 1;
@@ -66,6 +82,7 @@ const emit = defineEmits<{ quickView: [id: string] }>()
 
 /* Dokunmatik ekranda üzerine gelme yok; karta dokunmak ürün sayfasını açar */
 @media (hover: none) {
+  .card__add,
   .card__quick {
     display: none;
   }

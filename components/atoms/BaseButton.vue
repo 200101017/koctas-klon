@@ -33,8 +33,8 @@ withDefaults(defineProps<{ type?: 'button' | 'submit'; variant?: 'primary' | 'ou
 }
 
 .button--success {
-  border-color: var(--color-success-strong);
-  background: var(--color-success-strong);
+  border-color: var(--color-success-button);
+  background: var(--color-success-button);
   color: #fff;
 }
 

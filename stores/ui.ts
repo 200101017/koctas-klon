@@ -1,3 +1,5 @@
+import type { Product } from '~/types/catalog'
+
 export interface Toast {
   id: number
   message: string
@@ -10,6 +12,10 @@ export const useUiStore = defineStore('ui', () => {
   const isMiniCartOpen = ref(false)
   /** Hızlı bakış penceresinde açık olan ürün */
   const quickViewId = ref<string | null>(null)
+  /** "Sepetinize eklendi" penceresinde gösterilen ürün */
+  const addedProduct = ref<Product | null>(null)
+  /** Üye olunca açılan kutlama penceresi */
+  const isWelcomeOpen = ref(false)
   const toasts = ref<Toast[]>([])
   let nextToastId = 1
 
@@ -18,6 +24,7 @@ export const useUiStore = defineStore('ui', () => {
     isMegaMenuOpen.value = false
     isMiniCartOpen.value = false
     quickViewId.value = null
+    addedProduct.value = null
   }
 
   function showToast(message: string) {
@@ -28,5 +35,5 @@ export const useUiStore = defineStore('ui', () => {
     }, 3000)
   }
 
-  return { isMobileMenuOpen, isMegaMenuOpen, isFilterOpen, isMiniCartOpen, quickViewId, toasts, closeMenus, showToast }
+  return { isMobileMenuOpen, isMegaMenuOpen, isFilterOpen, isMiniCartOpen, quickViewId, addedProduct, isWelcomeOpen, toasts, closeMenus, showToast }
 })

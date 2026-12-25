@@ -32,6 +32,7 @@ async function submit() {
       password: values.password,
       acceptsMarketing: acceptsMarketing.value,
     })
+    useUiStore().isWelcomeOpen = true
     emit('success')
   } catch (error) {
     failure.value = authErrorMessage(error)

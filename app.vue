@@ -4,6 +4,11 @@ useHead({
 })
 // Sayfaların kendi başlık ve açıklamasına ek olarak her sayfada aynı olan Open Graph etiketleri
 useSeoMeta({ ogSiteName: 'Koçtaş', ogType: 'website', ogLocale: 'tr_TR' })
+
+const ui = useUiStore()
+const route = useRoute()
+// Sayfa değişince açık menü ve pencereler kapanır
+watch(() => route.fullPath, () => ui.closeMenus())
 </script>
 
 <template>
@@ -12,4 +17,7 @@ useSeoMeta({ ogSiteName: 'Koçtaş', ogType: 'website', ogLocale: 'tr_TR' })
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>
+  <QuickViewModal />
+  <AddedToCartModal />
+  <WelcomeModal />
 </template>
