@@ -1,25 +1,11 @@
 <script setup lang="ts">
 const isSurpriseVisible = ref(true)
-const isScrolled = ref(false)
-
-const onScroll = () => {
-  isScrolled.value = window.scrollY > 600
-}
-onMounted(() => window.addEventListener('scroll', onScroll, { passive: true }))
-onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
-
-const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
 </script>
 
 <template>
-  <div>
-    <div v-if="isSurpriseVisible" class="surprise">
-      <NuxtLink to="/surpriz-urun"><b>Her Güne 1<br>Sürpriz Ürün!</b> <span aria-hidden="true">🏠</span></NuxtLink>
-      <button type="button" aria-label="Kapat" @click="isSurpriseVisible = false"><BaseIcon name="close" :size="12" /></button>
-    </div>
-    <button v-if="isScrolled" class="to-top" type="button" aria-label="Yukarı çık" @click="scrollToTop">
-      <BaseIcon name="arrow-up" />
-    </button>
+  <div v-if="isSurpriseVisible" class="surprise">
+    <NuxtLink to="/surpriz-urun"><b>Her Güne 1<br>Sürpriz Ürün!</b> <span aria-hidden="true">🏠</span></NuxtLink>
+    <button type="button" aria-label="Kapat" @click="isSurpriseVisible = false"><BaseIcon name="close" :size="12" /></button>
   </div>
 </template>
 
@@ -62,26 +48,5 @@ const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
   border-radius: 50%;
   background: #fff;
   color: #8f1d33;
-}
-
-.to-top {
-  position: fixed;
-  z-index: 10;
-  right: 16px;
-  bottom: 20px;
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--color-primary);
-  border-radius: 50%;
-  background: #fff;
-  color: var(--color-primary);
-}
-
-@media (max-width: 767px) {
-  .to-top {
-    bottom: 80px;
-  }
 }
 </style>

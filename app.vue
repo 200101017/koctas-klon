@@ -17,6 +17,7 @@ watch(() => route.fullPath, () => ui.closeMenus())
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>
+  <ScrollTopButton v-if="route.path !== '/kundu'" />
   <QuickViewModal />
   <AddedToCartModal />
   <WelcomeModal />
