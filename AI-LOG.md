@@ -137,3 +137,12 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** Öğrenci tarayıcıda giriş yaptı. Adres, favori, sepet, sipariş verme ve iptal, yorum yazma ve silme gerçek projede denendi; hepsi çalıştı.
 - **Değerlendirme:** Google ile giriş ve şifre sıfırlama e-postası gerçek projede denenmedi.
 - **Elle yapılan düzeltmeler:** Firebase konsolundaki bütün adımları öğrenci yaptı.
+
+## Kayıt 14: Şartların ve ekran boyutlarının denetimi
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Öğrenci mevcut bölümlerin tamamlanmasını ve ödevdeki teknoloji yığınının kontrol edilmesini istedi.
+- **Üretilen çıktı:** 26 adres telefon, tablet ve masaüstü genişliğinde tarandı; ödevdeki teknolojiler ve asgari sayılar koddan ölçüldü.
+- **Bulunan ve düzeltilen hatalar:** Hesap sayfaları konsola sayfa geçişi uyarısı yazıyordu; boş sepette sayfa başlığı yoktu. İlk düzeltme yeni bir uyarı doğurdu, tekrar denenince görüldü ve giderildi.
+- **Değerlendirme:** Taşma, kırık görsel ve hidrasyon hatası bulunmadı; asgari sayıların hepsi karşılanıyor. Hesap ve ödeme sayfaları Koçtaş'ın üyelere açık ekranları görülmeden tasarlandı; öğrencinin göndereceği görüntülerle karşılaştırılacak.
+- **Elle yapılan düzeltmeler:** Yok.
