@@ -1,0 +1,8028 @@
+[
+  {
+    "id": "1001",
+    "brand": "Tornex",
+    "name": "18V Akülü Matkap Seti 3 Parça",
+    "price": 8499,
+    "rating": 4.7,
+    "reviewCount": 119,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1001",
+      "icon": "🪛",
+      "background": "#fff"
+    },
+    "badge": "Mağazaların En Çok Satanı",
+    "brandSlug": "tornex",
+    "categorySlug": "elektrikli-el-aletleri",
+    "subcategorySlug": "matkaplar",
+    "description": "Tornex 18V Akülü Matkap Seti 3 Parça, Matkaplar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "Matkaplar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 29,
+    "soldCount": 508,
+    "createdAt": "2026-02-27",
+    "images": [
+      {
+        "name": "urun-1001",
+        "icon": "🪛",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1001-2",
+        "icon": "🪛",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1001-3",
+        "icon": "🪛",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1002",
+    "brand": "Voltera",
+    "name": "Üçlü Topraklı Priz Kablolu 2 m",
+    "price": 289.9,
+    "rating": 4.8,
+    "reviewCount": 42,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1002",
+      "icon": "🔌",
+      "background": "#fff"
+    },
+    "badge": "Yıldızı Bol",
+    "brandSlug": "voltera",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "priz-ve-anahtar",
+    "description": "Voltera Üçlü Topraklı Priz Kablolu 2 m, Priz ve Anahtar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Voltera"
+      },
+      {
+        "label": "Kategori",
+        "value": "Priz ve Anahtar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 50,
+    "soldCount": 220,
+    "createdAt": "2026-03-21",
+    "images": [
+      {
+        "name": "urun-1002",
+        "icon": "🔌",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1002-2",
+        "icon": "🔌",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1002-3",
+        "icon": "🔌",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1003",
+    "brand": "Temizo",
+    "name": "Lavabo Açıcı Granül 500 ml",
+    "price": 149.9,
+    "rating": 4.9,
+    "reviewCount": 16,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1003",
+      "icon": "🧴",
+      "background": "#fff"
+    },
+    "brandSlug": "temizo",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "temizlik-urunleri",
+    "description": "Temizo Lavabo Açıcı Granül 500 ml, Temizlik Ürünleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Temizo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Temizlik Ürünleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 92,
+    "soldCount": 76,
+    "createdAt": "2026-10-23",
+    "images": [
+      {
+        "name": "urun-1003",
+        "icon": "🧴",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1003-2",
+        "icon": "🧴",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1003-3",
+        "icon": "🧴",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1004",
+    "brand": "Sabitle",
+    "name": "Güçlü Yapıştırıcı 3 g",
+    "price": 69.9,
+    "rating": 4.9,
+    "reviewCount": 65,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1004",
+      "icon": "🧪",
+      "background": "#fff"
+    },
+    "badge": "Yıldızı Bol",
+    "brandSlug": "sabitle",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "silikon-ve-mastikler",
+    "description": "Sabitle Güçlü Yapıştırıcı 3 g, Silikon ve Mastikler kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Sabitle"
+      },
+      {
+        "label": "Kategori",
+        "value": "Silikon ve Mastikler"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 8,
+    "soldCount": 283,
+    "createdAt": "2026-12-11",
+    "images": [
+      {
+        "name": "urun-1004",
+        "icon": "🧪",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1004-2",
+        "icon": "🧪",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1004-3",
+        "icon": "🧪",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1005",
+    "brand": "Alevia",
+    "name": "Dekoratif Elektrikli Şömine",
+    "price": 6799,
+    "rating": 4.7,
+    "reviewCount": 54,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1005",
+      "icon": "🔥",
+      "background": "#fff"
+    },
+    "badge": "Mağazaların En Çok Satanı",
+    "brandSlug": "alevia",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "elektrikli-isiticilar",
+    "description": "Alevia Dekoratif Elektrikli Şömine, Elektrikli Isıtıcılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Alevia"
+      },
+      {
+        "label": "Kategori",
+        "value": "Elektrikli Isıtıcılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 63,
+    "soldCount": 271,
+    "createdAt": "2026-04-22",
+    "images": [
+      {
+        "name": "urun-1005",
+        "icon": "🔥",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1005-2",
+        "icon": "🔥",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1005-3",
+        "icon": "🔥",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1006",
+    "brand": "Askıda",
+    "name": "Kadife Elbise Askısı 10 Adet",
+    "price": 199.9,
+    "rating": 5,
+    "reviewCount": 11,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1006",
+      "icon": "👔",
+      "background": "#fff"
+    },
+    "badge": "Yıldızı Bol",
+    "brandSlug": "askida",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "saklama-kutulari",
+    "description": "Askıda Kadife Elbise Askısı 10 Adet, Saklama Kutuları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Askıda"
+      },
+      {
+        "label": "Kategori",
+        "value": "Saklama Kutuları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 8,
+    "soldCount": 81,
+    "createdAt": "2026-07-25",
+    "images": [
+      {
+        "name": "urun-1006",
+        "icon": "👔",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1006-2",
+        "icon": "👔",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1006-3",
+        "icon": "👔",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1007",
+    "brand": "Lumina",
+    "name": "Rustik LED Ampul E27",
+    "price": 119.9,
+    "rating": 4.8,
+    "reviewCount": 87,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1007",
+      "icon": "💡",
+      "background": "#fff"
+    },
+    "brandSlug": "lumina",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "ampul",
+    "description": "Lumina Rustik LED Ampul E27, Ampul kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Ampul"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 83,
+    "soldCount": 352,
+    "createdAt": "2026-04-24",
+    "images": [
+      {
+        "name": "urun-1007",
+        "icon": "💡",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1007-2",
+        "icon": "💡",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1007-3",
+        "icon": "💡",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1008",
+    "brand": "Kovacı",
+    "name": "Paspas ve Kova Seti",
+    "price": 449,
+    "rating": 4.4,
+    "reviewCount": 39,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1008",
+      "icon": "🧹",
+      "background": "#fff"
+    },
+    "brandSlug": "kovaci",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "temizlik-urunleri",
+    "description": "Kovacı Paspas ve Kova Seti, Temizlik Ürünleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kovacı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Temizlik Ürünleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 5,
+    "soldCount": 198,
+    "createdAt": "2026-05-13",
+    "images": [
+      {
+        "name": "urun-1008",
+        "icon": "🧹",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1008-2",
+        "icon": "🧹",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1008-3",
+        "icon": "🧹",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1101",
+    "brand": "Alevia",
+    "name": "3D Elektrikli Şömine 1800 W",
+    "price": 7499,
+    "rating": 4.7,
+    "reviewCount": 54,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1101",
+      "icon": "🔥",
+      "background": "#fff"
+    },
+    "brandSlug": "alevia",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "elektrikli-isiticilar",
+    "description": "Alevia 3D Elektrikli Şömine 1800 W, Elektrikli Isıtıcılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Alevia"
+      },
+      {
+        "label": "Kategori",
+        "value": "Elektrikli Isıtıcılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 76,
+    "soldCount": 266,
+    "createdAt": "2026-05-12",
+    "images": [
+      {
+        "name": "urun-1101",
+        "icon": "🔥",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1101-2",
+        "icon": "🔥",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1101-3",
+        "icon": "🔥",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1102",
+    "brand": "Isıtan",
+    "name": "Taşınabilir Dış Mekan Isıtıcı 2500 W",
+    "price": 9990,
+    "rating": 3.7,
+    "reviewCount": 7,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1102",
+      "icon": "🏮",
+      "background": "#fff"
+    },
+    "brandSlug": "isitan",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "elektrikli-isiticilar",
+    "description": "Isıtan Taşınabilir Dış Mekan Isıtıcı 2500 W, Elektrikli Isıtıcılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Isıtan"
+      },
+      {
+        "label": "Kategori",
+        "value": "Elektrikli Isıtıcılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 0,
+    "soldCount": 48,
+    "createdAt": "2026-11-05",
+    "images": [
+      {
+        "name": "urun-1102",
+        "icon": "🏮",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1102-2",
+        "icon": "🏮",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1102-3",
+        "icon": "🏮",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1103",
+    "brand": "Raksel",
+    "name": "Fanlı Isıtıcı 2000 W Beyaz",
+    "price": 1349,
+    "rating": 4.4,
+    "reviewCount": 148,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1103",
+      "icon": "🌡️",
+      "background": "#fff"
+    },
+    "brandSlug": "raksel",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "elektrikli-isiticilar",
+    "description": "Raksel Fanlı Isıtıcı 2000 W Beyaz, Elektrikli Isıtıcılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Raksel"
+      },
+      {
+        "label": "Kategori",
+        "value": "Elektrikli Isıtıcılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 37,
+    "soldCount": 609,
+    "createdAt": "2026-04-27",
+    "images": [
+      {
+        "name": "urun-1103",
+        "icon": "🌡️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1103-2",
+        "icon": "🌡️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1103-3",
+        "icon": "🌡️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1104",
+    "brand": "Isıtan",
+    "name": "Kızılötesi Isıtıcı Siyah",
+    "price": 1249,
+    "rating": 4.4,
+    "reviewCount": 26,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1104",
+      "icon": "♨️",
+      "background": "#fff"
+    },
+    "brandSlug": "isitan",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "elektrikli-isiticilar",
+    "description": "Isıtan Kızılötesi Isıtıcı Siyah, Elektrikli Isıtıcılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Isıtan"
+      },
+      {
+        "label": "Kategori",
+        "value": "Elektrikli Isıtıcılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 81,
+    "soldCount": 137,
+    "createdAt": "2026-10-21",
+    "images": [
+      {
+        "name": "urun-1104",
+        "icon": "♨️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1104-2",
+        "icon": "♨️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1104-3",
+        "icon": "♨️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1105",
+    "brand": "Nemsiz",
+    "name": "Nem Alma Cihazı 1 L",
+    "price": 589.9,
+    "rating": 3.7,
+    "reviewCount": 8,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1105",
+      "icon": "💧",
+      "background": "#fff"
+    },
+    "brandSlug": "nemsiz",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "elektrikli-isiticilar",
+    "description": "Nemsiz Nem Alma Cihazı 1 L, Elektrikli Isıtıcılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Nemsiz"
+      },
+      {
+        "label": "Kategori",
+        "value": "Elektrikli Isıtıcılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 54,
+    "soldCount": 56,
+    "createdAt": "2026-09-22",
+    "images": [
+      {
+        "name": "urun-1105",
+        "icon": "💧",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1105-2",
+        "icon": "💧",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1105-3",
+        "icon": "💧",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1106",
+    "brand": "Alevia",
+    "name": "Turbo Konvektör 2000 W",
+    "price": 2199,
+    "rating": 4.4,
+    "reviewCount": 64,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1106",
+      "icon": "🌬️",
+      "background": "#fff"
+    },
+    "brandSlug": "alevia",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "elektrikli-isiticilar",
+    "description": "Alevia Turbo Konvektör 2000 W, Elektrikli Isıtıcılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Alevia"
+      },
+      {
+        "label": "Kategori",
+        "value": "Elektrikli Isıtıcılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 57,
+    "soldCount": 277,
+    "createdAt": "2026-05-19",
+    "images": [
+      {
+        "name": "urun-1106",
+        "icon": "🌬️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1106-2",
+        "icon": "🌬️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1106-3",
+        "icon": "🌬️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1107",
+    "brand": "Raksel",
+    "name": "Yağlı Radyatör 9 Dilim",
+    "price": 2899,
+    "rating": 4.5,
+    "reviewCount": 33,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1107",
+      "icon": "🛢️",
+      "background": "#fff"
+    },
+    "brandSlug": "raksel",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "elektrikli-isiticilar",
+    "description": "Raksel Yağlı Radyatör 9 Dilim, Elektrikli Isıtıcılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Raksel"
+      },
+      {
+        "label": "Kategori",
+        "value": "Elektrikli Isıtıcılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 38,
+    "soldCount": 166,
+    "createdAt": "2026-10-10",
+    "images": [
+      {
+        "name": "urun-1107",
+        "icon": "🛢️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1107-2",
+        "icon": "🛢️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1107-3",
+        "icon": "🛢️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1201",
+    "brand": "Akarsu",
+    "name": "Baston Boru Evye Bataryası",
+    "price": 1399.3,
+    "rating": 4.5,
+    "reviewCount": 9,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1201",
+      "icon": "🚰",
+      "background": "#fff"
+    },
+    "oldPrice": 1999,
+    "badge": "Yeni Ürün",
+    "brandSlug": "akarsu",
+    "categorySlug": "banyo",
+    "subcategorySlug": "bataryalar",
+    "description": "Akarsu Baston Boru Evye Bataryası, Bataryalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Akarsu"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bataryalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 56,
+    "soldCount": 67,
+    "createdAt": "2026-08-06",
+    "images": [
+      {
+        "name": "urun-1201",
+        "icon": "🚰",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1201-2",
+        "icon": "🚰",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1201-3",
+        "icon": "🚰",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1202",
+    "brand": "Seramo",
+    "name": "Gömme Rezervuar Seti + Panel",
+    "price": 6239,
+    "rating": 5,
+    "reviewCount": 17,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1202",
+      "icon": "🚽",
+      "background": "#fff"
+    },
+    "badge": "Mağazaların En Çok Satanı",
+    "brandSlug": "seramo",
+    "categorySlug": "banyo",
+    "subcategorySlug": "klozet-ve-rezervuar",
+    "description": "Seramo Gömme Rezervuar Seti + Panel, Klozet ve Rezervuar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Seramo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Klozet ve Rezervuar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 43,
+    "soldCount": 72,
+    "createdAt": "2026-05-03",
+    "images": [
+      {
+        "name": "urun-1202",
+        "icon": "🚽",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1202-2",
+        "icon": "🚽",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1202-3",
+        "icon": "🚽",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1203",
+    "brand": "Akarsu",
+    "name": "3 Fonksiyonlu El Duşu Krom",
+    "price": 949.9,
+    "rating": 4.5,
+    "reviewCount": 22,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1203",
+      "icon": "🚿",
+      "background": "#fff"
+    },
+    "badge": "Mağazaların En Çok Satanı",
+    "brandSlug": "akarsu",
+    "categorySlug": "banyo",
+    "subcategorySlug": "bataryalar",
+    "description": "Akarsu 3 Fonksiyonlu El Duşu Krom, Bataryalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Akarsu"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bataryalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 13,
+    "soldCount": 139,
+    "createdAt": "2026-06-22",
+    "images": [
+      {
+        "name": "urun-1203",
+        "icon": "🚿",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1203-2",
+        "icon": "🚿",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1203-3",
+        "icon": "🚿",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1204",
+    "brand": "Borucu",
+    "name": "Esnek Sifon Beyaz",
+    "price": 259.9,
+    "rating": 5,
+    "reviewCount": 14,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1204",
+      "icon": "🧻",
+      "background": "#fff"
+    },
+    "badge": "Yıldızı Bol",
+    "brandSlug": "borucu",
+    "categorySlug": "banyo",
+    "subcategorySlug": "lavabo",
+    "description": "Borucu Esnek Sifon Beyaz, Lavabo kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Borucu"
+      },
+      {
+        "label": "Kategori",
+        "value": "Lavabo"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 86,
+    "soldCount": 70,
+    "createdAt": "2026-07-29",
+    "images": [
+      {
+        "name": "urun-1204",
+        "icon": "🧻",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1204-2",
+        "icon": "🧻",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1204-3",
+        "icon": "🧻",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1205",
+    "brand": "Akarsu",
+    "name": "Filtreli Ara Musluk",
+    "price": 549.9,
+    "rating": 4.7,
+    "reviewCount": 37,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1205",
+      "icon": "🔩",
+      "background": "#fff"
+    },
+    "badge": "Yıldızı Bol",
+    "brandSlug": "akarsu",
+    "categorySlug": "banyo",
+    "subcategorySlug": "bataryalar",
+    "description": "Akarsu Filtreli Ara Musluk, Bataryalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Akarsu"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bataryalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 59,
+    "soldCount": 188,
+    "createdAt": "2026-10-12",
+    "images": [
+      {
+        "name": "urun-1205",
+        "icon": "🔩",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1205-2",
+        "icon": "🔩",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1205-3",
+        "icon": "🔩",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1206",
+    "brand": "Seramo",
+    "name": "İkili Ara Musluk Krom",
+    "price": 799,
+    "rating": 4.6,
+    "reviewCount": 124,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1206",
+      "icon": "🪠",
+      "background": "#fff"
+    },
+    "badge": "Mağazaların En Çok Satanı",
+    "brandSlug": "seramo",
+    "categorySlug": "banyo",
+    "subcategorySlug": "bataryalar",
+    "description": "Seramo İkili Ara Musluk Krom, Bataryalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Seramo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bataryalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 58,
+    "soldCount": 496,
+    "createdAt": "2026-09-27",
+    "images": [
+      {
+        "name": "urun-1206",
+        "icon": "🪠",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1206-2",
+        "icon": "🪠",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1206-3",
+        "icon": "🪠",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1207",
+    "brand": "Aynalı",
+    "name": "Işıklı Banyo Aynası 60 cm",
+    "price": 1890,
+    "rating": 4.3,
+    "reviewCount": 18,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1207",
+      "icon": "🪞",
+      "background": "#fff"
+    },
+    "brandSlug": "aynali",
+    "categorySlug": "banyo",
+    "subcategorySlug": "banyo-dolaplari",
+    "description": "Aynalı Işıklı Banyo Aynası 60 cm, Banyo Dolapları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Aynalı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Banyo Dolapları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 71,
+    "soldCount": 97,
+    "createdAt": "2026-09-01",
+    "images": [
+      {
+        "name": "urun-1207",
+        "icon": "🪞",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1207-2",
+        "icon": "🪞",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1207-3",
+        "icon": "🪞",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1301",
+    "brand": "Yeşilce",
+    "name": "Genel Kullanım Toprağı 3 L",
+    "price": 54.9,
+    "rating": 4.5,
+    "reviewCount": 2,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1301",
+      "icon": "🪴",
+      "background": "#fff"
+    },
+    "brandSlug": "yesilce",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "toprak-ve-bitki",
+    "description": "Yeşilce Genel Kullanım Toprağı 3 L, Toprak ve Bitki kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yeşilce"
+      },
+      {
+        "label": "Kategori",
+        "value": "Toprak ve Bitki"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 25,
+    "soldCount": 25,
+    "createdAt": "2026-04-11",
+    "images": [
+      {
+        "name": "urun-1301",
+        "icon": "🪴",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1301-2",
+        "icon": "🪴",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1301-3",
+        "icon": "🪴",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1302",
+    "brand": "Yeşilce",
+    "name": "Orkide Toprağı 5 L",
+    "price": 259.9,
+    "rating": 4.9,
+    "reviewCount": 11,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1302",
+      "icon": "🌸",
+      "background": "#fff"
+    },
+    "badge": "Yıldızı Bol",
+    "brandSlug": "yesilce",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "toprak-ve-bitki",
+    "description": "Yeşilce Orkide Toprağı 5 L, Toprak ve Bitki kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yeşilce"
+      },
+      {
+        "label": "Kategori",
+        "value": "Toprak ve Bitki"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 56,
+    "soldCount": 47,
+    "createdAt": "2026-04-02",
+    "images": [
+      {
+        "name": "urun-1302",
+        "icon": "🌸",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1302-2",
+        "icon": "🌸",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1302-3",
+        "icon": "🌸",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1303",
+    "brand": "Kampora",
+    "name": "Çift Kişilik Şişme Yatak",
+    "price": 3299,
+    "rating": 4.6,
+    "reviewCount": 95,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1303",
+      "icon": "🛏️",
+      "background": "#fff"
+    },
+    "badge": "Çok Favorilenen",
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "kamp-malzemeleri",
+    "description": "Kampora Çift Kişilik Şişme Yatak, Kamp Malzemeleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kamp Malzemeleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 43,
+    "soldCount": 390,
+    "createdAt": "2026-04-16",
+    "images": [
+      {
+        "name": "urun-1303",
+        "icon": "🛏️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1303-2",
+        "icon": "🛏️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1303-3",
+        "icon": "🛏️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1304",
+    "brand": "Yeşilce",
+    "name": "Humus Katkılı Toprak 20 L",
+    "price": 489.9,
+    "rating": 4.7,
+    "reviewCount": 33,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1304",
+      "icon": "🌱",
+      "background": "#fff"
+    },
+    "badge": "Mağazaların En Çok Satanı",
+    "brandSlug": "yesilce",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "toprak-ve-bitki",
+    "description": "Yeşilce Humus Katkılı Toprak 20 L, Toprak ve Bitki kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yeşilce"
+      },
+      {
+        "label": "Kategori",
+        "value": "Toprak ve Bitki"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 22,
+    "soldCount": 159,
+    "createdAt": "2026-05-02",
+    "images": [
+      {
+        "name": "urun-1304",
+        "icon": "🌱",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1304-2",
+        "icon": "🌱",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1304-3",
+        "icon": "🌱",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1305",
+    "brand": "Yeşilce",
+    "name": "Yeşil Bitki Toprağı 10 L",
+    "price": 329,
+    "rating": 4.9,
+    "reviewCount": 13,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1305",
+      "icon": "🌿",
+      "background": "#fff"
+    },
+    "badge": "Yıldızı Bol",
+    "brandSlug": "yesilce",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "toprak-ve-bitki",
+    "description": "Yeşilce Yeşil Bitki Toprağı 10 L, Toprak ve Bitki kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yeşilce"
+      },
+      {
+        "label": "Kategori",
+        "value": "Toprak ve Bitki"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 3,
+    "soldCount": 77,
+    "createdAt": "2026-11-18",
+    "images": [
+      {
+        "name": "urun-1305",
+        "icon": "🌿",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1305-2",
+        "icon": "🌿",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1305-3",
+        "icon": "🌿",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1306",
+    "brand": "Kampora",
+    "name": "Katlanır Kamp Sandalyesi",
+    "price": 899,
+    "rating": 4.6,
+    "reviewCount": 208,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1306",
+      "icon": "🏕️",
+      "background": "#fff"
+    },
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "kamp-malzemeleri",
+    "description": "Kampora Katlanır Kamp Sandalyesi, Kamp Malzemeleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kamp Malzemeleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 27,
+    "soldCount": 866,
+    "createdAt": "2026-06-26",
+    "images": [
+      {
+        "name": "urun-1306",
+        "icon": "🏕️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1306-2",
+        "icon": "🏕️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1306-3",
+        "icon": "🏕️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1307",
+    "brand": "Yeşilce",
+    "name": "Bahçe Hortumu 20 m",
+    "price": 649,
+    "rating": 4.4,
+    "reviewCount": 41,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1307",
+      "icon": "🐍",
+      "background": "#fff"
+    },
+    "brandSlug": "yesilce",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "bahce-makineleri",
+    "description": "Yeşilce Bahçe Hortumu 20 m, Bahçe Makineleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yeşilce"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bahçe Makineleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 67,
+    "soldCount": 222,
+    "createdAt": "2026-10-04",
+    "images": [
+      {
+        "name": "urun-1307",
+        "icon": "🐍",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1307-2",
+        "icon": "🐍",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1307-3",
+        "icon": "🐍",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1401",
+    "brand": "Renkli",
+    "name": "Silikonlu İpek Mat Boya 1 L",
+    "price": 1589.9,
+    "rating": 4.9,
+    "reviewCount": 31,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "oldPrice": 1899,
+    "badge": "İndirimli Ürün",
+    "brandSlug": "renkli",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "ic-cephe-boyalar",
+    "description": "Renkli Silikonlu İpek Mat Boya 1 L, İç Cephe Boyalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Renkli"
+      },
+      {
+        "label": "Kategori",
+        "value": "İç Cephe Boyalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 47,
+    "soldCount": 147,
+    "createdAt": "2026-04-29",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1402",
+    "brand": "Tornex",
+    "name": "105 Parça El Aleti Seti",
+    "price": 1799,
+    "rating": 4.2,
+    "reviewCount": 62,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1402",
+      "icon": "🧰",
+      "background": "#fff"
+    },
+    "oldPrice": 2049,
+    "badge": "İndirimli Ürün",
+    "brandSlug": "tornex",
+    "categorySlug": "hirdavat-el-aletleri-ve-oto",
+    "subcategorySlug": "el-aletleri",
+    "description": "Tornex 105 Parça El Aleti Seti, El Aletleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "El Aletleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 87,
+    "soldCount": 294,
+    "createdAt": "2026-07-22",
+    "images": [
+      {
+        "name": "urun-1402",
+        "icon": "🧰",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1402-2",
+        "icon": "🧰",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1402-3",
+        "icon": "🧰",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1403",
+    "brand": "Ahşapça",
+    "name": "Bohem Sandalye 1 Adet",
+    "price": 2450,
+    "rating": 4.2,
+    "reviewCount": 6,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1403",
+      "icon": "🪑",
+      "background": "#fff"
+    },
+    "oldPrice": 4900,
+    "badge": "İndirimli Ürün",
+    "brandSlug": "ahsapca",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "bahce-mobilyalari",
+    "description": "Ahşapça Bohem Sandalye 1 Adet, Bahçe Mobilyaları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Ahşapça"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bahçe Mobilyaları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 38,
+    "soldCount": 59,
+    "createdAt": "2026-03-29",
+    "images": [
+      {
+        "name": "urun-1403",
+        "icon": "🪑",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1403-2",
+        "icon": "🪑",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1403-3",
+        "icon": "🪑",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1404",
+    "brand": "Akarsu",
+    "name": "Evye Bataryası Mat Siyah",
+    "price": 1299,
+    "rating": 4.5,
+    "reviewCount": 12,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1404",
+      "icon": "🚰",
+      "background": "#fff"
+    },
+    "oldPrice": 1859,
+    "badge": "İndirimli Ürün",
+    "brandSlug": "akarsu",
+    "categorySlug": "mutfak",
+    "subcategorySlug": "eviye",
+    "description": "Akarsu Evye Bataryası Mat Siyah, Eviye kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Akarsu"
+      },
+      {
+        "label": "Kategori",
+        "value": "Eviye"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 33,
+    "soldCount": 92,
+    "createdAt": "2026-03-26",
+    "images": [
+      {
+        "name": "urun-1404",
+        "icon": "🚰",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1404-2",
+        "icon": "🚰",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1404-3",
+        "icon": "🚰",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1405",
+    "brand": "Camsı",
+    "name": "Vakum Kapaklı Kavanoz 12 Adet",
+    "price": 1299.9,
+    "rating": 4.3,
+    "reviewCount": 3,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1405",
+      "icon": "🫙",
+      "background": "#fff"
+    },
+    "oldPrice": 1739,
+    "badge": "İndirimli Ürün",
+    "brandSlug": "camsi",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "saklama-kutulari",
+    "description": "Camsı Vakum Kapaklı Kavanoz 12 Adet, Saklama Kutuları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Camsı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Saklama Kutuları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 19,
+    "soldCount": 26,
+    "createdAt": "2026-09-09",
+    "images": [
+      {
+        "name": "urun-1405",
+        "icon": "🫙",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1405-2",
+        "icon": "🫙",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1405-3",
+        "icon": "🫙",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1406",
+    "brand": "Voltera",
+    "name": "Alkalin Düğme Pil 4'lü",
+    "price": 139.9,
+    "rating": 4,
+    "reviewCount": 5,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1406",
+      "icon": "🔋",
+      "background": "#fff"
+    },
+    "oldPrice": 152,
+    "badge": "İndirimli Ürün",
+    "brandSlug": "voltera",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "elektrik-malzemeleri",
+    "description": "Voltera Alkalin Düğme Pil 4'lü, Elektrik Malzemeleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Voltera"
+      },
+      {
+        "label": "Kategori",
+        "value": "Elektrik Malzemeleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 0,
+    "soldCount": 28,
+    "createdAt": "2026-06-05",
+    "images": [
+      {
+        "name": "urun-1406",
+        "icon": "🔋",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1406-2",
+        "icon": "🔋",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1406-3",
+        "icon": "🔋",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1407",
+    "brand": "Lumina",
+    "name": "Masa Lambası Ahşap Ayaklı",
+    "price": 749,
+    "rating": 4.6,
+    "reviewCount": 28,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1407",
+      "icon": "💡",
+      "background": "#fff"
+    },
+    "oldPrice": 999,
+    "badge": "İndirimli Ürün",
+    "brandSlug": "lumina",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "abajur",
+    "description": "Lumina Masa Lambası Ahşap Ayaklı, Abajur kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Abajur"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 24,
+    "soldCount": 145,
+    "createdAt": "2026-09-26",
+    "images": [
+      {
+        "name": "urun-1407",
+        "icon": "💡",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1407-2",
+        "icon": "💡",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1407-3",
+        "icon": "💡",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1501",
+    "brand": "Ahşapça",
+    "name": "Ranza Çift Katlı Beyaz",
+    "price": 17990,
+    "rating": 4.8,
+    "reviewCount": 21,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1501",
+      "icon": "🛏️",
+      "background": "#fff"
+    },
+    "oldPrice": 21165,
+    "badge": "İndirimli Ürün",
+    "brandSlug": "ahsapca",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "yatak-ve-ranza",
+    "description": "Ahşapça Ranza Çift Katlı Beyaz, Yatak ve Ranza kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Ahşapça"
+      },
+      {
+        "label": "Kategori",
+        "value": "Yatak ve Ranza"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 57,
+    "soldCount": 122,
+    "createdAt": "2026-03-20",
+    "images": [
+      {
+        "name": "urun-1501",
+        "icon": "🛏️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1501-2",
+        "icon": "🛏️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1501-3",
+        "icon": "🛏️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1502",
+    "brand": "Tornex",
+    "name": "Daire Testere 1500 W",
+    "price": 2899,
+    "rating": 4.7,
+    "reviewCount": 88,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1502",
+      "icon": "🪚",
+      "background": "#fff"
+    },
+    "badge": "Çok Favorilenen",
+    "brandSlug": "tornex",
+    "categorySlug": "elektrikli-el-aletleri",
+    "subcategorySlug": "testereler",
+    "description": "Tornex Daire Testere 1500 W, Testereler kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "Testereler"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 25,
+    "soldCount": 392,
+    "createdAt": "2026-11-15",
+    "images": [
+      {
+        "name": "urun-1502",
+        "icon": "🪚",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1502-2",
+        "icon": "🪚",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1502-3",
+        "icon": "🪚",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1503",
+    "brand": "Tornex",
+    "name": "Gönye Kesme Makinesi",
+    "price": 7299,
+    "rating": 4.6,
+    "reviewCount": 47,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1503",
+      "icon": "⚙️",
+      "background": "#fff"
+    },
+    "badge": "Mağazaların En Çok Satanı",
+    "brandSlug": "tornex",
+    "categorySlug": "elektrikli-el-aletleri",
+    "subcategorySlug": "testereler",
+    "description": "Tornex Gönye Kesme Makinesi, Testereler kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "Testereler"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 33,
+    "soldCount": 206,
+    "createdAt": "2026-05-26",
+    "images": [
+      {
+        "name": "urun-1503",
+        "icon": "⚙️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1503-2",
+        "icon": "⚙️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1503-3",
+        "icon": "⚙️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1504",
+    "brand": "Kampora",
+    "name": "Yüksek Sırtlı Kamp Sandalyesi",
+    "price": 1249,
+    "rating": 4.8,
+    "reviewCount": 478,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1504",
+      "icon": "🏕️",
+      "background": "#fff"
+    },
+    "badge": "Çok Favorilenen",
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "kamp-malzemeleri",
+    "description": "Kampora Yüksek Sırtlı Kamp Sandalyesi, Kamp Malzemeleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kamp Malzemeleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 79,
+    "soldCount": 1933,
+    "createdAt": "2026-09-29",
+    "images": [
+      {
+        "name": "urun-1504",
+        "icon": "🏕️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1504-2",
+        "icon": "🏕️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1504-3",
+        "icon": "🏕️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1505",
+    "brand": "Yeşilce",
+    "name": "Çim Biçme Makinesi 1700 W",
+    "price": 6799,
+    "rating": 4.5,
+    "reviewCount": 59,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1505",
+      "icon": "🌾",
+      "background": "#fff"
+    },
+    "badge": "Çok Favorilenen",
+    "brandSlug": "yesilce",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "bahce-makineleri",
+    "description": "Yeşilce Çim Biçme Makinesi 1700 W, Bahçe Makineleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yeşilce"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bahçe Makineleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 45,
+    "soldCount": 269,
+    "createdAt": "2026-03-16",
+    "images": [
+      {
+        "name": "urun-1505",
+        "icon": "🌾",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1505-2",
+        "icon": "🌾",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1505-3",
+        "icon": "🌾",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1506",
+    "brand": "Yeşilce",
+    "name": "Ayarlı Budama Makası",
+    "price": 529.9,
+    "rating": 4.7,
+    "reviewCount": 36,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1506",
+      "icon": "✂️",
+      "background": "#fff"
+    },
+    "badge": "Çok Favorilenen",
+    "brandSlug": "yesilce",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "bahce-makineleri",
+    "description": "Yeşilce Ayarlı Budama Makası, Bahçe Makineleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yeşilce"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bahçe Makineleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 91,
+    "soldCount": 148,
+    "createdAt": "2026-06-28",
+    "images": [
+      {
+        "name": "urun-1506",
+        "icon": "✂️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1506-2",
+        "icon": "✂️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1506-3",
+        "icon": "✂️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "1507",
+    "brand": "Lumina",
+    "name": "Lambader Siyah Metal",
+    "price": 1890,
+    "rating": 4.8,
+    "reviewCount": 25,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1507",
+      "icon": "💡",
+      "background": "#fff"
+    },
+    "badge": "Yıldızı Bol",
+    "brandSlug": "lumina",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "abajur",
+    "description": "Lumina Lambader Siyah Metal, Abajur kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Abajur"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 17,
+    "soldCount": 136,
+    "createdAt": "2026-05-04",
+    "images": [
+      {
+        "name": "urun-1507",
+        "icon": "💡",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1507-2",
+        "icon": "💡",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1507-3",
+        "icon": "💡",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2001",
+    "brand": "Ahşapça",
+    "name": "Üçlü Koltuk Keten Kumaş",
+    "price": 18990,
+    "rating": 3.9,
+    "reviewCount": 127,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p1",
+      "icon": "🛋️",
+      "background": "#fff"
+    },
+    "brandSlug": "ahsapca",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "koltuk-takimlari",
+    "description": "Ahşapça Üçlü Koltuk Keten Kumaş, Koltuk Takımları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Ahşapça"
+      },
+      {
+        "label": "Kategori",
+        "value": "Koltuk Takımları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Gri",
+          "Bej",
+          "Lacivert"
+        ]
+      }
+    ],
+    "stock": 42,
+    "soldCount": 557,
+    "createdAt": "2026-05-08",
+    "images": [
+      {
+        "name": "vitrin-p1",
+        "icon": "🛋️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p1-2",
+        "icon": "🛋️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p1-3",
+        "icon": "🛋️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2002",
+    "brand": "Ahşapça",
+    "name": "Tekli Berjer Ahşap Ayaklı",
+    "price": 6490,
+    "oldPrice": 8890,
+    "badge": "İndirimli Ürün",
+    "rating": 4.2,
+    "reviewCount": 15,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p1",
+      "icon": "🛋️",
+      "background": "#fff"
+    },
+    "brandSlug": "ahsapca",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "koltuk-takimlari",
+    "description": "Ahşapça Tekli Berjer Ahşap Ayaklı, Koltuk Takımları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Ahşapça"
+      },
+      {
+        "label": "Kategori",
+        "value": "Koltuk Takımları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Hardal",
+          "Yeşil"
+        ]
+      }
+    ],
+    "stock": 8,
+    "soldCount": 105,
+    "createdAt": "2026-05-05",
+    "images": [
+      {
+        "name": "vitrin-p1",
+        "icon": "🛋️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p1-2",
+        "icon": "🛋️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p1-3",
+        "icon": "🛋️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2003",
+    "brand": "Evora",
+    "name": "Köşe Koltuk Yataklı",
+    "price": 27990,
+    "rating": 3.8,
+    "reviewCount": 58,
+    "freeShipping": true,
+    "image": {
+      "name": "banner-b6",
+      "icon": "🛋️",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "koltuk-takimlari",
+    "description": "Evora Köşe Koltuk Yataklı, Koltuk Takımları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Koltuk Takımları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Yön",
+        "options": [
+          "Sağ",
+          "Sol"
+        ]
+      }
+    ],
+    "stock": 42,
+    "soldCount": 242,
+    "createdAt": "2026-10-15",
+    "images": [
+      {
+        "name": "banner-b6",
+        "icon": "🛋️",
+        "background": "#fff"
+      },
+      {
+        "name": "banner-b6-2",
+        "icon": "🛋️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "banner-b6-3",
+        "icon": "🛋️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2004",
+    "brand": "Evora",
+    "name": "TV Ünitesi 160 cm",
+    "price": 3990,
+    "oldPrice": 5105,
+    "badge": "İndirimli Ürün",
+    "rating": 4.5,
+    "reviewCount": 45,
+    "freeShipping": true,
+    "image": {
+      "name": "blog-tv-duvari",
+      "icon": "📺",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "tv-uniteleri",
+    "description": "Evora TV Ünitesi 160 cm, TV Üniteleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "TV Üniteleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Ceviz",
+          "Antrasit"
+        ]
+      }
+    ],
+    "stock": 14,
+    "soldCount": 231,
+    "createdAt": "2026-11-18",
+    "images": [
+      {
+        "name": "blog-tv-duvari",
+        "icon": "📺",
+        "background": "#fff"
+      },
+      {
+        "name": "blog-tv-duvari-2",
+        "icon": "📺",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "blog-tv-duvari-3",
+        "icon": "📺",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2005",
+    "brand": "Ahşapça",
+    "name": "Duvara Monte TV Ünitesi 180 cm",
+    "price": 5290,
+    "rating": 4,
+    "reviewCount": 38,
+    "freeShipping": true,
+    "image": {
+      "name": "blog-tv-duvari",
+      "icon": "📺",
+      "background": "#fff"
+    },
+    "brandSlug": "ahsapca",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "tv-uniteleri",
+    "description": "Ahşapça Duvara Monte TV Ünitesi 180 cm, TV Üniteleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Ahşapça"
+      },
+      {
+        "label": "Kategori",
+        "value": "TV Üniteleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Ceviz",
+          "Meşe"
+        ]
+      }
+    ],
+    "stock": 65,
+    "soldCount": 178,
+    "createdAt": "2026-05-31",
+    "images": [
+      {
+        "name": "blog-tv-duvari",
+        "icon": "📺",
+        "background": "#fff"
+      },
+      {
+        "name": "blog-tv-duvari-2",
+        "icon": "📺",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "blog-tv-duvari-3",
+        "icon": "📺",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2006",
+    "brand": "Evora",
+    "name": "3 Kapaklı Gardırop",
+    "price": 7990,
+    "oldPrice": 8936,
+    "badge": "İndirimli Ürün",
+    "rating": 3.8,
+    "reviewCount": 18,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p5",
+      "icon": "🗄️",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "gardiroplar",
+    "description": "Evora 3 Kapaklı Gardırop, Gardıroplar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Gardıroplar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Meşe"
+        ]
+      }
+    ],
+    "stock": 8,
+    "soldCount": 131,
+    "createdAt": "2026-09-18",
+    "images": [
+      {
+        "name": "vitrin-p5",
+        "icon": "🗄️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p5-2",
+        "icon": "🗄️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p5-3",
+        "icon": "🗄️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2007",
+    "brand": "Evora",
+    "name": "Sürgülü Gardırop Aynalı",
+    "price": 13490,
+    "oldPrice": 15699,
+    "badge": "İndirimli Ürün",
+    "rating": 4.2,
+    "reviewCount": 67,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p5",
+      "icon": "🗄️",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "gardiroplar",
+    "description": "Evora Sürgülü Gardırop Aynalı, Gardıroplar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Gardıroplar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Antrasit"
+        ]
+      }
+    ],
+    "stock": 91,
+    "soldCount": 310,
+    "createdAt": "2026-06-24",
+    "images": [
+      {
+        "name": "vitrin-p5",
+        "icon": "🗄️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p5-2",
+        "icon": "🗄️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p5-3",
+        "icon": "🗄️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2008",
+    "brand": "Ahşapça",
+    "name": "Çok Amaçlı Dolap 4 Raflı",
+    "price": 3150,
+    "oldPrice": 3732,
+    "badge": "İndirimli Ürün",
+    "rating": 4.8,
+    "reviewCount": 107,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p5",
+      "icon": "🗄️",
+      "background": "#fff"
+    },
+    "brandSlug": "ahsapca",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "gardiroplar",
+    "description": "Ahşapça Çok Amaçlı Dolap 4 Raflı, Gardıroplar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Ahşapça"
+      },
+      {
+        "label": "Kategori",
+        "value": "Gardıroplar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Kahverengi"
+        ]
+      }
+    ],
+    "stock": 10,
+    "soldCount": 471,
+    "createdAt": "2026-05-11",
+    "images": [
+      {
+        "name": "vitrin-p5",
+        "icon": "🗄️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p5-2",
+        "icon": "🗄️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p5-3",
+        "icon": "🗄️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2009",
+    "brand": "Evora",
+    "name": "Raflı Çalışma Masası 120 cm",
+    "price": 2890,
+    "oldPrice": 3277,
+    "badge": "İndirimli Ürün",
+    "rating": 4.2,
+    "reviewCount": 32,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p10",
+      "icon": "🖥️",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "calisma-masalari",
+    "description": "Evora Raflı Çalışma Masası 120 cm, Çalışma Masaları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Çalışma Masaları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Ceviz"
+        ]
+      }
+    ],
+    "stock": 60,
+    "soldCount": 161,
+    "createdAt": "2026-04-08",
+    "images": [
+      {
+        "name": "vitrin-p10",
+        "icon": "🖥️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p10-2",
+        "icon": "🖥️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p10-3",
+        "icon": "🖥️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2010",
+    "brand": "Evora",
+    "name": "Ayarlanabilir Çalışma Masası",
+    "price": 8990,
+    "rating": 4.8,
+    "reviewCount": 73,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p10",
+      "icon": "🖥️",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "calisma-masalari",
+    "description": "Evora Ayarlanabilir Çalışma Masası, Çalışma Masaları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Çalışma Masaları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Siyah",
+          "Beyaz"
+        ]
+      }
+    ],
+    "stock": 60,
+    "soldCount": 322,
+    "createdAt": "2026-07-15",
+    "images": [
+      {
+        "name": "vitrin-p10",
+        "icon": "🖥️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p10-2",
+        "icon": "🖥️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p10-3",
+        "icon": "🖥️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2011",
+    "brand": "Ahşapça",
+    "name": "Katlanır Laptop Masası",
+    "price": 990,
+    "rating": 5,
+    "reviewCount": 88,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p10",
+      "icon": "🖥️",
+      "background": "#fff"
+    },
+    "brandSlug": "ahsapca",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "calisma-masalari",
+    "description": "Ahşapça Katlanır Laptop Masası, Çalışma Masaları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Ahşapça"
+      },
+      {
+        "label": "Kategori",
+        "value": "Çalışma Masaları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 82,
+    "soldCount": 371,
+    "createdAt": "2026-03-20",
+    "images": [
+      {
+        "name": "vitrin-p10",
+        "icon": "🖥️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p10-2",
+        "icon": "🖥️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p10-3",
+        "icon": "🖥️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2012",
+    "brand": "Evora",
+    "name": "Tek Kişilik Baza Sandıklı",
+    "price": 6990,
+    "rating": 4.9,
+    "reviewCount": 136,
+    "freeShipping": true,
+    "image": {
+      "name": "banner-b4",
+      "icon": "🛏️",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "yatak-ve-ranza",
+    "description": "Evora Tek Kişilik Baza Sandıklı, Yatak ve Ranza kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Yatak ve Ranza"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Ölçü",
+        "options": [
+          "90x190",
+          "100x200"
+        ]
+      }
+    ],
+    "stock": 80,
+    "soldCount": 576,
+    "createdAt": "2026-12-09",
+    "images": [
+      {
+        "name": "banner-b4",
+        "icon": "🛏️",
+        "background": "#fff"
+      },
+      {
+        "name": "banner-b4-2",
+        "icon": "🛏️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "banner-b4-3",
+        "icon": "🛏️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2013",
+    "brand": "Evora",
+    "name": "Çift Kişilik Ortopedik Yatak",
+    "price": 11990,
+    "rating": 3.9,
+    "reviewCount": 86,
+    "freeShipping": true,
+    "image": {
+      "name": "banner-b4",
+      "icon": "🛏️",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mobilya",
+    "subcategorySlug": "yatak-ve-ranza",
+    "description": "Evora Çift Kişilik Ortopedik Yatak, Yatak ve Ranza kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Yatak ve Ranza"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Ölçü",
+        "options": [
+          "140x190",
+          "150x200",
+          "160x200"
+        ]
+      }
+    ],
+    "stock": 0,
+    "soldCount": 401,
+    "createdAt": "2026-12-17",
+    "images": [
+      {
+        "name": "banner-b4",
+        "icon": "🛏️",
+        "background": "#fff"
+      },
+      {
+        "name": "banner-b4-2",
+        "icon": "🛏️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "banner-b4-3",
+        "icon": "🛏️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2014",
+    "brand": "Kampora",
+    "name": "Balkon Seti 2 Sandalye 1 Masa",
+    "price": 4290,
+    "rating": 4.8,
+    "reviewCount": 8,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1403",
+      "icon": "🪑",
+      "background": "#fff"
+    },
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "bahce-mobilyalari",
+    "description": "Kampora Balkon Seti 2 Sandalye 1 Masa, Bahçe Mobilyaları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bahçe Mobilyaları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Siyah",
+          "Yeşil"
+        ]
+      }
+    ],
+    "stock": 12,
+    "soldCount": 62,
+    "createdAt": "2026-12-05",
+    "images": [
+      {
+        "name": "urun-1403",
+        "icon": "🪑",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1403-2",
+        "icon": "🪑",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1403-3",
+        "icon": "🪑",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2015",
+    "brand": "Kampora",
+    "name": "Rattan Bahçe Oturma Grubu",
+    "price": 21990,
+    "rating": 4.1,
+    "reviewCount": 61,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1403",
+      "icon": "🪑",
+      "background": "#fff"
+    },
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "bahce-mobilyalari",
+    "description": "Kampora Rattan Bahçe Oturma Grubu, Bahçe Mobilyaları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bahçe Mobilyaları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Kahverengi",
+          "Gri"
+        ]
+      }
+    ],
+    "stock": 73,
+    "soldCount": 299,
+    "createdAt": "2026-09-03",
+    "images": [
+      {
+        "name": "urun-1403",
+        "icon": "🪑",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1403-2",
+        "icon": "🪑",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1403-3",
+        "icon": "🪑",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2016",
+    "brand": "Kampora",
+    "name": "Sallanan Bahçe Koltuğu",
+    "price": 7490,
+    "rating": 4.5,
+    "reviewCount": 73,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1403",
+      "icon": "🪑",
+      "background": "#fff"
+    },
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "bahce-mobilyalari",
+    "description": "Kampora Sallanan Bahçe Koltuğu, Bahçe Mobilyaları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bahçe Mobilyaları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 54,
+    "soldCount": 323,
+    "createdAt": "2026-11-22",
+    "images": [
+      {
+        "name": "urun-1403",
+        "icon": "🪑",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1403-2",
+        "icon": "🪑",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1403-3",
+        "icon": "🪑",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2017",
+    "brand": "Kampora",
+    "name": "4 Kişilik Kamp Çadırı",
+    "price": 3990,
+    "oldPrice": 4401,
+    "badge": "İndirimli Ürün",
+    "rating": 4,
+    "reviewCount": 46,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p13",
+      "icon": "⛺",
+      "background": "#fff"
+    },
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "kamp-malzemeleri",
+    "description": "Kampora 4 Kişilik Kamp Çadırı, Kamp Malzemeleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kamp Malzemeleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Yeşil",
+          "Mavi"
+        ]
+      }
+    ],
+    "stock": 50,
+    "soldCount": 243,
+    "createdAt": "2026-07-14",
+    "images": [
+      {
+        "name": "vitrin-p13",
+        "icon": "⛺",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p13-2",
+        "icon": "⛺",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p13-3",
+        "icon": "⛺",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2018",
+    "brand": "Kampora",
+    "name": "Uyku Tulumu -5 Derece",
+    "price": 1290,
+    "rating": 4.9,
+    "reviewCount": 132,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p13",
+      "icon": "⛺",
+      "background": "#fff"
+    },
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "kamp-malzemeleri",
+    "description": "Kampora Uyku Tulumu -5 Derece, Kamp Malzemeleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kamp Malzemeleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Lacivert",
+          "Turuncu"
+        ]
+      }
+    ],
+    "stock": 53,
+    "soldCount": 572,
+    "createdAt": "2026-11-24",
+    "images": [
+      {
+        "name": "vitrin-p13",
+        "icon": "⛺",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p13-2",
+        "icon": "⛺",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p13-3",
+        "icon": "⛺",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2019",
+    "brand": "Kampora",
+    "name": "Katlanır Kamp Masası",
+    "price": 749,
+    "oldPrice": 930,
+    "badge": "İndirimli Ürün",
+    "rating": 4.9,
+    "reviewCount": 93,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1306",
+      "icon": "🏕️",
+      "background": "#fff"
+    },
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "kamp-malzemeleri",
+    "description": "Kampora Katlanır Kamp Masası, Kamp Malzemeleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kamp Malzemeleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 0,
+    "soldCount": 383,
+    "createdAt": "2026-05-09",
+    "images": [
+      {
+        "name": "urun-1306",
+        "icon": "🏕️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1306-2",
+        "icon": "🏕️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1306-3",
+        "icon": "🏕️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2020",
+    "brand": "Kampora",
+    "name": "Kömürlü Mangal Kapaklı",
+    "price": 2190,
+    "rating": 4.7,
+    "reviewCount": 112,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1101",
+      "icon": "🍖",
+      "background": "#fff"
+    },
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "mangal",
+    "description": "Kampora Kömürlü Mangal Kapaklı, Mangal kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Mangal"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 6,
+    "soldCount": 461,
+    "createdAt": "2026-06-02",
+    "images": [
+      {
+        "name": "urun-1101",
+        "icon": "🍖",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1101-2",
+        "icon": "🍖",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1101-3",
+        "icon": "🍖",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2021",
+    "brand": "Kampora",
+    "name": "Çanta Tipi Mangal",
+    "price": 649,
+    "rating": 4.3,
+    "reviewCount": 88,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1101",
+      "icon": "🍖",
+      "background": "#fff"
+    },
+    "brandSlug": "kampora",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "mangal",
+    "description": "Kampora Çanta Tipi Mangal, Mangal kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kampora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Mangal"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 29,
+    "soldCount": 352,
+    "createdAt": "2026-04-01",
+    "images": [
+      {
+        "name": "urun-1101",
+        "icon": "🍖",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1101-2",
+        "icon": "🍖",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1101-3",
+        "icon": "🍖",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2022",
+    "brand": "Yeşilce",
+    "name": "Akülü Çim Kenar Kesme",
+    "price": 2790,
+    "rating": 3.9,
+    "reviewCount": 57,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1505",
+      "icon": "🌾",
+      "background": "#fff"
+    },
+    "brandSlug": "yesilce",
+    "categorySlug": "bahce-ve-balkon",
+    "subcategorySlug": "bahce-makineleri",
+    "description": "Yeşilce Akülü Çim Kenar Kesme, Bahçe Makineleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yeşilce"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bahçe Makineleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 72,
+    "soldCount": 280,
+    "createdAt": "2026-11-16",
+    "images": [
+      {
+        "name": "urun-1505",
+        "icon": "🌾",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1505-2",
+        "icon": "🌾",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1505-3",
+        "icon": "🌾",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2023",
+    "brand": "Serinay",
+    "name": "Duvar Tipi Klima 12000 BTU",
+    "price": 24990,
+    "oldPrice": 28318,
+    "badge": "İndirimli Ürün",
+    "rating": 4.6,
+    "reviewCount": 46,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1106",
+      "icon": "❄️",
+      "background": "#fff"
+    },
+    "brandSlug": "serinay",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "klima",
+    "description": "Serinay Duvar Tipi Klima 12000 BTU, Klima kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Serinay"
+      },
+      {
+        "label": "Kategori",
+        "value": "Klima"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Kapasite",
+        "options": [
+          "9000 BTU",
+          "12000 BTU",
+          "18000 BTU"
+        ]
+      }
+    ],
+    "stock": 91,
+    "soldCount": 198,
+    "createdAt": "2026-05-30",
+    "images": [
+      {
+        "name": "urun-1106",
+        "icon": "❄️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1106-2",
+        "icon": "❄️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1106-3",
+        "icon": "❄️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2024",
+    "brand": "Serinay",
+    "name": "Portatif Klima 9000 BTU",
+    "price": 13990,
+    "rating": 5,
+    "reviewCount": 92,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1106",
+      "icon": "❄️",
+      "background": "#fff"
+    },
+    "brandSlug": "serinay",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "klima",
+    "description": "Serinay Portatif Klima 9000 BTU, Klima kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Serinay"
+      },
+      {
+        "label": "Kategori",
+        "value": "Klima"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 55,
+    "soldCount": 418,
+    "createdAt": "2026-06-11",
+    "images": [
+      {
+        "name": "urun-1106",
+        "icon": "❄️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1106-2",
+        "icon": "❄️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1106-3",
+        "icon": "❄️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2025",
+    "brand": "Isıtan",
+    "name": "Yoğuşmalı Kombi 24 kW",
+    "price": 28990,
+    "rating": 4.8,
+    "reviewCount": 73,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1107",
+      "icon": "🔥",
+      "background": "#fff"
+    },
+    "brandSlug": "isitan",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "kombi",
+    "description": "Isıtan Yoğuşmalı Kombi 24 kW, Kombi kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Isıtan"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kombi"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 28,
+    "soldCount": 351,
+    "createdAt": "2026-04-06",
+    "images": [
+      {
+        "name": "urun-1107",
+        "icon": "🔥",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1107-2",
+        "icon": "🔥",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1107-3",
+        "icon": "🔥",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2026",
+    "brand": "Serinay",
+    "name": "Ayaklı Vantilatör 40 cm",
+    "price": 1190,
+    "rating": 4.6,
+    "reviewCount": 22,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1103",
+      "icon": "🌀",
+      "background": "#fff"
+    },
+    "brandSlug": "serinay",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "vantilator",
+    "description": "Serinay Ayaklı Vantilatör 40 cm, Vantilatör kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Serinay"
+      },
+      {
+        "label": "Kategori",
+        "value": "Vantilatör"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Siyah"
+        ]
+      }
+    ],
+    "stock": 27,
+    "soldCount": 147,
+    "createdAt": "2026-06-13",
+    "images": [
+      {
+        "name": "urun-1103",
+        "icon": "🌀",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1103-2",
+        "icon": "🌀",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1103-3",
+        "icon": "🌀",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2027",
+    "brand": "Serinay",
+    "name": "Kule Tipi Vantilatör",
+    "price": 1990,
+    "oldPrice": 2756,
+    "badge": "İndirimli Ürün",
+    "rating": 4.4,
+    "reviewCount": 26,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1103",
+      "icon": "🌀",
+      "background": "#fff"
+    },
+    "brandSlug": "serinay",
+    "categorySlug": "isitma-ve-sogutma",
+    "subcategorySlug": "vantilator",
+    "description": "Serinay Kule Tipi Vantilatör, Vantilatör kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Serinay"
+      },
+      {
+        "label": "Kategori",
+        "value": "Vantilatör"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 6,
+    "soldCount": 106,
+    "createdAt": "2026-09-04",
+    "images": [
+      {
+        "name": "urun-1103",
+        "icon": "🌀",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1103-2",
+        "icon": "🌀",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1103-3",
+        "icon": "🌀",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2028",
+    "brand": "Seramo",
+    "name": "Köşe Duşakabin 90x90",
+    "price": 8490,
+    "rating": 4.8,
+    "reviewCount": 19,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1203",
+      "icon": "🚿",
+      "background": "#fff"
+    },
+    "brandSlug": "seramo",
+    "categorySlug": "banyo",
+    "subcategorySlug": "dusakabin",
+    "description": "Seramo Köşe Duşakabin 90x90, Duşakabin kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Seramo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Duşakabin"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Ölçü",
+        "options": [
+          "80x80",
+          "90x90"
+        ]
+      }
+    ],
+    "stock": 57,
+    "soldCount": 108,
+    "createdAt": "2026-11-03",
+    "images": [
+      {
+        "name": "urun-1203",
+        "icon": "🚿",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1203-2",
+        "icon": "🚿",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1203-3",
+        "icon": "🚿",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2029",
+    "brand": "Seramo",
+    "name": "Temperli Cam Duş Paneli",
+    "price": 5990,
+    "rating": 4.2,
+    "reviewCount": 23,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1203",
+      "icon": "🚿",
+      "background": "#fff"
+    },
+    "brandSlug": "seramo",
+    "categorySlug": "banyo",
+    "subcategorySlug": "dusakabin",
+    "description": "Seramo Temperli Cam Duş Paneli, Duşakabin kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Seramo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Duşakabin"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 29,
+    "soldCount": 100,
+    "createdAt": "2026-11-18",
+    "images": [
+      {
+        "name": "urun-1203",
+        "icon": "🚿",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1203-2",
+        "icon": "🚿",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1203-3",
+        "icon": "🚿",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2030",
+    "brand": "Seramo",
+    "name": "Lavabolu Banyo Dolabı 65 cm",
+    "price": 6390,
+    "rating": 4.4,
+    "reviewCount": 120,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p18",
+      "icon": "🛁",
+      "background": "#fff"
+    },
+    "brandSlug": "seramo",
+    "categorySlug": "banyo",
+    "subcategorySlug": "banyo-dolaplari",
+    "description": "Seramo Lavabolu Banyo Dolabı 65 cm, Banyo Dolapları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Seramo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Banyo Dolapları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Antrasit"
+        ]
+      }
+    ],
+    "stock": 87,
+    "soldCount": 491,
+    "createdAt": "2026-03-08",
+    "images": [
+      {
+        "name": "vitrin-p18",
+        "icon": "🛁",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p18-2",
+        "icon": "🛁",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p18-3",
+        "icon": "🛁",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2031",
+    "brand": "Seramo",
+    "name": "Banyo Boy Dolabı",
+    "price": 3490,
+    "oldPrice": 4319,
+    "badge": "İndirimli Ürün",
+    "rating": 4.2,
+    "reviewCount": 85,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p18",
+      "icon": "🛁",
+      "background": "#fff"
+    },
+    "brandSlug": "seramo",
+    "categorySlug": "banyo",
+    "subcategorySlug": "banyo-dolaplari",
+    "description": "Seramo Banyo Boy Dolabı, Banyo Dolapları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Seramo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Banyo Dolapları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 10,
+    "soldCount": 366,
+    "createdAt": "2026-10-31",
+    "images": [
+      {
+        "name": "vitrin-p18",
+        "icon": "🛁",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p18-2",
+        "icon": "🛁",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p18-3",
+        "icon": "🛁",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2032",
+    "brand": "Seramo",
+    "name": "Tezgah Üstü Lavabo 45 cm",
+    "price": 2290,
+    "rating": 4.6,
+    "reviewCount": 97,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p18",
+      "icon": "🛁",
+      "background": "#fff"
+    },
+    "brandSlug": "seramo",
+    "categorySlug": "banyo",
+    "subcategorySlug": "lavabo",
+    "description": "Seramo Tezgah Üstü Lavabo 45 cm, Lavabo kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Seramo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Lavabo"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 57,
+    "soldCount": 415,
+    "createdAt": "2026-10-24",
+    "images": [
+      {
+        "name": "vitrin-p18",
+        "icon": "🛁",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p18-2",
+        "icon": "🛁",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p18-3",
+        "icon": "🛁",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2033",
+    "brand": "Akarsu",
+    "name": "Fotoselli Lavabo Bataryası",
+    "price": 3490,
+    "oldPrice": 4510,
+    "badge": "İndirimli Ürün",
+    "rating": 3.9,
+    "reviewCount": 86,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p17",
+      "icon": "🚰",
+      "background": "#fff"
+    },
+    "brandSlug": "akarsu",
+    "categorySlug": "banyo",
+    "subcategorySlug": "bataryalar",
+    "description": "Akarsu Fotoselli Lavabo Bataryası, Bataryalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Akarsu"
+      },
+      {
+        "label": "Kategori",
+        "value": "Bataryalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 62,
+    "soldCount": 377,
+    "createdAt": "2026-11-11",
+    "images": [
+      {
+        "name": "vitrin-p17",
+        "icon": "🚰",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p17-2",
+        "icon": "🚰",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p17-3",
+        "icon": "🚰",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2034",
+    "brand": "Evora",
+    "name": "Mutfak Kiler Dolabı",
+    "price": 4990,
+    "oldPrice": 5644,
+    "badge": "İndirimli Ürün",
+    "rating": 3.9,
+    "reviewCount": 2,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p20",
+      "icon": "🍳",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mutfak",
+    "subcategorySlug": "mutfak-dolaplari",
+    "description": "Evora Mutfak Kiler Dolabı, Mutfak Dolapları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Mutfak Dolapları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Meşe"
+        ]
+      }
+    ],
+    "stock": 0,
+    "soldCount": 41,
+    "createdAt": "2026-11-17",
+    "images": [
+      {
+        "name": "vitrin-p20",
+        "icon": "🍳",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p20-2",
+        "icon": "🍳",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p20-3",
+        "icon": "🍳",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2035",
+    "brand": "Evora",
+    "name": "Çok Amaçlı Raflı Mutfak Dolabı",
+    "price": 3790,
+    "rating": 3.8,
+    "reviewCount": 128,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p20",
+      "icon": "🍳",
+      "background": "#fff"
+    },
+    "brandSlug": "evora",
+    "categorySlug": "mutfak",
+    "subcategorySlug": "mutfak-dolaplari",
+    "description": "Evora Çok Amaçlı Raflı Mutfak Dolabı, Mutfak Dolapları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Evora"
+      },
+      {
+        "label": "Kategori",
+        "value": "Mutfak Dolapları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 33,
+    "soldCount": 518,
+    "createdAt": "2026-02-25",
+    "images": [
+      {
+        "name": "vitrin-p20",
+        "icon": "🍳",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p20-2",
+        "icon": "🍳",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p20-3",
+        "icon": "🍳",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2036",
+    "brand": "Akarsu",
+    "name": "Granit Eviye Tek Gözlü",
+    "price": 4590,
+    "rating": 3.8,
+    "reviewCount": 63,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p17",
+      "icon": "🚰",
+      "background": "#fff"
+    },
+    "brandSlug": "akarsu",
+    "categorySlug": "mutfak",
+    "subcategorySlug": "eviye",
+    "description": "Akarsu Granit Eviye Tek Gözlü, Eviye kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Akarsu"
+      },
+      {
+        "label": "Kategori",
+        "value": "Eviye"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Siyah",
+          "Gri",
+          "Bej"
+        ]
+      }
+    ],
+    "stock": 19,
+    "soldCount": 263,
+    "createdAt": "2026-03-18",
+    "images": [
+      {
+        "name": "vitrin-p17",
+        "icon": "🚰",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p17-2",
+        "icon": "🚰",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p17-3",
+        "icon": "🚰",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2037",
+    "brand": "Camsı",
+    "name": "24 Parça Porselen Yemek Takımı",
+    "price": 2490,
+    "rating": 4.4,
+    "reviewCount": 108,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p7",
+      "icon": "🍽️",
+      "background": "#fff"
+    },
+    "brandSlug": "camsi",
+    "categorySlug": "mutfak",
+    "subcategorySlug": "sofra-grubu",
+    "description": "Camsı 24 Parça Porselen Yemek Takımı, Sofra Grubu kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Camsı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Sofra Grubu"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 77,
+    "soldCount": 472,
+    "createdAt": "2026-06-02",
+    "images": [
+      {
+        "name": "vitrin-p7",
+        "icon": "🍽️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p7-2",
+        "icon": "🍽️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p7-3",
+        "icon": "🍽️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2038",
+    "brand": "Camsı",
+    "name": "6'lı Su Bardağı Seti",
+    "price": 299.9,
+    "rating": 4.8,
+    "reviewCount": 22,
+    "freeShipping": false,
+    "image": {
+      "name": "vitrin-p7",
+      "icon": "🥛",
+      "background": "#fff"
+    },
+    "brandSlug": "camsi",
+    "categorySlug": "mutfak",
+    "subcategorySlug": "sofra-grubu",
+    "description": "Camsı 6'lı Su Bardağı Seti, Sofra Grubu kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Camsı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Sofra Grubu"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 91,
+    "soldCount": 143,
+    "createdAt": "2026-09-25",
+    "images": [
+      {
+        "name": "vitrin-p7",
+        "icon": "🥛",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p7-2",
+        "icon": "🥛",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p7-3",
+        "icon": "🥛",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2039",
+    "brand": "Camsı",
+    "name": "Seramik Servis Tabağı",
+    "price": 349.9,
+    "oldPrice": 418,
+    "badge": "İndirimli Ürün",
+    "rating": 4.5,
+    "reviewCount": 99,
+    "freeShipping": false,
+    "image": {
+      "name": "vitrin-p7",
+      "icon": "🍽️",
+      "background": "#fff"
+    },
+    "brandSlug": "camsi",
+    "categorySlug": "mutfak",
+    "subcategorySlug": "sofra-grubu",
+    "description": "Camsı Seramik Servis Tabağı, Sofra Grubu kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Camsı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Sofra Grubu"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Mavi"
+        ]
+      }
+    ],
+    "stock": 63,
+    "soldCount": 449,
+    "createdAt": "2026-06-22",
+    "images": [
+      {
+        "name": "vitrin-p7",
+        "icon": "🍽️",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p7-2",
+        "icon": "🍽️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p7-3",
+        "icon": "🍽️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2040",
+    "brand": "Camsı",
+    "name": "Granit Tencere Seti 7 Parça",
+    "price": 3290,
+    "rating": 4.6,
+    "reviewCount": 67,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p20",
+      "icon": "🍲",
+      "background": "#fff"
+    },
+    "brandSlug": "camsi",
+    "categorySlug": "mutfak",
+    "subcategorySlug": "pisirme-urunleri",
+    "description": "Camsı Granit Tencere Seti 7 Parça, Pişirme Ürünleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Camsı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Pişirme Ürünleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 84,
+    "soldCount": 292,
+    "createdAt": "2026-09-16",
+    "images": [
+      {
+        "name": "vitrin-p20",
+        "icon": "🍲",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p20-2",
+        "icon": "🍲",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p20-3",
+        "icon": "🍲",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2041",
+    "brand": "Camsı",
+    "name": "Döküm Tava 28 cm",
+    "price": 1190,
+    "oldPrice": 1409,
+    "badge": "İndirimli Ürün",
+    "rating": 4.7,
+    "reviewCount": 128,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p20",
+      "icon": "🍳",
+      "background": "#fff"
+    },
+    "brandSlug": "camsi",
+    "categorySlug": "mutfak",
+    "subcategorySlug": "pisirme-urunleri",
+    "description": "Camsı Döküm Tava 28 cm, Pişirme Ürünleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Camsı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Pişirme Ürünleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 61,
+    "soldCount": 558,
+    "createdAt": "2026-10-03",
+    "images": [
+      {
+        "name": "vitrin-p20",
+        "icon": "🍳",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p20-2",
+        "icon": "🍳",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p20-3",
+        "icon": "🍳",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2042",
+    "brand": "Yumuşak",
+    "name": "Kadife Kırlent Kılıfı 45x45",
+    "price": 189.9,
+    "rating": 4.5,
+    "reviewCount": 59,
+    "freeShipping": false,
+    "image": {
+      "name": "vitrin-p1",
+      "icon": "🧣",
+      "background": "#fff"
+    },
+    "brandSlug": "yumusak",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "ev-tekstili",
+    "description": "Yumuşak Kadife Kırlent Kılıfı 45x45, Ev Tekstili kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yumuşak"
+      },
+      {
+        "label": "Kategori",
+        "value": "Ev Tekstili"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Bordo",
+          "Gri",
+          "Yeşil"
+        ]
+      }
+    ],
+    "stock": 0,
+    "soldCount": 250,
+    "createdAt": "2026-07-21",
+    "images": [
+      {
+        "name": "vitrin-p1",
+        "icon": "🧣",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p1-2",
+        "icon": "🧣",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p1-3",
+        "icon": "🧣",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2043",
+    "brand": "Yumuşak",
+    "name": "Polar Koltuk Şalı 130x170",
+    "price": 459,
+    "rating": 4.6,
+    "reviewCount": 134,
+    "freeShipping": false,
+    "image": {
+      "name": "vitrin-p1",
+      "icon": "🧣",
+      "background": "#fff"
+    },
+    "brandSlug": "yumusak",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "ev-tekstili",
+    "description": "Yumuşak Polar Koltuk Şalı 130x170, Ev Tekstili kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yumuşak"
+      },
+      {
+        "label": "Kategori",
+        "value": "Ev Tekstili"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Krem",
+          "Gri"
+        ]
+      }
+    ],
+    "stock": 4,
+    "soldCount": 559,
+    "createdAt": "2026-12-17",
+    "images": [
+      {
+        "name": "vitrin-p1",
+        "icon": "🧣",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p1-2",
+        "icon": "🧣",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p1-3",
+        "icon": "🧣",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2044",
+    "brand": "Yumuşak",
+    "name": "Pötikareli Masa Örtüsü",
+    "price": 399.9,
+    "oldPrice": 447,
+    "badge": "İndirimli Ürün",
+    "rating": 4,
+    "reviewCount": 105,
+    "freeShipping": false,
+    "image": {
+      "name": "vitrin-p2",
+      "icon": "🧣",
+      "background": "#fff"
+    },
+    "brandSlug": "yumusak",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "ev-tekstili",
+    "description": "Yumuşak Pötikareli Masa Örtüsü, Ev Tekstili kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yumuşak"
+      },
+      {
+        "label": "Kategori",
+        "value": "Ev Tekstili"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Ölçü",
+        "options": [
+          "140x180",
+          "160x220"
+        ]
+      }
+    ],
+    "stock": 17,
+    "soldCount": 455,
+    "createdAt": "2026-11-01",
+    "images": [
+      {
+        "name": "vitrin-p2",
+        "icon": "🧣",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p2-2",
+        "icon": "🧣",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p2-3",
+        "icon": "🧣",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2045",
+    "brand": "Aynalı",
+    "name": "Yuvarlak Duvar Aynası 60 cm",
+    "price": 1290,
+    "rating": 5,
+    "reviewCount": 130,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1207",
+      "icon": "🪞",
+      "background": "#fff"
+    },
+    "brandSlug": "aynali",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "duvar-dekorasyonu",
+    "description": "Aynalı Yuvarlak Duvar Aynası 60 cm, Duvar Dekorasyonu kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Aynalı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Duvar Dekorasyonu"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Siyah",
+          "Altın"
+        ]
+      }
+    ],
+    "stock": 36,
+    "soldCount": 556,
+    "createdAt": "2026-05-26",
+    "images": [
+      {
+        "name": "urun-1207",
+        "icon": "🪞",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1207-2",
+        "icon": "🪞",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1207-3",
+        "icon": "🪞",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2046",
+    "brand": "Aynalı",
+    "name": "Ahşap Çerçeve Seti 5 Parça",
+    "price": 549,
+    "rating": 4.6,
+    "reviewCount": 103,
+    "freeShipping": true,
+    "image": {
+      "name": "banner-b6",
+      "icon": "🖼️",
+      "background": "#fff"
+    },
+    "brandSlug": "aynali",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "duvar-dekorasyonu",
+    "description": "Aynalı Ahşap Çerçeve Seti 5 Parça, Duvar Dekorasyonu kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Aynalı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Duvar Dekorasyonu"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 0,
+    "soldCount": 414,
+    "createdAt": "2026-12-12",
+    "images": [
+      {
+        "name": "banner-b6",
+        "icon": "🖼️",
+        "background": "#fff"
+      },
+      {
+        "name": "banner-b6-2",
+        "icon": "🖼️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "banner-b6-3",
+        "icon": "🖼️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2047",
+    "brand": "Yumuşak",
+    "name": "Yıkanabilir Halı 120x180",
+    "price": 1490,
+    "rating": 4.1,
+    "reviewCount": 134,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p8",
+      "icon": "🧶",
+      "background": "#fff"
+    },
+    "brandSlug": "yumusak",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "halilar",
+    "description": "Yumuşak Yıkanabilir Halı 120x180, Halılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yumuşak"
+      },
+      {
+        "label": "Kategori",
+        "value": "Halılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Ölçü",
+        "options": [
+          "80x150",
+          "120x180",
+          "160x230"
+        ]
+      }
+    ],
+    "stock": 85,
+    "soldCount": 589,
+    "createdAt": "2026-08-31",
+    "images": [
+      {
+        "name": "vitrin-p8",
+        "icon": "🧶",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p8-2",
+        "icon": "🧶",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p8-3",
+        "icon": "🧶",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2048",
+    "brand": "Yumuşak",
+    "name": "Shaggy Halı Gri",
+    "price": 2190,
+    "rating": 4,
+    "reviewCount": 47,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p8",
+      "icon": "🧶",
+      "background": "#fff"
+    },
+    "brandSlug": "yumusak",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "halilar",
+    "description": "Yumuşak Shaggy Halı Gri, Halılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yumuşak"
+      },
+      {
+        "label": "Kategori",
+        "value": "Halılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Ölçü",
+        "options": [
+          "120x180",
+          "160x230"
+        ]
+      }
+    ],
+    "stock": 68,
+    "soldCount": 221,
+    "createdAt": "2026-06-16",
+    "images": [
+      {
+        "name": "vitrin-p8",
+        "icon": "🧶",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p8-2",
+        "icon": "🧶",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p8-3",
+        "icon": "🧶",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2049",
+    "brand": "Yumuşak",
+    "name": "Klasik Desenli Halı",
+    "price": 3290,
+    "rating": 4.3,
+    "reviewCount": 42,
+    "freeShipping": true,
+    "image": {
+      "name": "kategori-halilar",
+      "icon": "🧶",
+      "background": "#fff"
+    },
+    "brandSlug": "yumusak",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "halilar",
+    "description": "Yumuşak Klasik Desenli Halı, Halılar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yumuşak"
+      },
+      {
+        "label": "Kategori",
+        "value": "Halılar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Ölçü",
+        "options": [
+          "160x230",
+          "200x290"
+        ]
+      }
+    ],
+    "stock": 92,
+    "soldCount": 170,
+    "createdAt": "2026-08-20",
+    "images": [
+      {
+        "name": "kategori-halilar",
+        "icon": "🧶",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-halilar-2",
+        "icon": "🧶",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-halilar-3",
+        "icon": "🧶",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2050",
+    "brand": "Kovacı",
+    "name": "Kapaklı Saklama Kutusu 30 L",
+    "price": 249.9,
+    "rating": 3.8,
+    "reviewCount": 131,
+    "freeShipping": false,
+    "image": {
+      "name": "banner-b8",
+      "icon": "📦",
+      "background": "#fff"
+    },
+    "brandSlug": "kovaci",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "saklama-kutulari",
+    "description": "Kovacı Kapaklı Saklama Kutusu 30 L, Saklama Kutuları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kovacı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Saklama Kutuları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 68,
+    "soldCount": 548,
+    "createdAt": "2026-11-29",
+    "images": [
+      {
+        "name": "banner-b8",
+        "icon": "📦",
+        "background": "#fff"
+      },
+      {
+        "name": "banner-b8-2",
+        "icon": "📦",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "banner-b8-3",
+        "icon": "📦",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2051",
+    "brand": "Kovacı",
+    "name": "Kumaş Çekmece Düzenleyici 4'lü",
+    "price": 329.9,
+    "rating": 4.3,
+    "reviewCount": 19,
+    "freeShipping": false,
+    "image": {
+      "name": "banner-b8",
+      "icon": "📦",
+      "background": "#fff"
+    },
+    "brandSlug": "kovaci",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "saklama-kutulari",
+    "description": "Kovacı Kumaş Çekmece Düzenleyici 4'lü, Saklama Kutuları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kovacı"
+      },
+      {
+        "label": "Kategori",
+        "value": "Saklama Kutuları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 16,
+    "soldCount": 91,
+    "createdAt": "2026-04-13",
+    "images": [
+      {
+        "name": "banner-b8",
+        "icon": "📦",
+        "background": "#fff"
+      },
+      {
+        "name": "banner-b8-2",
+        "icon": "📦",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "banner-b8-3",
+        "icon": "📦",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2052",
+    "brand": "Lumina",
+    "name": "Yılbaşı Ağacı 180 cm",
+    "price": 2490,
+    "rating": 4.2,
+    "reviewCount": 24,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p4",
+      "icon": "🎄",
+      "background": "#fff"
+    },
+    "brandSlug": "lumina",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "yilbasi-urunleri",
+    "description": "Lumina Yılbaşı Ağacı 180 cm, Yılbaşı Ürünleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Yılbaşı Ürünleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Ölçü",
+        "options": [
+          "150 cm",
+          "180 cm",
+          "210 cm"
+        ]
+      }
+    ],
+    "stock": 9,
+    "soldCount": 138,
+    "createdAt": "2026-06-27",
+    "images": [
+      {
+        "name": "vitrin-p4",
+        "icon": "🎄",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p4-2",
+        "icon": "🎄",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p4-3",
+        "icon": "🎄",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2053",
+    "brand": "Lumina",
+    "name": "LED Peri Işığı 10 m",
+    "price": 179.9,
+    "rating": 4.2,
+    "reviewCount": 79,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-yilbasi-urunleri",
+      "icon": "✨",
+      "background": "#fff"
+    },
+    "brandSlug": "lumina",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "yilbasi-urunleri",
+    "description": "Lumina LED Peri Işığı 10 m, Yılbaşı Ürünleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Yılbaşı Ürünleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 0,
+    "soldCount": 345,
+    "createdAt": "2026-07-06",
+    "images": [
+      {
+        "name": "kategori-yilbasi-urunleri",
+        "icon": "✨",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-yilbasi-urunleri-2",
+        "icon": "✨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-yilbasi-urunleri-3",
+        "icon": "✨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2054",
+    "brand": "Lumina",
+    "name": "Yılbaşı Topu Seti 24'lü",
+    "price": 299.9,
+    "rating": 3.8,
+    "reviewCount": 104,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-yilbasi-urunleri",
+      "icon": "🎄",
+      "background": "#fff"
+    },
+    "brandSlug": "lumina",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "yilbasi-urunleri",
+    "description": "Lumina Yılbaşı Topu Seti 24'lü, Yılbaşı Ürünleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Yılbaşı Ürünleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Kırmızı",
+          "Altın"
+        ]
+      }
+    ],
+    "stock": 16,
+    "soldCount": 438,
+    "createdAt": "2026-07-24",
+    "images": [
+      {
+        "name": "kategori-yilbasi-urunleri",
+        "icon": "🎄",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-yilbasi-urunleri-2",
+        "icon": "🎄",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-yilbasi-urunleri-3",
+        "icon": "🎄",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2055",
+    "brand": "Lumina",
+    "name": "Endüstriyel Sarkıt Avize",
+    "price": 1490,
+    "rating": 4,
+    "reviewCount": 49,
+    "freeShipping": true,
+    "image": {
+      "name": "blog-avize-secimi",
+      "icon": "💡",
+      "background": "#fff"
+    },
+    "brandSlug": "lumina",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "avizeler",
+    "description": "Lumina Endüstriyel Sarkıt Avize, Avizeler kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Avizeler"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 68,
+    "soldCount": 248,
+    "createdAt": "2026-06-04",
+    "images": [
+      {
+        "name": "blog-avize-secimi",
+        "icon": "💡",
+        "background": "#fff"
+      },
+      {
+        "name": "blog-avize-secimi-2",
+        "icon": "💡",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "blog-avize-secimi-3",
+        "icon": "💡",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2056",
+    "brand": "Lumina",
+    "name": "Kristal Taşlı Avize 6'lı",
+    "price": 5490,
+    "rating": 4.2,
+    "reviewCount": 132,
+    "freeShipping": true,
+    "image": {
+      "name": "kategori-avizeler",
+      "icon": "💡",
+      "background": "#fff"
+    },
+    "brandSlug": "lumina",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "avizeler",
+    "description": "Lumina Kristal Taşlı Avize 6'lı, Avizeler kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Avizeler"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 17,
+    "soldCount": 573,
+    "createdAt": "2026-07-08",
+    "images": [
+      {
+        "name": "kategori-avizeler",
+        "icon": "💡",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-avizeler-2",
+        "icon": "💡",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-avizeler-3",
+        "icon": "💡",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2057",
+    "brand": "Lumina",
+    "name": "LED Plafonyer 40 W",
+    "price": 990,
+    "rating": 3.8,
+    "reviewCount": 34,
+    "freeShipping": true,
+    "image": {
+      "name": "blog-avize-secimi",
+      "icon": "💡",
+      "background": "#fff"
+    },
+    "brandSlug": "lumina",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "avizeler",
+    "description": "Lumina LED Plafonyer 40 W, Avizeler kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Avizeler"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 30,
+    "soldCount": 182,
+    "createdAt": "2026-06-20",
+    "images": [
+      {
+        "name": "blog-avize-secimi",
+        "icon": "💡",
+        "background": "#fff"
+      },
+      {
+        "name": "blog-avize-secimi-2",
+        "icon": "💡",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "blog-avize-secimi-3",
+        "icon": "💡",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2058",
+    "brand": "Lumina",
+    "name": "LED Ampul 9 W 3'lü",
+    "price": 149.9,
+    "rating": 4.1,
+    "reviewCount": 73,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1007",
+      "icon": "💡",
+      "background": "#fff"
+    },
+    "brandSlug": "lumina",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "ampul",
+    "description": "Lumina LED Ampul 9 W 3'lü, Ampul kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Lumina"
+      },
+      {
+        "label": "Kategori",
+        "value": "Ampul"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Işık",
+        "options": [
+          "Beyaz",
+          "Sarı"
+        ]
+      }
+    ],
+    "stock": 85,
+    "soldCount": 340,
+    "createdAt": "2026-05-31",
+    "images": [
+      {
+        "name": "urun-1007",
+        "icon": "💡",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1007-2",
+        "icon": "💡",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1007-3",
+        "icon": "💡",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2059",
+    "brand": "Viko",
+    "name": "Topraklı Priz Beyaz",
+    "price": 89.9,
+    "rating": 4.2,
+    "reviewCount": 89,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-elektrik-malzemeleri",
+      "icon": "🔌",
+      "background": "#fff"
+    },
+    "brandSlug": "viko",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "priz-ve-anahtar",
+    "description": "Viko Topraklı Priz Beyaz, Priz ve Anahtar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Viko"
+      },
+      {
+        "label": "Kategori",
+        "value": "Priz ve Anahtar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 8,
+    "soldCount": 365,
+    "createdAt": "2026-12-10",
+    "images": [
+      {
+        "name": "kategori-elektrik-malzemeleri",
+        "icon": "🔌",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-elektrik-malzemeleri-2",
+        "icon": "🔌",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-elektrik-malzemeleri-3",
+        "icon": "🔌",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2060",
+    "brand": "Viko",
+    "name": "Komütatör Anahtar",
+    "price": 99.9,
+    "rating": 4.7,
+    "reviewCount": 94,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-elektrik-malzemeleri",
+      "icon": "🔌",
+      "background": "#fff"
+    },
+    "brandSlug": "viko",
+    "categorySlug": "aydinlatma-ve-elektrik",
+    "subcategorySlug": "priz-ve-anahtar",
+    "description": "Viko Komütatör Anahtar, Priz ve Anahtar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Viko"
+      },
+      {
+        "label": "Kategori",
+        "value": "Priz ve Anahtar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 86,
+    "soldCount": 422,
+    "createdAt": "2026-04-22",
+    "images": [
+      {
+        "name": "kategori-elektrik-malzemeleri",
+        "icon": "🔌",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-elektrik-malzemeleri-2",
+        "icon": "🔌",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-elektrik-malzemeleri-3",
+        "icon": "🔌",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2061",
+    "brand": "Ahşapça",
+    "name": "Laminat Parke 8 mm (Paket)",
+    "price": 899,
+    "oldPrice": 1092,
+    "badge": "İndirimli Ürün",
+    "rating": 4.5,
+    "reviewCount": 90,
+    "freeShipping": true,
+    "image": {
+      "name": "kategori-insaat-ve-izolasyon",
+      "icon": "🪵",
+      "background": "#fff"
+    },
+    "brandSlug": "ahsapca",
+    "categorySlug": "ahsap-ve-insaat",
+    "subcategorySlug": "parke",
+    "description": "Ahşapça Laminat Parke 8 mm (Paket), Parke kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Ahşapça"
+      },
+      {
+        "label": "Kategori",
+        "value": "Parke"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Meşe",
+          "Ceviz"
+        ]
+      }
+    ],
+    "stock": 0,
+    "soldCount": 405,
+    "createdAt": "2026-08-17",
+    "images": [
+      {
+        "name": "kategori-insaat-ve-izolasyon",
+        "icon": "🪵",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-2",
+        "icon": "🪵",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-3",
+        "icon": "🪵",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2062",
+    "brand": "Ahşapça",
+    "name": "Amerikan Panel İç Kapı",
+    "price": 3490,
+    "oldPrice": 4418,
+    "badge": "İndirimli Ürün",
+    "rating": 4.2,
+    "reviewCount": 19,
+    "freeShipping": true,
+    "image": {
+      "name": "kategori-insaat-ve-izolasyon",
+      "icon": "🚪",
+      "background": "#fff"
+    },
+    "brandSlug": "ahsapca",
+    "categorySlug": "ahsap-ve-insaat",
+    "subcategorySlug": "kapi",
+    "description": "Ahşapça Amerikan Panel İç Kapı, Kapı kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Ahşapça"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kapı"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 0,
+    "soldCount": 95,
+    "createdAt": "2026-08-15",
+    "images": [
+      {
+        "name": "kategori-insaat-ve-izolasyon",
+        "icon": "🚪",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-2",
+        "icon": "🚪",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-3",
+        "icon": "🚪",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2063",
+    "brand": "Çanakkale Seramik",
+    "name": "Yer Karosu 60x60 (Kutu)",
+    "price": 749,
+    "rating": 4,
+    "reviewCount": 16,
+    "freeShipping": true,
+    "image": {
+      "name": "kategori-insaat-ve-izolasyon",
+      "icon": "🧱",
+      "background": "#fff"
+    },
+    "brandSlug": "canakkale-seramik",
+    "categorySlug": "ahsap-ve-insaat",
+    "subcategorySlug": "seramik",
+    "description": "Çanakkale Seramik Yer Karosu 60x60 (Kutu), Seramik kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Çanakkale Seramik"
+      },
+      {
+        "label": "Kategori",
+        "value": "Seramik"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Gri",
+          "Bej"
+        ]
+      }
+    ],
+    "stock": 14,
+    "soldCount": 83,
+    "createdAt": "2026-08-24",
+    "images": [
+      {
+        "name": "kategori-insaat-ve-izolasyon",
+        "icon": "🧱",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-2",
+        "icon": "🧱",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-3",
+        "icon": "🧱",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2064",
+    "brand": "Yurtbay Seramik",
+    "name": "Duvar Karosu 30x60 (Kutu)",
+    "price": 599,
+    "rating": 4.3,
+    "reviewCount": 98,
+    "freeShipping": true,
+    "image": {
+      "name": "kategori-insaat-ve-izolasyon",
+      "icon": "🧱",
+      "background": "#fff"
+    },
+    "brandSlug": "yurtbay-seramik",
+    "categorySlug": "ahsap-ve-insaat",
+    "subcategorySlug": "seramik",
+    "description": "Yurtbay Seramik Duvar Karosu 30x60 (Kutu), Seramik kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Yurtbay Seramik"
+      },
+      {
+        "label": "Kategori",
+        "value": "Seramik"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 25,
+    "soldCount": 435,
+    "createdAt": "2026-03-08",
+    "images": [
+      {
+        "name": "kategori-insaat-ve-izolasyon",
+        "icon": "🧱",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-2",
+        "icon": "🧱",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-3",
+        "icon": "🧱",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2065",
+    "brand": "Kalekim",
+    "name": "Isı Yalıtım Levhası 5 cm",
+    "price": 329,
+    "rating": 4,
+    "reviewCount": 78,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-insaat-ve-izolasyon",
+      "icon": "🧱",
+      "background": "#fff"
+    },
+    "brandSlug": "kalekim",
+    "categorySlug": "ahsap-ve-insaat",
+    "subcategorySlug": "yalitim",
+    "description": "Kalekim Isı Yalıtım Levhası 5 cm, Yalıtım kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kalekim"
+      },
+      {
+        "label": "Kategori",
+        "value": "Yalıtım"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 79,
+    "soldCount": 350,
+    "createdAt": "2026-04-23",
+    "images": [
+      {
+        "name": "kategori-insaat-ve-izolasyon",
+        "icon": "🧱",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-2",
+        "icon": "🧱",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-3",
+        "icon": "🧱",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2066",
+    "brand": "Kalekim",
+    "name": "Seramik Yapıştırıcı 25 kg",
+    "price": 259.9,
+    "oldPrice": 301,
+    "badge": "İndirimli Ürün",
+    "rating": 3.9,
+    "reviewCount": 16,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-insaat-ve-izolasyon",
+      "icon": "🧱",
+      "background": "#fff"
+    },
+    "brandSlug": "kalekim",
+    "categorySlug": "ahsap-ve-insaat",
+    "subcategorySlug": "insaat-ve-izolasyon",
+    "description": "Kalekim Seramik Yapıştırıcı 25 kg, İnşaat ve İzolasyon kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kalekim"
+      },
+      {
+        "label": "Kategori",
+        "value": "İnşaat ve İzolasyon"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 60,
+    "soldCount": 111,
+    "createdAt": "2026-04-29",
+    "images": [
+      {
+        "name": "kategori-insaat-ve-izolasyon",
+        "icon": "🧱",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-2",
+        "icon": "🧱",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-3",
+        "icon": "🧱",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2067",
+    "brand": "Tornex",
+    "name": "Lokma Takımı 108 Parça",
+    "price": 3290,
+    "rating": 4.4,
+    "reviewCount": 70,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p9",
+      "icon": "🔧",
+      "background": "#fff"
+    },
+    "brandSlug": "tornex",
+    "categorySlug": "hirdavat-el-aletleri-ve-oto",
+    "subcategorySlug": "el-aletleri",
+    "description": "Tornex Lokma Takımı 108 Parça, El Aletleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "El Aletleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 7,
+    "soldCount": 291,
+    "createdAt": "2026-12-04",
+    "images": [
+      {
+        "name": "vitrin-p9",
+        "icon": "🔧",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p9-2",
+        "icon": "🔧",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p9-3",
+        "icon": "🔧",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2068",
+    "brand": "Tornex",
+    "name": "Çekiç Fiber Saplı 500 g",
+    "price": 279.9,
+    "oldPrice": 371,
+    "badge": "İndirimli Ürün",
+    "rating": 4.4,
+    "reviewCount": 114,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1402",
+      "icon": "🔨",
+      "background": "#fff"
+    },
+    "brandSlug": "tornex",
+    "categorySlug": "hirdavat-el-aletleri-ve-oto",
+    "subcategorySlug": "el-aletleri",
+    "description": "Tornex Çekiç Fiber Saplı 500 g, El Aletleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "El Aletleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 49,
+    "soldCount": 470,
+    "createdAt": "2026-12-05",
+    "images": [
+      {
+        "name": "urun-1402",
+        "icon": "🔨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1402-2",
+        "icon": "🔨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1402-3",
+        "icon": "🔨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2069",
+    "brand": "Kale Kilit",
+    "name": "Çelik Kapı Kilidi Silindirli",
+    "price": 1190,
+    "rating": 4.1,
+    "reviewCount": 51,
+    "freeShipping": true,
+    "image": {
+      "name": "kategori-hirdavat-malzemeleri",
+      "icon": "🔐",
+      "background": "#fff"
+    },
+    "brandSlug": "kale-kilit",
+    "categorySlug": "hirdavat-el-aletleri-ve-oto",
+    "subcategorySlug": "kapi-kollari",
+    "description": "Kale Kilit Çelik Kapı Kilidi Silindirli, Kapı Kolları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kale Kilit"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kapı Kolları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 45,
+    "soldCount": 227,
+    "createdAt": "2026-06-05",
+    "images": [
+      {
+        "name": "kategori-hirdavat-malzemeleri",
+        "icon": "🔐",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-hirdavat-malzemeleri-2",
+        "icon": "🔐",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-hirdavat-malzemeleri-3",
+        "icon": "🔐",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2070",
+    "brand": "Kale Kilit",
+    "name": "Rozetli Kapı Kolu",
+    "price": 449,
+    "rating": 4.3,
+    "reviewCount": 4,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-hirdavat-malzemeleri",
+      "icon": "🚪",
+      "background": "#fff"
+    },
+    "brandSlug": "kale-kilit",
+    "categorySlug": "hirdavat-el-aletleri-ve-oto",
+    "subcategorySlug": "kapi-kollari",
+    "description": "Kale Kilit Rozetli Kapı Kolu, Kapı Kolları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kale Kilit"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kapı Kolları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Krom",
+          "Siyah"
+        ]
+      }
+    ],
+    "stock": 0,
+    "soldCount": 43,
+    "createdAt": "2026-10-25",
+    "images": [
+      {
+        "name": "kategori-hirdavat-malzemeleri",
+        "icon": "🚪",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-hirdavat-malzemeleri-2",
+        "icon": "🚪",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-hirdavat-malzemeleri-3",
+        "icon": "🚪",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2071",
+    "brand": "Tornex",
+    "name": "Araç İçi Yangın Söndürücü 1 kg",
+    "price": 549,
+    "rating": 4.4,
+    "reviewCount": 58,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p19",
+      "icon": "🧯",
+      "background": "#fff"
+    },
+    "brandSlug": "tornex",
+    "categorySlug": "hirdavat-el-aletleri-ve-oto",
+    "subcategorySlug": "oto-aksesuar",
+    "description": "Tornex Araç İçi Yangın Söndürücü 1 kg, Oto Aksesuar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "Oto Aksesuar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 60,
+    "soldCount": 255,
+    "createdAt": "2026-04-19",
+    "images": [
+      {
+        "name": "vitrin-p19",
+        "icon": "🧯",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p19-2",
+        "icon": "🧯",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p19-3",
+        "icon": "🧯",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2072",
+    "brand": "Tornex",
+    "name": "Vida ve Dübel Seti 300 Parça",
+    "price": 189.9,
+    "rating": 4,
+    "reviewCount": 84,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-hirdavat-malzemeleri",
+      "icon": "🔩",
+      "background": "#fff"
+    },
+    "brandSlug": "tornex",
+    "categorySlug": "hirdavat-el-aletleri-ve-oto",
+    "subcategorySlug": "vida-ve-dubel",
+    "description": "Tornex Vida ve Dübel Seti 300 Parça, Vida ve Dübel kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "Vida ve Dübel"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 54,
+    "soldCount": 390,
+    "createdAt": "2026-07-14",
+    "images": [
+      {
+        "name": "kategori-hirdavat-malzemeleri",
+        "icon": "🔩",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-hirdavat-malzemeleri-2",
+        "icon": "🔩",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-hirdavat-malzemeleri-3",
+        "icon": "🔩",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2073",
+    "brand": "Tornex",
+    "name": "Metal Raf Köşebendi 4'lü",
+    "price": 119.9,
+    "rating": 4.6,
+    "reviewCount": 86,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-hirdavat-malzemeleri",
+      "icon": "🔩",
+      "background": "#fff"
+    },
+    "brandSlug": "tornex",
+    "categorySlug": "hirdavat-el-aletleri-ve-oto",
+    "subcategorySlug": "hirdavat-malzemeleri",
+    "description": "Tornex Metal Raf Köşebendi 4'lü, Hırdavat Malzemeleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "Hırdavat Malzemeleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 48,
+    "soldCount": 380,
+    "createdAt": "2026-11-09",
+    "images": [
+      {
+        "name": "kategori-hirdavat-malzemeleri",
+        "icon": "🔩",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-hirdavat-malzemeleri-2",
+        "icon": "🔩",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-hirdavat-malzemeleri-3",
+        "icon": "🔩",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2074",
+    "brand": "Dewalt",
+    "name": "Darbeli Akülü Matkap 18 V",
+    "price": 9490,
+    "rating": 3.8,
+    "reviewCount": 123,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1001",
+      "icon": "🪛",
+      "background": "#fff"
+    },
+    "brandSlug": "dewalt",
+    "categorySlug": "elektrikli-el-aletleri",
+    "subcategorySlug": "matkaplar",
+    "description": "Dewalt Darbeli Akülü Matkap 18 V, Matkaplar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Dewalt"
+      },
+      {
+        "label": "Kategori",
+        "value": "Matkaplar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 38,
+    "soldCount": 534,
+    "createdAt": "2026-03-21",
+    "images": [
+      {
+        "name": "urun-1001",
+        "icon": "🪛",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1001-2",
+        "icon": "🪛",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1001-3",
+        "icon": "🪛",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2075",
+    "brand": "Dewalt",
+    "name": "Kırıcı Delici Matkap 800 W",
+    "price": 7290,
+    "rating": 4.2,
+    "reviewCount": 2,
+    "freeShipping": true,
+    "image": {
+      "name": "kategori-matkaplar",
+      "icon": "🪛",
+      "background": "#fff"
+    },
+    "brandSlug": "dewalt",
+    "categorySlug": "elektrikli-el-aletleri",
+    "subcategorySlug": "matkaplar",
+    "description": "Dewalt Kırıcı Delici Matkap 800 W, Matkaplar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Dewalt"
+      },
+      {
+        "label": "Kategori",
+        "value": "Matkaplar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 42,
+    "soldCount": 58,
+    "createdAt": "2026-06-12",
+    "images": [
+      {
+        "name": "kategori-matkaplar",
+        "icon": "🪛",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-matkaplar-2",
+        "icon": "🪛",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-matkaplar-3",
+        "icon": "🪛",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2076",
+    "brand": "Tornex",
+    "name": "Darbeli Matkap 750 W",
+    "price": 2190,
+    "rating": 4.9,
+    "reviewCount": 130,
+    "freeShipping": true,
+    "image": {
+      "name": "kategori-matkaplar",
+      "icon": "🪛",
+      "background": "#fff"
+    },
+    "brandSlug": "tornex",
+    "categorySlug": "elektrikli-el-aletleri",
+    "subcategorySlug": "matkaplar",
+    "description": "Tornex Darbeli Matkap 750 W, Matkaplar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "Matkaplar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 89,
+    "soldCount": 532,
+    "createdAt": "2026-03-11",
+    "images": [
+      {
+        "name": "kategori-matkaplar",
+        "icon": "🪛",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-matkaplar-2",
+        "icon": "🪛",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-matkaplar-3",
+        "icon": "🪛",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2077",
+    "brand": "Dewalt",
+    "name": "Avuç Taşlama 115 mm",
+    "price": 4290,
+    "oldPrice": 5765,
+    "badge": "İndirimli Ürün",
+    "rating": 4.8,
+    "reviewCount": 81,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1502",
+      "icon": "⚙️",
+      "background": "#fff"
+    },
+    "brandSlug": "dewalt",
+    "categorySlug": "elektrikli-el-aletleri",
+    "subcategorySlug": "taslama",
+    "description": "Dewalt Avuç Taşlama 115 mm, Taşlama kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Dewalt"
+      },
+      {
+        "label": "Kategori",
+        "value": "Taşlama"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 69,
+    "soldCount": 336,
+    "createdAt": "2026-08-28",
+    "images": [
+      {
+        "name": "urun-1502",
+        "icon": "⚙️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1502-2",
+        "icon": "⚙️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1502-3",
+        "icon": "⚙️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2078",
+    "brand": "Tornex",
+    "name": "Avuç Taşlama 125 mm",
+    "price": 1890,
+    "rating": 4.6,
+    "reviewCount": 56,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1502",
+      "icon": "⚙️",
+      "background": "#fff"
+    },
+    "brandSlug": "tornex",
+    "categorySlug": "elektrikli-el-aletleri",
+    "subcategorySlug": "taslama",
+    "description": "Tornex Avuç Taşlama 125 mm, Taşlama kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "Taşlama"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 59,
+    "soldCount": 232,
+    "createdAt": "2026-10-29",
+    "images": [
+      {
+        "name": "urun-1502",
+        "icon": "⚙️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1502-2",
+        "icon": "⚙️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1502-3",
+        "icon": "⚙️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2079",
+    "brand": "Tornex",
+    "name": "Eksantrik Zımpara 300 W",
+    "price": 1690,
+    "rating": 4.3,
+    "reviewCount": 28,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1502",
+      "icon": "⚙️",
+      "background": "#fff"
+    },
+    "brandSlug": "tornex",
+    "categorySlug": "elektrikli-el-aletleri",
+    "subcategorySlug": "zimpara",
+    "description": "Tornex Eksantrik Zımpara 300 W, Zımpara kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Tornex"
+      },
+      {
+        "label": "Kategori",
+        "value": "Zımpara"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 30,
+    "soldCount": 118,
+    "createdAt": "2026-04-23",
+    "images": [
+      {
+        "name": "urun-1502",
+        "icon": "⚙️",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1502-2",
+        "icon": "⚙️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1502-3",
+        "icon": "⚙️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2080",
+    "brand": "Görsa",
+    "name": "50 inç 4K Akıllı TV",
+    "price": 17990,
+    "rating": 3.9,
+    "reviewCount": 48,
+    "freeShipping": true,
+    "image": {
+      "name": "blog-tv-duvari",
+      "icon": "📺",
+      "background": "#fff"
+    },
+    "brandSlug": "gorsa",
+    "categorySlug": "elektronik",
+    "subcategorySlug": "televizyon",
+    "description": "Görsa 50 inç 4K Akıllı TV, Televizyon kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Görsa"
+      },
+      {
+        "label": "Kategori",
+        "value": "Televizyon"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Ekran",
+        "options": [
+          "43 inç",
+          "50 inç",
+          "55 inç"
+        ]
+      }
+    ],
+    "stock": 83,
+    "soldCount": 207,
+    "createdAt": "2026-09-20",
+    "images": [
+      {
+        "name": "blog-tv-duvari",
+        "icon": "📺",
+        "background": "#fff"
+      },
+      {
+        "name": "blog-tv-duvari-2",
+        "icon": "📺",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "blog-tv-duvari-3",
+        "icon": "📺",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2081",
+    "brand": "Raksel",
+    "name": "Filtre Kahve Makinesi",
+    "price": 1990,
+    "oldPrice": 2247,
+    "badge": "İndirimli Ürün",
+    "rating": 4,
+    "reviewCount": 96,
+    "freeShipping": true,
+    "image": {
+      "name": "blog-kahve-kosesi",
+      "icon": "☕",
+      "background": "#fff"
+    },
+    "brandSlug": "raksel",
+    "categorySlug": "elektronik",
+    "subcategorySlug": "kucuk-ev-aletleri",
+    "description": "Raksel Filtre Kahve Makinesi, Küçük Ev Aletleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Raksel"
+      },
+      {
+        "label": "Kategori",
+        "value": "Küçük Ev Aletleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 37,
+    "soldCount": 420,
+    "createdAt": "2026-04-05",
+    "images": [
+      {
+        "name": "blog-kahve-kosesi",
+        "icon": "☕",
+        "background": "#fff"
+      },
+      {
+        "name": "blog-kahve-kosesi-2",
+        "icon": "☕",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "blog-kahve-kosesi-3",
+        "icon": "☕",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2082",
+    "brand": "Raksel",
+    "name": "Halı ve Koltuk Yıkama Makinesi",
+    "price": 5990,
+    "rating": 4.8,
+    "reviewCount": 22,
+    "freeShipping": true,
+    "image": {
+      "name": "vitrin-p11",
+      "icon": "🧽",
+      "background": "#fff"
+    },
+    "brandSlug": "raksel",
+    "categorySlug": "elektronik",
+    "subcategorySlug": "kucuk-ev-aletleri",
+    "description": "Raksel Halı ve Koltuk Yıkama Makinesi, Küçük Ev Aletleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Raksel"
+      },
+      {
+        "label": "Kategori",
+        "value": "Küçük Ev Aletleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 8,
+    "soldCount": 107,
+    "createdAt": "2026-12-07",
+    "images": [
+      {
+        "name": "vitrin-p11",
+        "icon": "🧽",
+        "background": "#fff"
+      },
+      {
+        "name": "vitrin-p11-2",
+        "icon": "🧽",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "vitrin-p11-3",
+        "icon": "🧽",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2083",
+    "brand": "Voltera",
+    "name": "Akıllı Priz Wi-Fi",
+    "price": 449,
+    "rating": 4.9,
+    "reviewCount": 30,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1002",
+      "icon": "🏠",
+      "background": "#fff"
+    },
+    "brandSlug": "voltera",
+    "categorySlug": "elektronik",
+    "subcategorySlug": "akilli-ev",
+    "description": "Voltera Akıllı Priz Wi-Fi, Akıllı Ev kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Voltera"
+      },
+      {
+        "label": "Kategori",
+        "value": "Akıllı Ev"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 33,
+    "soldCount": 167,
+    "createdAt": "2026-03-29",
+    "images": [
+      {
+        "name": "urun-1002",
+        "icon": "🏠",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1002-2",
+        "icon": "🏠",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1002-3",
+        "icon": "🏠",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2084",
+    "brand": "Görsa",
+    "name": "Kablosuz Kulaklık",
+    "price": 1290,
+    "rating": 3.9,
+    "reviewCount": 59,
+    "freeShipping": true,
+    "image": {
+      "name": "kampanya-uygulama-indirimi",
+      "icon": "🎧",
+      "background": "#fff"
+    },
+    "brandSlug": "gorsa",
+    "categorySlug": "elektronik",
+    "subcategorySlug": "kulaklik",
+    "description": "Görsa Kablosuz Kulaklık, Kulaklık kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Görsa"
+      },
+      {
+        "label": "Kategori",
+        "value": "Kulaklık"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Siyah",
+          "Beyaz"
+        ]
+      }
+    ],
+    "stock": 51,
+    "soldCount": 248,
+    "createdAt": "2026-10-18",
+    "images": [
+      {
+        "name": "kampanya-uygulama-indirimi",
+        "icon": "🎧",
+        "background": "#fff"
+      },
+      {
+        "name": "kampanya-uygulama-indirimi-2",
+        "icon": "🎧",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kampanya-uygulama-indirimi-3",
+        "icon": "🎧",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2085",
+    "brand": "Marshall",
+    "name": "Silinebilir İç Cephe Boyası 7.5 L",
+    "price": 2290,
+    "rating": 4.8,
+    "reviewCount": 122,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "brandSlug": "marshall",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "ic-cephe-boyalar",
+    "description": "Marshall Silinebilir İç Cephe Boyası 7.5 L, İç Cephe Boyalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Marshall"
+      },
+      {
+        "label": "Kategori",
+        "value": "İç Cephe Boyalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Krem",
+          "Gri"
+        ]
+      }
+    ],
+    "stock": 84,
+    "soldCount": 497,
+    "createdAt": "2026-09-24",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2086",
+    "brand": "Dyo",
+    "name": "İpek Mat İç Cephe Boyası 2.5 L",
+    "price": 990,
+    "rating": 4.2,
+    "reviewCount": 5,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "brandSlug": "dyo",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "ic-cephe-boyalar",
+    "description": "Dyo İpek Mat İç Cephe Boyası 2.5 L, İç Cephe Boyalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Dyo"
+      },
+      {
+        "label": "Kategori",
+        "value": "İç Cephe Boyalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Bej"
+        ]
+      }
+    ],
+    "stock": 73,
+    "soldCount": 56,
+    "createdAt": "2026-07-19",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2087",
+    "brand": "Polisan",
+    "name": "Mat Duvar Boyası 15 L",
+    "price": 3190,
+    "rating": 4.6,
+    "reviewCount": 118,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "brandSlug": "polisan",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "ic-cephe-boyalar",
+    "description": "Polisan Mat Duvar Boyası 15 L, İç Cephe Boyalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Polisan"
+      },
+      {
+        "label": "Kategori",
+        "value": "İç Cephe Boyalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 25,
+    "soldCount": 476,
+    "createdAt": "2026-10-27",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2088",
+    "brand": "Polisan",
+    "name": "Silikonlu Dış Cephe Boyası 15 L",
+    "price": 3990,
+    "rating": 4.9,
+    "reviewCount": 55,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "brandSlug": "polisan",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "dis-cephe-boyalar",
+    "description": "Polisan Silikonlu Dış Cephe Boyası 15 L, Dış Cephe Boyalar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Polisan"
+      },
+      {
+        "label": "Kategori",
+        "value": "Dış Cephe Boyalar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 83,
+    "soldCount": 249,
+    "createdAt": "2026-10-28",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2089",
+    "brand": "Dyo",
+    "name": "Tavan Boyası 10 kg",
+    "price": 590,
+    "rating": 4.4,
+    "reviewCount": 98,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "brandSlug": "dyo",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "tavan-boyalari",
+    "description": "Dyo Tavan Boyası 10 kg, Tavan Boyaları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Dyo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Tavan Boyaları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 41,
+    "soldCount": 418,
+    "createdAt": "2026-10-24",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2090",
+    "brand": "Marshall",
+    "name": "Dönüşüm Astarı 2.5 L",
+    "price": 1090,
+    "oldPrice": 1453,
+    "badge": "İndirimli Ürün",
+    "rating": 4.6,
+    "reviewCount": 12,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "brandSlug": "marshall",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "astarlar",
+    "description": "Marshall Dönüşüm Astarı 2.5 L, Astarlar kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Marshall"
+      },
+      {
+        "label": "Kategori",
+        "value": "Astarlar"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 3,
+    "soldCount": 70,
+    "createdAt": "2026-11-03",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2091",
+    "brand": "Marshall",
+    "name": "Ahşap Boyası Su Bazlı 0.75 L",
+    "price": 590,
+    "oldPrice": 788,
+    "badge": "İndirimli Ürün",
+    "rating": 4.1,
+    "reviewCount": 133,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "brandSlug": "marshall",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "ahsap-boyalari",
+    "description": "Marshall Ahşap Boyası Su Bazlı 0.75 L, Ahşap Boyaları kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Marshall"
+      },
+      {
+        "label": "Kategori",
+        "value": "Ahşap Boyaları"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Ceviz",
+          "Beyaz"
+        ]
+      }
+    ],
+    "stock": 68,
+    "soldCount": 553,
+    "createdAt": "2026-07-24",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2092",
+    "brand": "Dyo",
+    "name": "Yat Verniği 0.75 L",
+    "price": 449,
+    "rating": 4.5,
+    "reviewCount": 45,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "brandSlug": "dyo",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "vernik",
+    "description": "Dyo Yat Verniği 0.75 L, Vernik kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Dyo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Vernik"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 72,
+    "soldCount": 233,
+    "createdAt": "2026-11-26",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2093",
+    "brand": "Dyo",
+    "name": "Akrilik Sprey Boya 400 ml",
+    "price": 169.9,
+    "rating": 3.9,
+    "reviewCount": 136,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1401",
+      "icon": "🎨",
+      "background": "#fff"
+    },
+    "brandSlug": "dyo",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "sprey-boya",
+    "description": "Dyo Akrilik Sprey Boya 400 ml, Sprey Boya kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Dyo"
+      },
+      {
+        "label": "Kategori",
+        "value": "Sprey Boya"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Siyah",
+          "Kırmızı",
+          "Beyaz"
+        ]
+      }
+    ],
+    "stock": 66,
+    "soldCount": 587,
+    "createdAt": "2026-08-05",
+    "images": [
+      {
+        "name": "urun-1401",
+        "icon": "🎨",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1401-2",
+        "icon": "🎨",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1401-3",
+        "icon": "🎨",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2094",
+    "brand": "Renkli",
+    "name": "Boya Rulosu ve Küvet Seti",
+    "price": 219.9,
+    "rating": 4.8,
+    "reviewCount": 29,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-boya-malzemeleri",
+      "icon": "🖌️",
+      "background": "#fff"
+    },
+    "brandSlug": "renkli",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "boya-rulosu",
+    "description": "Renkli Boya Rulosu ve Küvet Seti, Boya Rulosu kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Renkli"
+      },
+      {
+        "label": "Kategori",
+        "value": "Boya Rulosu"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 19,
+    "soldCount": 158,
+    "createdAt": "2026-06-27",
+    "images": [
+      {
+        "name": "kategori-boya-malzemeleri",
+        "icon": "🖌️",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-boya-malzemeleri-2",
+        "icon": "🖌️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-boya-malzemeleri-3",
+        "icon": "🖌️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2095",
+    "brand": "Renkli",
+    "name": "Boya Fırçası Seti 5'li",
+    "price": 149.9,
+    "rating": 4.3,
+    "reviewCount": 37,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-boya-malzemeleri",
+      "icon": "🖌️",
+      "background": "#fff"
+    },
+    "brandSlug": "renkli",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "boya-malzemeleri",
+    "description": "Renkli Boya Fırçası Seti 5'li, Boya Malzemeleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Renkli"
+      },
+      {
+        "label": "Kategori",
+        "value": "Boya Malzemeleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 42,
+    "soldCount": 189,
+    "createdAt": "2026-08-26",
+    "images": [
+      {
+        "name": "kategori-boya-malzemeleri",
+        "icon": "🖌️",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-boya-malzemeleri-2",
+        "icon": "🖌️",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-boya-malzemeleri-3",
+        "icon": "🖌️",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2096",
+    "brand": "Kalekim",
+    "name": "Şeffaf Silikon 280 ml",
+    "price": 139.9,
+    "oldPrice": 187,
+    "badge": "İndirimli Ürün",
+    "rating": 4.7,
+    "reviewCount": 76,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-silikon-ve-mastikler",
+      "icon": "🧴",
+      "background": "#fff"
+    },
+    "brandSlug": "kalekim",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "silikon-ve-mastikler",
+    "description": "Kalekim Şeffaf Silikon 280 ml, Silikon ve Mastikler kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kalekim"
+      },
+      {
+        "label": "Kategori",
+        "value": "Silikon ve Mastikler"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 84,
+    "soldCount": 353,
+    "createdAt": "2026-07-26",
+    "images": [
+      {
+        "name": "kategori-silikon-ve-mastikler",
+        "icon": "🧴",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-silikon-ve-mastikler-2",
+        "icon": "🧴",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-silikon-ve-mastikler-3",
+        "icon": "🧴",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2097",
+    "brand": "Kalekim",
+    "name": "Akrilik Mastik Beyaz",
+    "price": 89.9,
+    "rating": 4.1,
+    "reviewCount": 73,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-silikon-ve-mastikler",
+      "icon": "🧴",
+      "background": "#fff"
+    },
+    "brandSlug": "kalekim",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "silikon-ve-mastikler",
+    "description": "Kalekim Akrilik Mastik Beyaz, Silikon ve Mastikler kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kalekim"
+      },
+      {
+        "label": "Kategori",
+        "value": "Silikon ve Mastikler"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 70,
+    "soldCount": 325,
+    "createdAt": "2026-10-13",
+    "images": [
+      {
+        "name": "kategori-silikon-ve-mastikler",
+        "icon": "🧴",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-silikon-ve-mastikler-2",
+        "icon": "🧴",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-silikon-ve-mastikler-3",
+        "icon": "🧴",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2098",
+    "brand": "Kalekim",
+    "name": "Derz Dolgu 5 kg",
+    "price": 199.9,
+    "rating": 4.4,
+    "reviewCount": 76,
+    "freeShipping": false,
+    "image": {
+      "name": "kategori-insaat-ve-izolasyon",
+      "icon": "🧱",
+      "background": "#fff"
+    },
+    "brandSlug": "kalekim",
+    "categorySlug": "boya-ve-yapi-kimyasallari",
+    "subcategorySlug": "derz-dolgu",
+    "description": "Kalekim Derz Dolgu 5 kg, Derz Dolgu kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Kalekim"
+      },
+      {
+        "label": "Kategori",
+        "value": "Derz Dolgu"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Renk",
+        "options": [
+          "Beyaz",
+          "Gri"
+        ]
+      }
+    ],
+    "stock": 45,
+    "soldCount": 347,
+    "createdAt": "2026-02-26",
+    "images": [
+      {
+        "name": "kategori-insaat-ve-izolasyon",
+        "icon": "🧱",
+        "background": "#fff"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-2",
+        "icon": "🧱",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "kategori-insaat-ve-izolasyon-3",
+        "icon": "🧱",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2099",
+    "brand": "Vileda",
+    "name": "Döner Başlıklı Temizlik Seti",
+    "price": 1190,
+    "oldPrice": 1589,
+    "badge": "İndirimli Ürün",
+    "rating": 4.1,
+    "reviewCount": 91,
+    "freeShipping": true,
+    "image": {
+      "name": "urun-1008",
+      "icon": "🧹",
+      "background": "#fff"
+    },
+    "brandSlug": "vileda",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "temizlik-urunleri",
+    "description": "Vileda Döner Başlıklı Temizlik Seti, Temizlik Ürünleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Vileda"
+      },
+      {
+        "label": "Kategori",
+        "value": "Temizlik Ürünleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "2 yıl"
+      }
+    ],
+    "variants": [],
+    "stock": 79,
+    "soldCount": 390,
+    "createdAt": "2026-08-20",
+    "images": [
+      {
+        "name": "urun-1008",
+        "icon": "🧹",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1008-2",
+        "icon": "🧹",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1008-3",
+        "icon": "🧹",
+        "background": "#eef3f7"
+      }
+    ]
+  },
+  {
+    "id": "2100",
+    "brand": "Vileda",
+    "name": "Mikrofiber Bez 4'lü",
+    "price": 179.9,
+    "oldPrice": 224,
+    "badge": "İndirimli Ürün",
+    "rating": 4.9,
+    "reviewCount": 32,
+    "freeShipping": false,
+    "image": {
+      "name": "urun-1008",
+      "icon": "🧹",
+      "background": "#fff"
+    },
+    "brandSlug": "vileda",
+    "categorySlug": "dekorasyon-ve-ev-gerecleri",
+    "subcategorySlug": "temizlik-urunleri",
+    "description": "Vileda Mikrofiber Bez 4'lü, Temizlik Ürünleri kategorisinde yer alan, günlük kullanıma uygun bir üründür. Satın almadan önce ürün özelliklerini incelemenizi öneririz.",
+    "specs": [
+      {
+        "label": "Marka",
+        "value": "Vileda"
+      },
+      {
+        "label": "Kategori",
+        "value": "Temizlik Ürünleri"
+      },
+      {
+        "label": "Garanti Süresi",
+        "value": "Yok"
+      }
+    ],
+    "variants": [],
+    "stock": 78,
+    "soldCount": 171,
+    "createdAt": "2026-10-30",
+    "images": [
+      {
+        "name": "urun-1008",
+        "icon": "🧹",
+        "background": "#fff"
+      },
+      {
+        "name": "urun-1008-2",
+        "icon": "🧹",
+        "background": "#f7f3ee"
+      },
+      {
+        "name": "urun-1008-3",
+        "icon": "🧹",
+        "background": "#eef3f7"
+      }
+    ]
+  }
+]
