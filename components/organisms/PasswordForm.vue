@@ -32,7 +32,7 @@ async function submit() {
     <FormField v-model="values.current" label="Mevcut Şifre*" type="password" autocomplete="current-password" :error="errors.current" @blur="touch('current')" />
     <FormField v-model="values.next" label="Yeni Şifre*" type="password" autocomplete="new-password" :error="errors.next" @blur="touch('next')" />
     <p v-if="failure" role="alert">{{ failure }}</p>
-    <BaseButton type="submit" variant="outline" :disabled="isPending"><BaseSpinner v-if="isPending" /> Şifreyi Değiştir</BaseButton>
+    <BaseButton type="submit" variant="dark" :disabled="isPending"><BaseSpinner v-if="isPending" /> Şifreyi Değiştir</BaseButton>
   </form>
 </template>
 

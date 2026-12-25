@@ -1,5 +1,5 @@
 <script setup lang="ts">
-useSeoMeta({ title: 'Favorilerim', robots: 'noindex' })
+useSeoMeta({ title: 'Favori Listelerim', robots: 'noindex' })
 
 const favorites = useFavoritesStore()
 const { getProducts } = useCatalog()
@@ -14,7 +14,7 @@ const products = computed(() => data.value?.filter((product) => favorites.has(pr
 
 <template>
   <section>
-    <h1 class="account-title">Favorilerim</h1>
+    <h1 class="account-title">Favori Listelerim</h1>
     <EmptyState v-if="error" icon="⚠️" title="Favoriler yüklenemedi" text="Lütfen biraz sonra tekrar deneyin.">
       <BaseButton @click="refresh()">Tekrar Dene</BaseButton>
     </EmptyState>
