@@ -1,0 +1,163 @@
+/* Renkler yalnızca buradan gelir; yeni bir tema için bu değişkenleri ezmek yeterli */
+:root {
+  --color-primary: #fb6514;
+  --color-primary-soft: #fff6ed;
+  --color-text: #444;
+  --color-text-strong: #262627;
+  --color-muted: #7a7a7a;
+  --color-border: #e8e8e8;
+  --color-background: #fff;
+  --color-surface: #f8fafc;
+  --color-surface-strong: #f1f3f6;
+  --color-success: #3fae2a;
+  --color-success-strong: #2e7d32;
+  --color-error: #c62828;
+  --color-info: #1553b6;
+  --color-star: #f58220;
+  --container: 1220px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+/* Sayfa geçişi (nuxt.config.ts içindeki pageTransition) */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.12s;
+}
+
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Yalnızca ekran okuyucular için */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 8px;
+  left: 8px;
+  padding: 10px 16px;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--color-text-strong);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* Hesap sayfaları */
+.account-title {
+  margin-block: 8px 20px;
+  font-size: 22px;
+}
+
+.account-list {
+  display: grid;
+  gap: 16px;
+}
+
+.account-form {
+  display: grid;
+  gap: 16px;
+  max-width: 480px;
+  margin-bottom: 40px;
+}
+
+/* Sepet ve ödeme sayfaları: solda içerik, sağda sipariş özeti */
+.checkout-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  align-items: start;
+  gap: 24px;
+  padding-block: 24px 48px;
+}
+
+.checkout-panel {
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+  background: #fff;
+}
+
+@media (max-width: 1023px) {
+  .checkout-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
