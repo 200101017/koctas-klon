@@ -5,7 +5,7 @@ const { cart, summary } = useCart()
 
 <template>
   <AppModal v-model="ui.isMiniCartOpen" variant="side" :title="`Sepetim (${cart.count})`">
-    <EmptyState v-if="!cart.items.length" icon="🛍️" title="Sepetiniz Henüz Boş" />
+    <EmptyState v-if="!cart.items.length" icon="bag" title="Sepetiniz Henüz Boş" />
     <div v-else class="mini">
       <MiniCartRow v-for="item in cart.items" :key="item.key" :item="item" @remove="cart.remove(item.key)" />
       <p class="mini__total"><span>Tutar</span><b>{{ formatPrice(summary.subtotal) }}</b></p>

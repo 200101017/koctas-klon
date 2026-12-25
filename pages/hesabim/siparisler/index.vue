@@ -17,7 +17,7 @@ const { status, error, refresh } = useAsyncData('orders', load, { lazy: true })
     <div v-else-if="status !== 'success'" class="account-list" aria-busy="true">
       <BaseSkeleton v-for="n in 3" :key="n" class="skeleton" />
     </div>
-    <EmptyState v-else icon="🛍️" title="Henüz siparişiniz yok" text="Evinize uygun binlerce ürünü keşfetmeye başlayın.">
+    <EmptyState v-else icon="bag" title="Henüz siparişiniz yok" text="Evinize uygun binlerce ürünü keşfetmeye başlayın.">
       <BaseButton variant="dark" @click="navigateTo('/')">Alışverişe Başla</BaseButton>
     </EmptyState>
   </section>

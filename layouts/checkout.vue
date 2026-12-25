@@ -21,7 +21,7 @@ const activeStep = computed(() => {
             <span><BaseIcon :name="step.icon" /></span>{{ step.label }}
           </li>
         </ol>
-        <AccountMenu />
+        <AccountMenu icon-right />
       </div>
     </header>
     <main id="icerik" tabindex="-1"><slot /></main>

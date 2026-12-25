@@ -49,12 +49,12 @@ function proceed() {
 
 <template>
   <div>
-    <template v-if="!cart.items.length">
+    <div v-if="!cart.items.length" class="container empty-cart">
       <h1 class="visually-hidden">Sepetim</h1>
-      <EmptyState icon="🛍️" title="Sepetiniz Henüz Boş">
-        <BaseButton variant="success" @click="navigateTo('/')">Alışverişe Başla</BaseButton>
+      <EmptyState icon="bag" title="Sepetiniz Henüz Boş">
+        <BaseButton class="empty-cart__button" variant="success" @click="navigateTo('/')">Alışverişe Başla</BaseButton>
       </EmptyState>
-    </template>
+    </div>
 
     <div v-else class="container checkout-grid">
       <div class="left">
@@ -90,10 +90,26 @@ function proceed() {
       <ProductSlider title="Çok Satan Ürünler 🧡" to="/kampanya/cok-satanlar" :products="lists.bestSellers" />
     </div>
     <div class="services"><ServiceHighlights /></div>
+    <NuxtLink class="assistant" to="/asistan" aria-label="Asistana sor"><BaseIcon name="headset" :size="24" /></NuxtLink>
   </div>
 </template>
 
 <style scoped>
+.empty-cart {
+  padding-block: 24px 44px;
+}
+
+.empty-cart > :last-child {
+  gap: 24px;
+  padding-block: 58px 36px;
+  background: #fff;
+}
+
+.empty-cart__button {
+  width: min(260px, 100%);
+  margin-top: 4px;
+}
+
 .left {
   display: grid;
   gap: 16px;
@@ -144,6 +160,22 @@ h1 small {
 
 .services {
   background: #fff;
+}
+
+/* Ev biçimindeki asistan düğmesi */
+.assistant {
+  position: fixed;
+  z-index: 10;
+  right: 24px;
+  bottom: 80px;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 52px;
+  padding-top: 14px;
+  background: var(--color-primary);
+  clip-path: polygon(50% 0, 100% 36%, 100% 100%, 0 100%, 0 36%);
+  color: #fff;
 }
 
 .continue {

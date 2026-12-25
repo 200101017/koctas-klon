@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { accountMenuLinks } from '~/config/navigation'
 
+defineProps<{ iconRight?: boolean }>()
+
 const { auth, logout } = useAuth()
 const couponCount = Object.keys(coupons).length
 </script>
@@ -8,10 +10,10 @@ const couponCount = Object.keys(coupons).length
 <template>
   <HeaderDropdown :width="200">
     <template #trigger>
-      <NuxtLink v-if="auth.user" class="trigger" to="/hesabim/siparisler" aria-label="Hesabım">
+      <NuxtLink v-if="auth.user" class="trigger" :class="{ 'trigger--right': iconRight }" to="/hesabim/siparisler" aria-label="Hesabım">
         <BaseIcon name="user" :size="26" /><span><b>Hesabım</b>{{ auth.user.firstName }} {{ auth.user.lastName }}</span>
       </NuxtLink>
-      <NuxtLink v-else class="trigger" to="/giris" aria-label="Giriş yap veya üye ol">
+      <NuxtLink v-else class="trigger" :class="{ 'trigger--right': iconRight }" to="/giris" aria-label="Giriş yap veya üye ol">
         <BaseIcon name="user" :size="26" /><span><b>Giriş Yap</b>veya Üye Ol</span>
       </NuxtLink>
     </template>
@@ -39,6 +41,11 @@ const couponCount = Object.keys(coupons).length
   gap: 8px;
   font-size: 11px;
   white-space: nowrap;
+}
+
+.trigger--right {
+  flex-direction: row-reverse;
+  text-align: right;
 }
 
 .trigger span {
