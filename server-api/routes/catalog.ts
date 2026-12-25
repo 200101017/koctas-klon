@@ -63,10 +63,15 @@ function getProduct(id: string): Product {
   return product
 }
 
+const discountRate = ({ price, oldPrice }: Product) => (oldPrice ? 1 - price / oldPrice : 0)
+const deals = products.filter((product) => product.oldPrice && product.stock > 0).map(toProduct)
+  .toSorted((a, b) => discountRate(b) - discountRate(a)).slice(0, 12)
+
 // Ana sayfanın tüm bölümleri tek istekte gelir
 catalogRoutes.get('/home', (_req, res) => {
   const data: HomeData = {
     bannerGroups: banners,
+    deals,
     topPromos: home.topPromos,
     showcases: home.showcases.map(({ productIds, ...showcase }) => ({
       ...showcase,

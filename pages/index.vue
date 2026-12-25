@@ -12,6 +12,7 @@ useSeoMeta({ title: 'Koçtaş', description, ogTitle: 'Koçtaş', ogDescription:
     <AdBanner />
     <template v-if="home">
       <HeroCarousel :groups="home.bannerGroups" />
+      <DealSlider title="Mega Hafta Fırsatları 🧡" to="/kampanya/firsat-urunleri" :products="home.deals" />
       <PromoGrid :promos="home.topPromos" />
       <template v-for="showcase in home.showcases" :key="showcase.id">
         <ProductSlider :title="showcase.title" :to="showcase.to" :products="showcase.products" />

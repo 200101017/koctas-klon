@@ -76,6 +76,9 @@ export interface ProductQuery {
   category?: string
   /** Virgülle ayrılmış marka slug'ları */
   brand?: string
+  /** Virgülle ayrılmış renk adları */
+  color?: string
+  isNew?: string
   minPrice?: number | string
   maxPrice?: number | string
   minRating?: number | string
@@ -177,6 +180,8 @@ export interface HomeShowcase {
 
 export interface HomeData {
   bannerGroups: BannerGroup[]
+  /** İndirim oranı en yüksek ürünler */
+  deals: Product[]
   topPromos: Promo[]
   showcases: HomeShowcase[]
   reviews: ProductReview[]
