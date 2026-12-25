@@ -54,6 +54,7 @@ export default defineNuxtConfig({
     '@fontsource/roboto/400.css',
     '@fontsource/roboto/500.css',
     '@fontsource/roboto/700.css',
+    '@fontsource/roboto/900.css',
     '~/assets/css/main.css',
   ],
 
@@ -95,6 +96,8 @@ export default defineNuxtConfig({
     '/kampanyalar': { ssr: true },
     '/kampanya/**': { ssr: true },
     '/blog/**': { ssr: true },
+    '/kundu': { ssr: true },
+    '/asistan': { redirect: '/kundu' },
     ...Object.fromEntries(staticPages.map((path) => [path, { prerender: true }])),
     ...Object.fromEntries(clientPages.map((path) => [path, { ssr: false }])),
   },

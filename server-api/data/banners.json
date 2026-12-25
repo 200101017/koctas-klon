@@ -90,20 +90,20 @@
     ]
   },
   {
-    "id": "asistan",
-    "label": "Asistan'a Sor 👈",
+    "id": "kundu",
+    "label": "Kundu'ya Sor 👈",
     "banners": [
       {
         "id": "b7",
         "title": "Aklına Takılanı",
-        "highlight": "Asistan'a Sor",
+        "highlight": "Kundu'ya Sor",
         "buttonText": "SORMAYA BAŞLA",
-        "to": "/asistan",
+        "to": "/kundu",
         "artTitle": "SANA NASIL YARDIM EDEYİM?",
         "artSubtitle": "Ürün seçiminde yanındayız",
         "image": {
           "name": "banner-b7",
-          "icon": "🤖",
+          "icon": "🦫",
           "background": "linear-gradient(135deg, #b45309, #fbbf24)"
         }
       }

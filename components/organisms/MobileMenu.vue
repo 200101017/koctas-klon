@@ -31,7 +31,7 @@ useAsyncData('categories', catalog.loadCategories, { server: false, lazy: true }
       <h3>Öne Çıkanlar</h3>
       <NuxtLink v-for="link in mainLinks" :key="link.to" :to="link.to">{{ link.label }}</NuxtLink>
       <NuxtLink to="/canli-yayin">Koçtaş Live</NuxtLink>
-      <NuxtLink to="/asistan">Asistan'a Sor</NuxtLink>
+      <NuxtLink to="/kundu">Kundu'ya Sor</NuxtLink>
       <h3>Diğer</h3>
       <NuxtLink v-for="link in topBarLinks" :key="link.to" :to="link.to">{{ link.label }}</NuxtLink>
       <NuxtLink to="/destek">Yardım ve Destek</NuxtLink>

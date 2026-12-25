@@ -8,7 +8,7 @@ const topics = [
   { label: 'İade ve değişim', to: '/kurumsal/iade-kosullari' },
   { label: 'Fatura sorgulama', to: '/fatura-sorgulama' },
   { label: 'Sıkça sorulan sorular', to: '/sss' },
-  { label: "Asistan'a sor", to: '/asistan' },
+  { label: "Kundu'ya sor", to: '/kundu' },
 ]
 const sensitive = ['Sağlık bilgisi', 'Din, mezhep ve siyasi görüş', 'Irk veya etnik köken', 'Ceza kaydı ve biyometrik bilgiler', 'Şifre ve kart numarası']
 </script>

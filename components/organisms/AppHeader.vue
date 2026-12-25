@@ -6,6 +6,7 @@ const route = useRoute()
 const { getSuggestions } = useCatalog()
 const { location } = useDeliveryLocation()
 
+const kunduFace = findImage('kundu')
 const searchTerm = ref('')
 const debouncedTerm = useDebounce(searchTerm)
 const { data: suggestions } = useAsyncData(
@@ -64,7 +65,7 @@ function search(term: string) {
       </button>
       <NuxtLink v-for="link in mainLinks" :key="link.to" :to="link.to" :style="{ color: link.color }">{{ link.label }}</NuxtLink>
       <NuxtLink class="nav__live" to="/canli-yayin">koçtaş<b>live</b></NuxtLink>
-      <NuxtLink class="nav__assistant" to="/asistan">🤖 ASİSTAN'A SOR</NuxtLink>
+      <NuxtLink class="nav__assistant" to="/kundu" target="_blank"><img :src="kunduFace" alt=""> KUNDU'YA SOR</NuxtLink>
     </nav>
 
     <MegaMenu />
@@ -200,10 +201,18 @@ function search(term: string) {
 }
 
 .nav__assistant {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   padding: 4px 12px;
   border-radius: 16px;
   background: #fdebe0;
   color: var(--color-primary);
+}
+
+.nav__assistant img {
+  width: 20px;
+  height: 20px;
 }
 
 @media (max-width: 1199px) {

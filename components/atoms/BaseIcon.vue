@@ -27,6 +27,10 @@ const paths: Record<string, string> = {
   file: 'M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h5',
   clock: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2',
   calendar: 'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5',
+  edit: 'M11 4H4v16h16v-7M18 3l3 3-9 9H9v-3z',
+  wand: 'M4 20L15 9l2 2L6 22zM18 2v4M16 4h4M8 3v4M6 5h4M20 13v4M18 15h4',
+  compass: 'M12 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM11 7L5 21M13 7l6 14M6 14c4 3 8 3 12 0',
+  leaf: 'M12 21v-9M12 12C12 7 8 4 3 4c0 5 3 8 9 8zM12 14c0-4 3-6 9-6 0 4-3 7-9 6z',
   plus: 'M12 5v14M5 12h14',
   // İçi dolu çizilen simgeler
   'cart-fill': 'M1 3h4l1 3h16l-3 9H8.500L5 5H1zM9 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',

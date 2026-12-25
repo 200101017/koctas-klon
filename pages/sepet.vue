@@ -90,7 +90,7 @@ function proceed() {
       <ProductSlider title="Çok Satan Ürünler 🧡" to="/kampanya/cok-satanlar" :products="lists.bestSellers" />
     </div>
     <div class="services"><ServiceHighlights /></div>
-    <NuxtLink class="assistant" to="/asistan" aria-label="Asistana sor"><BaseIcon name="headset" :size="24" /></NuxtLink>
+    <NuxtLink class="assistant" to="/kundu" target="_blank" aria-label="Kundu'ya sor"><img :src="findImage('kundu')" alt=""></NuxtLink>
   </div>
 </template>
 
@@ -176,6 +176,18 @@ h1 small {
   background: var(--color-primary);
   clip-path: polygon(50% 0, 100% 36%, 100% 100%, 0 100%, 0 36%);
   color: #fff;
+}
+
+.assistant img {
+  width: 28px;
+  height: 28px;
+}
+
+/* Telefonda yukarı çık düğmesinin üstünde durur */
+@media (max-width: 767px) {
+  .assistant {
+    bottom: 136px;
+  }
 }
 
 .continue {

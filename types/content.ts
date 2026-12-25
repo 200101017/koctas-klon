@@ -1,3 +1,5 @@
+import type { Product } from './catalog'
+
 /** Bilgilendirme sayfalarındaki bir bölüm */
 export interface InfoSection {
   title: string
@@ -55,4 +57,26 @@ export interface Application {
 /** Başvurunun yanıtı */
 export interface ApplicationReceipt {
   reference: string
+}
+
+/** Kundu sayfasındaki konu kartı; soruları hazır yanıtlarıyla gelir */
+export interface AssistantTopic extends FaqGroup {
+  icon: string
+  color: string
+  background: string
+  text: string
+  greeting: string
+}
+
+export interface ChatMessage {
+  from: 'user' | 'assistant'
+  text: string
+  products?: Product[]
+}
+
+export interface Chat {
+  id: string
+  title: string
+  topic: string
+  messages: ChatMessage[]
 }

@@ -93,3 +93,4 @@ Fotoğraflar küçültülmüştür. Adı `-kucuk` ile biten dosyalar aynı foto�
 | `kategori-boya-malzemeleri` | [203 365 Painting the basement. (35705667550)](https://commons.wikimedia.org/wiki/File:203_365_Painting_the_basement._%2835705667550%29.jpg) | David Mulder | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | `kategori-yilbasi-urunleri` | [Christmas Baubles 7482](https://commons.wikimedia.org/wiki/File:Christmas_Baubles_7482.jpg) | Birch Landing Home | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `blog-kahve-kosesi` | [Espresso coffee pouring from retro espresso machine](https://commons.wikimedia.org/wiki/File:Espresso_coffee_pouring_from_retro_espresso_machine.jpg) | Shixart1985 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `kundu` | [Kundu](https://kundu.koctas.com.tr) sayfasının ekran görüntüsünden kesildi | Koçtaş | Ücretsiz lisanslı değildir; yalnızca bu ödevde kullanılır |
