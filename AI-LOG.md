@@ -146,3 +146,12 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Bulunan ve düzeltilen hatalar:** Hesap sayfaları konsola sayfa geçişi uyarısı yazıyordu; boş sepette sayfa başlığı yoktu. İlk düzeltme yeni bir uyarı doğurdu, tekrar denenince görüldü ve giderildi.
 - **Değerlendirme:** Taşma, kırık görsel ve hidrasyon hatası bulunmadı; asgari sayıların hepsi karşılanıyor. Hesap ve ödeme sayfaları Koçtaş'ın üyelere açık ekranları görülmeden tasarlandı; öğrencinin göndereceği görüntülerle karşılaştırılacak.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 15: Üyelik ve sepet ekranlarının benzetilmesi
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Öğrenci Koçtaş'ta deneme hesabı açıp 12 ekran görüntüsü aldı; sayfaların bunlara göre yapılmasını ve farklı olanların değiştirilmesini istedi.
+- **Üretilen çıktı:** Yeni hesap menüsü ve profil doluluk oranı, iki sütunlu üyelik formu, kupon sayfası, satıcıya göre bölünen sepet, "sepete eklendi" penceresi, üst menüde açılan hesap ve sepet panelleri, üyelik kutlama penceresi, altı yeni hesap sayfası.
+- **Doğrulama:** Sepete ekleme, profil kaydı ve geçersiz tarih uyarısı tarayıcıda denendi. On beş adreste telefon genişliğinde taşma görülmedi. Testler (30), `typecheck`, `build` ve `generate` hatasız.
+- **Değerlendirme:** Satıcı adları ve puanları örnektir. Satıcı soruları, satıcı değerlendirmeleri, montaj ve hijyen iadeleri sayfaları yalnızca boş durumu gösterir. Teslimat, kargo ve kart adımlarının görüntüsü olmadığı için bunlar karşılaştırılmadı. Üyelik penceresi yeni hesap açılarak değil, elle tetiklenerek denendi.
+- **Elle yapılan düzeltmeler:** Yok.

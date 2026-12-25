@@ -44,7 +44,7 @@ Nuxt 3, Vue 3 (`<script setup lang="ts">`), TypeScript (strict), Pinia, Express 
 ## Klasörler
 
 ```text
-components/   atoms (15), molecules (30), organisms (43)
+components/   atoms (15), molecules (32), organisms (47)
 layouts/      default, auth, checkout, account
 pages/        60 sayfa
 stores/       auth, cart, favorites, catalog, ui, checkout, addresses, orders, reviews, recentlyViewed
@@ -66,17 +66,16 @@ Modlar `nuxt.config.ts` içindeki `routeRules` ile belirlenir.
 |---|---|---|
 | SSR | `/`, `/kategori/[slug]`, `/arama`, `/urun/[id]`, `/markalar`, `/marka/[slug]`, `/kampanyalar`, `/kampanya/[slug]` | Arama motorları içeriği görmeli, fiyat ve stok güncel olmalı |
 | SSG | `/kurumsal/hakkimizda`, `/kurumsal/iletisim`, `/kurumsal/gizlilik-politikasi`, `/kurumsal/iade-kosullari`, `/kurumsal/kullanim-kosullari`, `/sss`, `/hizmetlerimiz`, `/magazalar` | İçerik nadiren değişir; build sırasında bir kez üretilir |
-| CSR | `/giris`, `/kayit`, `/sifre-sifirlama`, `/sepet`, `/odeme/teslimat`, `/odeme/kargo`, `/odeme/kart`, `/siparis-onayi/[id]`, `/hesabim` (`profil`, `siparisler`, `siparisler/[id]`, `adresler`, `favoriler`, `yorumlar`) | Kullanıcıya özeldir, sunucu bu bilgiyi bilmez; aramada çıkması gerekmez |
+| CSR | `/giris`, `/kayit`, `/sifre-sifirlama`, `/sepet`, `/odeme/teslimat`, `/odeme/kargo`, `/odeme/kart`, `/siparis-onayi/[id]`, `/hesabim` (`profil`, `siparisler`, `siparisler/[id]`, `adresler`, `favoriler`, `yorumlar`, `kuponlarim`, `sifre`, `mesajlarim`, `iadelerim`, `sorularim`, `satici-degerlendirmelerim`, `montaj-iadelerim`, `hijyen-iadelerim`) | Kullanıcıya özeldir, sunucu bu bilgiyi bilmez; aramada çıkması gerekmez |
 
 **Yalnızca başlığı olan sayfalar** (bağlantıları çalışır, içerikleri yoktur):
 
 - SSG: `/kurumsal/` altında `aydinlatma-metni`, `kisisel-verilerin-korunmasi`, `etik-ilkeler`, `surdurulebilirlik`, `politikalarimiz`, `bilgi-toplumu-hizmetleri`, `kariyer`, `medya-merkezi`; ayrıca `/toptan-satis`, `/b2b-satis`, `/satici-ol`, `/koctas-fix`, `/koctas-export`, `/yani-basinda`, `/usta-bul`, `/kataloglar`, `/mobil-uygulama`
 - SSR: `/blog`, `/blog/[slug]`, `/canli-yayin`, `/asistan`, `/destek`, `/surpriz-urun`, `/fatura-sorgulama`, `/tedarikci-basvuru-formu`, `/cerez-tercihleri`
-- CSR: `/hesabim/sorularim`, `/hesabim/kuponlarim`
 
 `error.vue` 404 ve genel hata ekranıdır.
 
-**Pencereler:** mini sepet, mobil menü, mobil filtre paneli, adres ekleme/düzenleme, giriş, hızlı ürün önizleme, değerlendirme yazma, bildirim.
+**Pencereler:** mini sepet, mobil menü, mobil filtre paneli, adres ekleme/düzenleme, giriş, hızlı ürün önizleme, değerlendirme yazma, sepete eklendi, üyelik kutlaması, bildirim.
 
 ## Görseller
 
