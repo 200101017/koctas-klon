@@ -14,6 +14,7 @@ export interface Pagination {
 /** Filtre panelinde gösterilecek seçenekler */
 export interface ProductFacets {
   brands: (Pick<Brand, 'slug' | 'name'> & { count: number })[]
+  colors: string[]
   minPrice: number
   maxPrice: number
 }

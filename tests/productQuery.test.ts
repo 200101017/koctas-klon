@@ -22,6 +22,15 @@ describe('ürün listesi API sorgusu', () => {
     expect(first.pagination.totalPages).toBe(Math.ceil(first.pagination.totalItems / 10))
   })
 
+  it('renge göre filtreler, renk seçenekleri değişmez', () => {
+    const all = queryProducts({ category: 'mobilya' })
+    const color = all.facets.colors[0]!
+    const filtered = queryProducts({ category: 'mobilya', color })
+    expect(filtered.data.length).toBeGreaterThan(0)
+    expect(filtered.data.length).toBeLessThan(all.data.length)
+    expect(filtered.facets.colors).toEqual(all.facets.colors)
+  })
+
   it('hatalı parametreyi reddeder', () => {
     expect(() => queryProducts({ page: '0' })).toThrow()
     expect(() => queryProducts({ sort: 'rastgele' })).toThrow()

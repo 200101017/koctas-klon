@@ -1,6 +1,6 @@
 import type { ProductQuery } from '~/types/catalog'
 
-const FILTER_KEYS = ['brand', 'minPrice', 'maxPrice', 'minRating', 'freeShipping', 'inStock', 'discounted', 'sort', 'page'] as const
+const FILTER_KEYS = ['brand', 'color', 'isNew', 'minPrice', 'maxPrice', 'minRating', 'freeShipping', 'inStock', 'discounted', 'sort', 'page'] as const
 
 export type ProductFilters = Partial<Record<(typeof FILTER_KEYS)[number], string>>
 

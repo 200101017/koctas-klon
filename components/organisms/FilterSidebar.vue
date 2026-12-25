@@ -20,6 +20,7 @@ function toggleBrand(slug: string, isChecked: boolean) {
 }
 
 const flags = [
+  { key: 'isNew', label: 'Yeni Ürün' },
   { key: 'freeShipping', label: 'Kargo Bedava' },
   { key: 'discounted', label: 'İndirimli Ürünler' },
   { key: 'inStock', label: 'Stokta Olanlar' },

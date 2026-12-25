@@ -30,14 +30,23 @@ const sort = computed({
   set: (value) => emit('update', { sort: value }),
 })
 
+const selectedColors = computed(() => props.filters.color?.split(',') ?? [])
+const withoutColor = (name: string) => selectedColors.value.filter((item) => item !== name).join(',')
+
+function toggleColor(name: string) {
+  emit('update', { color: selectedColors.value.includes(name) ? withoutColor(name) : [...selectedColors.value, name].join(',') })
+}
+
 /** Seçili filtreler, başlığın altında tek tek kaldırılabilen etiketler olarak görünür */
 const tags = computed(() => {
-  const { brand, minPrice, maxPrice, minRating, freeShipping, discounted, inStock } = props.filters
+  const { brand, isNew, minPrice, maxPrice, minRating, freeShipping, discounted, inStock } = props.filters
   const brands = brand?.split(',') ?? []
   const result: { label: string; changes: ProductFilters }[] = brands.map((slug) => ({
     label: props.list?.facets.brands.find((item) => item.slug === slug)?.name ?? slug,
     changes: { brand: brands.filter((item) => item !== slug).join(',') },
   }))
+  for (const name of selectedColors.value) result.push({ label: name, changes: { color: withoutColor(name) } })
+  if (isNew) result.push({ label: 'Yeni Ürün', changes: { isNew: '' } })
   if (minPrice || maxPrice) result.push({ label: `${minPrice ?? 0} – ${maxPrice ?? '∞'} TL`, changes: { minPrice: '', maxPrice: '' } })
   if (minRating) result.push({ label: `${minRating} puan ve üzeri`, changes: { minRating: '' } })
   if (freeShipping) result.push({ label: 'Kargo Bedava', changes: { freeShipping: '' } })
@@ -71,6 +80,13 @@ function changePage(page: number) {
         <span v-if="list" class="listing__count">Toplam {{ list.pagination.totalItems }} Ürün</span>
         <BaseButton class="listing__filter" variant="outline" @click="ui.isFilterOpen = true">Filtrele</BaseButton>
         <label class="listing__sort"><span>Sırala</span> <BaseSelect v-model="sort" label="Sıralama" :options="sortOptions" /></label>
+      </div>
+
+      <div v-if="list && list.facets.colors.length > 1" class="listing__colors">
+        <span>Renk:</span>
+        <button v-for="name in list.facets.colors" :key="name" type="button" :aria-pressed="selectedColors.includes(name)" @click="toggleColor(name)">
+          <span aria-hidden="true">{{ selectedColors.includes(name) ? '✓' : '+' }}</span> {{ name }}
+        </button>
       </div>
 
       <div v-if="tags.length" class="listing__tags">
@@ -138,6 +154,30 @@ h1 {
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 14px;
+}
+
+.listing__colors {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.listing__colors button {
+  flex: none;
+  padding: 6px 12px;
+  border-radius: 3px;
+  background: var(--color-surface-strong);
+}
+
+.listing__colors button[aria-pressed='true'] {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
 }
 
 .listing__tags > button:last-child {

@@ -5,6 +5,7 @@ import { badRequest } from './errors'
 import { products, toProduct } from './store'
 
 const MAX_PAGE_SIZE = 60
+const NEW_PRODUCT_DAYS = 45
 
 const sorters: Record<ProductSort, (a: ProductDetail, b: ProductDetail) => number> = {
   recommended: () => 0,
@@ -52,12 +53,19 @@ export function matchesText(product: ProductDetail, term: string): boolean {
   return normalize(term).split(/\s+/).every((word) => text.includes(word))
 }
 
+const colorsOf = (product: ProductDetail) => product.variants.find((variant) => variant.name === 'Renk')?.options ?? []
+
+/** Örnek veri eskidikçe "Yeni Ürün" boş kalmasın diye bugüne değil, en yeni ürünün tarihine göre hesaplanır */
+const newestDate = Math.max(...products.map((product) => Date.parse(product.createdAt)))
+const isNew = (product: ProductDetail) => newestDate - Date.parse(product.createdAt) <= NEW_PRODUCT_DAYS * 86_400_000
+
 /** Filtre, sıralama ve sayfalamayı uygular. /products ve /search birlikte kullanır */
 export function queryProducts(query: Request['query']): ProductListResponse {
   const term = readText(query, 'q')
   const category = readText(query, 'category')
   const ids = readText(query, 'ids')?.split(',')
   const brandSlugs = readText(query, 'brand')?.split(',')
+  const colors = readText(query, 'color')?.split(',')
   const minPrice = readNumber(query, 'minPrice')
   const maxPrice = readNumber(query, 'maxPrice')
   const minRating = readNumber(query, 'minRating')
@@ -77,11 +85,13 @@ export function queryProducts(query: Request['query']): ProductListResponse {
   const filtered = base.filter(
     (product) =>
       (!brandSlugs || brandSlugs.includes(product.brandSlug)) &&
+      (!colors || colorsOf(product).some((color) => colors.includes(color))) &&
       (minPrice === undefined || product.price >= minPrice) &&
       (maxPrice === undefined || product.price <= maxPrice) &&
       (minRating === undefined || product.rating >= minRating) &&
       (query.freeShipping !== 'true' || product.freeShipping) &&
       (query.discounted !== 'true' || product.oldPrice !== undefined) &&
+      (query.isNew !== 'true' || isNew(product)) &&
       (query.inStock !== 'true' || product.stock > 0),
   )
 
@@ -111,6 +121,7 @@ function getFacets(items: ProductDetail[]): ProductListResponse['facets'] {
 
   return {
     brands: [...counts.values()].sort((a, b) => a.name.localeCompare(b.name, 'tr')),
+    colors: [...new Set(items.flatMap(colorsOf))].sort((a, b) => a.localeCompare(b, 'tr')),
     minPrice: prices.length ? Math.min(...prices) : 0,
     maxPrice: prices.length ? Math.max(...prices) : 0,
   }
