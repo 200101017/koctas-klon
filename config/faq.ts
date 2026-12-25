@@ -22,7 +22,7 @@ export const faqGroups: FaqGroup[] = [
     title: 'Üyelik',
     items: [
       { question: 'Şifremi unuttum, ne yapmalıyım?', answer: 'Giriş sayfasındaki "Şifremi unuttum" bağlantısına basın ve e-posta adresinizi yazın. Size bir yenileme bağlantısı gönderilir.' },
-      { question: 'Bilgilerimi nasıl değiştiririm?', answer: 'Ad, telefon ve şifrenizi Hesabım > Üyelik Bilgilerim sayfasından güncelleyebilirsiniz.' },
+      { question: 'Bilgilerimi nasıl değiştiririm?', answer: 'Ad ve telefonunuzu Hesabım > Üyelik Bilgilerim, şifrenizi Hesabım > Şifre İşlemlerim sayfasından güncelleyebilirsiniz.' },
       { question: 'Ürünü nasıl değerlendiririm?', answer: 'Satın aldığınız ürünler Hesabım > Ürün Değerlendirmelerim sayfasında listelenir. Puan verip yorum yazabilirsiniz.' },
     ],
   },
