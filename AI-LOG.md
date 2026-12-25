@@ -1,0 +1,139 @@
+# Yapay Zekâ Kullanım Günlüğü
+
+Kullanılan araç: Claude Code (Claude Opus 5.6)
+
+## Kayıt 1: Gereksinim analizi, sayfa envanteri ve ajan kuralları
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Proje gereksinim PDF'i verildi, hedef site olarak Koçtaş seçildi.
+- **Üretilen çıktı:** `PLAN.md` (31 sayfalık envanter, render modları, bileşen ve API listesi) ve `AGENTS.md`.
+- **Bilinen eksik:** Ödeme adımları ve hesap içi sayfalar hedef sitede incelenmedi.
+- **Değerlendirme:** Hedef siteyi (Koçtaş) öğrenci seçti. İçeriği belirsiz sayfaların kapsam dışı bırakılmasını doğru bulmadı; bu karar Kayıt 3'te değişti.
+- **Elle yapılan düzeltmeler:** Yok; düzeltmeler ajana yaptırıldı.
+
+## Kayıt 2: Nuxt 3 iskeleti
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Node.js kurulduktan sonra proje iskeletinin kurulması istendi.
+- **Üretilen çıktı:** Nuxt 3 + Pinia + TypeScript strict kurulumu, 4 layout, `error.vue`, `routeRules` ve her render modu için bir örnek sayfa (`/` SSR, `/kurumsal/hakkimizda` SSG, `/sepet` CSR).
+- **Ajanın karşılaştığı sorunlar:** `seroval@1.9.7` paketi yeni yayımlandığı için indirilemedi (404); 22.12.2026 öncesi sürümler kuruldu. CSR sayfada başlık yüklenirken boş kalıyordu; varsayılan başlık eklendi.
+- **Doğrulama:** `typecheck`, `build`, `generate` ve temiz kurulum (`npm ci`) hatasız.
+- **Değerlendirme:** İskelet çalıştı. Öğrenci logo ve başlıklardaki "klonu" yazılarını istemedi, görünümün Koçtaş'a çok daha yakın olmasını istedi.
+- **Elle yapılan düzeltmeler:** Yok; düzeltmeler ajana yaptırıldı.
+
+## Kayıt 3: Header, footer, ana sayfa ve boş sayfalar
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** "Klonu" yazılarının kaldırılması, sayfanın Koçtaş'a neredeyse birebir benzemesi, içeriği belirsiz sayfaların boş olarak var olması istendi.
+- **Üretilen çıktı:** Header, açılır kategori menüsü, mobil menü, footer, ana sayfanın tüm bölümleri ve bütün bağlantıların boş sayfaları. Görseller yer tutucu; ürün, marka ve yorumlar uydurma.
+- **Ajanın hataları:** Belirsiz sayfaları önce kapsam dışı bıraktı, sonra bağlantılarını pasif yapmayı planladı; öğrenci düzeltti. Bir komutta yanlış klasöre dosya yazdı ve taşıdı.
+- **Doğrulama:** 168 adres 200 döndü; `typecheck`, temiz kurulum, `build` ve `generate` hatasız; masaüstü, tablet ve mobil görünüm kontrol edildi.
+- **Değerlendirme:** Öğrenci, fotoğraf yerine kullanılan ikonları benzerlik açısından yetersiz buldu; bunun üzerine Kayıt 4 yapıldı.
+- **Elle yapılan düzeltmeler:** Yok; düzeltmeler ajana yaptırıldı.
+
+## Kayıt 4: Görsel desteği
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** İkonların yerine gerçek fotoğraf kullanılması istendi. Öğrencinin aktardığına göre öğretim üyesi hedef sitenin görsellerine izin verdi.
+- **Üretilen çıktı:** `assets/images` klasörüne listedeki adla konan fotoğraf, kod değişmeden ilgili yerde görünür (`utils/findImage.ts`).
+- **Ajanın sınırı:** Koçtaş'ın telifli fotoğraflarını indirip kopyalamadı.
+- **Doğrulama:** Slider, vitrin, ürün, kategori, kampanya ve blog için birer deneme görseliyle kontrol edildi; `typecheck` hatasız.
+- **Değerlendirme:** Yöntem işe yaradı; Kayıt 9'daki 87 fotoğraf kod değişmeden yerine oturdu.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 5: Express API ve örnek ürünler
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Express API'nin ve ürünlerin yapılmasına başlanması istendi.
+- **Üretilen çıktı:** 15 uçlu Express API, JSON verisi (143 ürün, 12 kategori, 34 marka), ortak tipler. Ana sayfa ve kategori menüsü API'ye bağlandı.
+- **Tasarım kararı:** Kategori menüsü tarayıcıda yüklenir; böylece statik sayfaların build'i API açık olmadan da çalışır.
+- **Doğrulama:** Uçlar, filtreler, hatalı parametreler ve menü bağlantıları için 56 kontrol geçti; `typecheck`, temiz kurulum, `build` ve `generate` hatasız.
+- **Değerlendirme:** API ihtiyacı karşıladı. Sonraki adımlarda iki uç ve bir filtre daha gerektiği için uç sayısı 17'ye çıktı.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 6: Listeleme ve ürün detay sayfaları
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Kategori, ürün ve bunlar için gereken diğer parçaların yapılmasına başlanması istendi.
+- **Üretilen çıktı:** Kategori, marka, kampanya, arama, ürün detay, markalar ve kampanyalar sayfaları; filtre paneli, sıralama, sayfalama, arama önerileri; sepet ve favori store'ları.
+- **Tasarım kararı:** Filtreler adres çubuğunda tutulur; sayfa yenilenince veya bağlantı paylaşılınca aynı sonuç açılır.
+- **Bulunan hata:** Tarayıcıda saklanan sepet, sayfa hazır olmadan okunduğu için hydration uyuşmazlığı oluştu. Okuma `onNuxtReady` sonrasına alındı.
+- **Doğrulama:** Filtre, sıralama, sayfalama, öneri, sepete ekleme ve olmayan adresler (404) tarayıcıda denendi; `typecheck`, temiz kurulum, `build` ve `generate` hatasız.
+- **Değerlendirme:** Listeleme doğru çalıştı. Hydration hatası yalnızca tarayıcı konsoluna bakınca fark edildi.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 7: Ürün sayfasının tamamlanması
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Ürün sayfasındaki eksik bölümlerin tamamlanması istendi.
+- **Üretilen çıktı:** Çoklu görselli galeri, yorum listesi, kargo/mağaza teslim seçimi, son incelenenler, birlikte alınanlar, yapışkan sepet çubuğu, benzer ürün paneli. API'ye iki uç ve `ids` filtresi eklendi.
+- **Tasarım kararı:** Seçenek, adet ve teslimat bilgisi sayfada tutulur; ürün özeti ve yapışkan çubuk aynı seçimi sepete ekler.
+- **Öğrencinin kararı:** Ürün başına üç ayrı fotoğraf aranmaması, aynı görselin farklı arka planla da kullanılabilmesi istendi; ek fotoğraf yoksa ana görselin yakın çekimi ve renkli zeminli hâli gösterilir.
+- **Örnek veri:** Yorumlar uydurmadır. "Birlikte alınanlar" sipariş geçmişi olmadığı için diğer kategorilerin çok satanlarından oluşur.
+- **Doğrulama:** Bölümler masaüstü ve mobilde denendi; 56 API kontrolü, `typecheck`, `build` ve `generate` hatasız.
+- **Değerlendirme:** Bölümler tamamlandı. Ürün açıklamaları şablondan üretildiği için birbirine benziyor.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 8: Sepet ve ödeme adımları
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Sepet ve ödeme sayfalarına başlanması istendi.
+- **Üretilen çıktı:** Sepet, mini sepet, adres ekleme/düzenleme penceresi, kargo seçimi, kart formu, sipariş onayı; `useFormValidation`, `useCart`, `useOrders`; sepet boşken veya adres seçilmeden ilerlemeyi engelleyen iki middleware.
+- **Tasarım kararı:** Tutarlar tek bir saf fonksiyonda hesaplanır (`utils/orderSummary.ts`). Sepet açılınca fiyat ve stok API'den yenilenir.
+- **Güvenlik:** Ödeme simülasyondur ve sayfada bu yazılıdır. Kartın yalnızca son dört hanesi saklanır.
+- **Doğrulama:** Tarayıcıda baştan sona sipariş verildi; hatalı promosyon kodu, boş adres formu, yanlış kart numarası ve geçmiş tarih denendi. `typecheck`, `build` ve `generate` hatasız.
+- **Değerlendirme:** Akış baştan sona çalıştı. Adres ve siparişlerin tarayıcıda durması geçiciydi, Kayıt 10'da Firebase'e taşındı.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 9: Fotoğrafların eklenmesi
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Sitede kullanılacak fotoğrafların bulunması istendi.
+- **Üretilen çıktı:** Wikimedia Commons'tan ücretsiz lisanslı 87 fotoğraf `assets/images` klasörüne eklendi; kaynak, fotoğrafçı ve lisans bilgisi `assets/images/KAYNAKLAR.md` dosyasında.
+- **Öğrencinin kararı:** Seçilen liste indirmeden önce öğrenciye gösterildi ve onaylandı.
+- **Düzeltme:** İlk listedeki iki slider fotoğrafı (`banner-b1`, `banner-b4`) kaynağı uygun bulunmadığı için, öğrencinin onayıyla başka fotoğraflarla değiştirildi.
+- **Eksikler:** Dört ürüne uygun fotoğraf bulunamadı; bunlarda ikon görünür.
+- **Doğrulama:** Ana sayfa, ürün ve liste sayfaları tarayıcıda denendi; `build` ve `generate` hatasız.
+- **Değerlendirme:** Benzerlik belirgin biçimde arttı. İlk seçimde kaynağı uygun olmayan iki fotoğrafın çıkması, listenin önceden kontrol edilmesinin gerekli olduğunu gösterdi.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 10: Giriş, üyelik ve hesap sayfaları
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Giriş, üyelik ve hesap sayfalarına başlanması istendi.
+- **Üretilen çıktı:** Giriş, üye olma, şifre sıfırlama; siparişler, sipariş detayı ve iptali, adresler, favoriler, değerlendirmeler, üyelik bilgileri; giriş penceresi, hesap menüsü; `services/`, `useAuth`, `useAddresses`, `useReviews`; `auth` ve `guest` middleware'leri; `firestore.rules`; deneme kullanıcısı için `npm run seed`.
+- **Tasarım kararı:** Firebase'e yalnızca `services/` klasöründen erişilir. Misafirin sepeti tarayıcıda durur, girişte hesaptaki sepetle birleşir. Ödeme için üyelik gerekir.
+- **Güvenlik:** Herkes yalnızca kendi kaydını okuyup yazabilir. Sipariş sonradan değiştirilemez, yalnızca hazırlanırken iptal edilebilir. Şifre sıfırlama, e-postanın kayıtlı olup olmadığını söylemez.
+- **Bulunan ve düzeltilen hatalar:** Mobilde çıkış düğmesi yoktu; sipariş kartı mobilde taşıyordu; internet yokken listeler hata yerine boş görünebiliyordu.
+- **Doğrulama:** Yerel Firebase emülatöründe 39 güvenlik kuralı denemesi geçti; üyelikten siparişe, yoruma ve çıkışa kadar akış tarayıcıda denendi. Gerçek Firebase projesinde ve Google ile girişte henüz denenmedi.
+- **Değerlendirme:** Akış çalıştı ancak mobil ve bağlantı hataları ilk sürümde gözden kaçtı, denemede bulundu. Test aracı için önce uygun olmayan Java sürümü indirildi.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 11: Hızlı bakış, bilgi sayfaları, testler ve belgeler
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Öğrenci Firebase kurulumunu daha sonra yapacağını söyledi ve o sırada kalan işlerin tamamlanmasını istedi.
+- **Üretilen çıktı:** `catalog` store'u, hızlı ürün önizleme penceresi, 8 bilgi sayfası, yenilenen hata sayfası, sayfa geçişi, 27 birim testi; README, rapor taslağı ve video planı.
+- **Tasarım kararı:** Seçenek düğmeleri `VariantPicker` bileşenine ayrıldı; ürün sayfası ve hızlı bakış aynı bileşeni kullanır. Hızlı bakış düğmesi dokunmatik ekranda gizlidir, karta dokunmak ürün sayfasını açar.
+- **Bulunan ve düzeltilen hata:** Bilgi sayfalarındaki yan menünün çerçevesi sayfa yoluna da uygulanıyordu.
+- **Doğrulama:** Üretim sürümünde bağlantılardan ulaşılan 330 adres hatasız açıldı, olmayan adresler 404 verdi. Temiz kurulum, `typecheck`, testler, `build` ve `generate` hatasız.
+- **Değerlendirme:** Zorunlu sayfa ve pencere listesi tamamlandı. Bilgi sayfalarının metinleri ajan tarafından yazıldı; Koçtaş'ın metinleri değildir.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 12: Erişilebilirlik, hız ve savunma notları
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Öğrenci Firebase kurulumuna kadar çalışmaya devam edilmesini istedi; konuları ajan seçti.
+- **Üretilen çıktı:** "İçeriğe geç" bağlantısı, sayfa değişiminin ekran okuyucuya bildirilmesi, klavye odağını içeride tutan mobil menü, hareketi azaltma tercihine uyum, küçük slider görselleri, sıkıştırılmış JS/CSS; `SAVUNMA-NOTLARI.md`.
+- **Doğrulama:** Sekiz sayfada isimsiz düğme, açıklamasız görsel ve etiketsiz alan bulunmadı. Mobil menü ve klavye kullanımı tarayıcıda denendi; `typecheck`, testler, `build` ve `generate` hatasız.
+- **Değerlendirme:** Turuncu üzerine beyaz yazının kontrastı düşük; Koçtaş'ın rengine benzemesi için değiştirilmedi. Lighthouse puanı ölçülmedi.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 13: Gerçek Firebase bağlantısı
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Öğrenci Firebase projesini açtı, girişi etkinleştirdi ve kuralları yayınladı; ayar dosyasının doldurulmasını ve sitenin denenmesini istedi.
+- **Üretilen çıktı:** `.env` içindeki dört web ayarını (tarayıcıya zaten giden, gizli olmayan değerler) öğrencinin isteğiyle ajan yazdı. Deneme hesabının şifresini öğrenci belirledi; ajana verilmedi. `npm run seed` çalıştırıldı.
+- **Doğrulama:** Öğrenci tarayıcıda giriş yaptı. Adres, favori, sepet, sipariş verme ve iptal, yorum yazma ve silme gerçek projede denendi; hepsi çalıştı.
+- **Değerlendirme:** Google ile giriş ve şifre sıfırlama e-postası gerçek projede denenmedi.
+- **Elle yapılan düzeltmeler:** Firebase konsolundaki bütün adımları öğrenci yaptı.
