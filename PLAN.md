@@ -57,15 +57,13 @@ O bölümlere gelince öğrenci kendi hesabıyla bakıp not ekleyecek.
 
 Toplam: SSR 8, SSG 8, CSR 15. Ayrıca `error.vue` hem 404 hem genel hata ekranını gösterir.
 
-### Ek sayfalar (dosyası var, içi boş)
+### Ek sayfalar
 
-Koçtaş'ta bulunan, içeriğinin gerekip gerekmediği hocaya sorulacak sayfalar. Bağlantıları çalışır ve yalnızca
-başlık gösterirler (`PagePlaceholder`). İçerik gerekirse yalnızca ilgili sayfa dosyası doldurulur; menü, rota ve
-render ayarı hazırdır. Gerekmezse boş kalırlar.
+Koçtaş'ta bulunan diğer sayfalar. Metinleri örnektir; tanıtım sayfaları `LandingPage`, bilgi sayfaları `InfoPage` bileşenini kullanır.
 
 - **SSG:** kariyer, medya merkezi, aydınlatma metni, kişisel veriler, etik ilkeler, sürdürülebilirlik, politikalarımız, bilgi toplumu, toptan satış, B2B, satıcı ol, Koçtaş Fix, Export, yanı başında, usta bul, kataloglar, mobil uygulama
 - **SSR:** blog (liste ve yazı), canlı yayın, asistan, destek, sürpriz ürün, fatura sorgulama, tedarikçi başvuru, çerez tercihleri
-- **CSR:** satıcı sorularım, indirim kuponlarım
+- **CSR:** kuponlar, şifre, mesajlar, iadeler, satıcı soruları ve değerlendirmeleri, montaj ve hijyen iadeleri
 
 Yukarıdaki 31 sayfanın tamamı yapıldı.
 
@@ -73,7 +71,7 @@ Yukarıdaki 31 sayfanın tamamı yapıldı.
 
 ## 3. Bileşenler
 
-İlk plandır. Şu anki sayılar: 15 atom, 30 molecule, 43 organism.
+İlk plandır. Şu anki sayılar: 15 atom, 32 molecule, 49 organism.
 
 - **Atom (16):** BaseButton, BaseInput, BaseSelect, BaseCheckbox, BaseRadio, BaseBadge, BaseIcon, BaseImage, BaseSpinner, BaseSkeleton, BaseTag, BaseLabel, BasePrice, BaseRating, BaseDivider, BaseLogo
 - **Molecule (14):** SearchBar, ProductCard, ProductPrice, QuantitySelector, FormField, AppBreadcrumb, CartItem, PriceRangeFilter, FilterGroup, SortSelect, AppPagination, AddressCard, ReviewItem, EmptyState
@@ -103,6 +101,8 @@ Kod `server-api/`, veri `server-api/data/*.json`. Çalıştırma: `npm run api`.
 | `/brands`, `/brands/:slug` | Markalar |
 | `/campaigns`, `/campaigns/:slug` | Kampanyalar; `filter` alanı `/products` ucuna verilir |
 | `/banners` | Slider içeriği |
+| `/blog`, `/blog/:slug` | Yazı listesi, tek yazı |
+| `POST /applications` | Başvuru formunu denetler, numara döner; kaydetmez |
 | `/search`, `/search/suggestions` | Arama ve öneriler (`q` zorunlu) |
 
 `/products` ve `/search` parametreleri: `q`, `category`, `brand` (virgülle birden çok), `minPrice`, `maxPrice`,

@@ -155,3 +155,13 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** Sepete ekleme, profil kaydı ve geçersiz tarih uyarısı tarayıcıda denendi. On beş adreste telefon genişliğinde taşma görülmedi. Testler (30), `typecheck`, `build` ve `generate` hatasız.
 - **Değerlendirme:** Satıcı adları ve puanları örnektir. Satıcı soruları, satıcı değerlendirmeleri, montaj ve hijyen iadeleri sayfaları yalnızca boş durumu gösterir. Teslimat, kargo ve kart adımlarının görüntüsü olmadığı için bunlar karşılaştırılmadı. Üyelik penceresi yeni hesap açılarak değil, elle tetiklenerek denendi.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 16: Boş sepet ve kalan sayfalar
+
+- **Tarih:** 25.12.2026
+- **İstem (özet):** Öğrenci boş sepetin görüntüsünü gönderdi, üstteki üç simgenin farklı göründüğünü söyledi ve yalnız başlığı olan sayfaların doldurulmasını istedi.
+- **Üretilen çıktı:** Görüntüye göre boş sepet ve dolu simgeler; 26 sayfanın içeriği. Blog ve başvuru formu için üç yeni API ucu, hazır yanıt ve ürün aramasıyla çalışan asistan, günün ürünü, fatura sorgulama, usta arama, çerez tercihi.
+- **Bulunan ve düzeltilen hatalar:** Boş sepetteki düğmeye başka bir kutunun stili de uygulanmıştı; ekran görüntüsünde fark edildi. Asistan uzun yanıtın sonuna kayıyordu.
+- **Doğrulama:** 26 sayfa masaüstü genişliğinde açıldı; taşma ve konsol uyarısı yok. Başvuru formu, asistan, çerez kaydı ve fatura sorgulama denendi. Testler (32), `typecheck`, `build` ve `generate` hatasız.
+- **Değerlendirme:** Bu sayfaların Koçtaş'taki hâlleri görülmeden, ajan tarafından yazıldı; düzenleri Koçtaş'tan farklı olabilir. Mobil görünümleri kontrol edilmedi.
+- **Elle yapılan düzeltmeler:** Yok.
