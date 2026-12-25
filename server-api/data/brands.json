@@ -1,0 +1,172 @@
+[
+  {
+    "slug": "canakkale-seramik",
+    "name": "Çanakkale Seramik",
+    "isPopular": true
+  },
+  {
+    "slug": "yurtbay-seramik",
+    "name": "Yurtbay Seramik",
+    "isPopular": true
+  },
+  {
+    "slug": "marshall",
+    "name": "Marshall",
+    "isPopular": true
+  },
+  {
+    "slug": "kale-kilit",
+    "name": "Kale Kilit",
+    "isPopular": true
+  },
+  {
+    "slug": "kalekim",
+    "name": "Kalekim",
+    "isPopular": true
+  },
+  {
+    "slug": "dyo",
+    "name": "Dyo",
+    "isPopular": true
+  },
+  {
+    "slug": "viko",
+    "name": "Viko",
+    "isPopular": true
+  },
+  {
+    "slug": "vileda",
+    "name": "Vileda",
+    "isPopular": true
+  },
+  {
+    "slug": "polisan",
+    "name": "Polisan",
+    "isPopular": true
+  },
+  {
+    "slug": "dewalt",
+    "name": "Dewalt",
+    "isPopular": true
+  },
+  {
+    "slug": "tornex",
+    "name": "Tornex",
+    "isPopular": false
+  },
+  {
+    "slug": "voltera",
+    "name": "Voltera",
+    "isPopular": false
+  },
+  {
+    "slug": "temizo",
+    "name": "Temizo",
+    "isPopular": false
+  },
+  {
+    "slug": "sabitle",
+    "name": "Sabitle",
+    "isPopular": false
+  },
+  {
+    "slug": "alevia",
+    "name": "Alevia",
+    "isPopular": false
+  },
+  {
+    "slug": "askida",
+    "name": "Askıda",
+    "isPopular": false
+  },
+  {
+    "slug": "lumina",
+    "name": "Lumina",
+    "isPopular": false
+  },
+  {
+    "slug": "kovaci",
+    "name": "Kovacı",
+    "isPopular": false
+  },
+  {
+    "slug": "isitan",
+    "name": "Isıtan",
+    "isPopular": false
+  },
+  {
+    "slug": "raksel",
+    "name": "Raksel",
+    "isPopular": false
+  },
+  {
+    "slug": "nemsiz",
+    "name": "Nemsiz",
+    "isPopular": false
+  },
+  {
+    "slug": "akarsu",
+    "name": "Akarsu",
+    "isPopular": false
+  },
+  {
+    "slug": "seramo",
+    "name": "Seramo",
+    "isPopular": false
+  },
+  {
+    "slug": "borucu",
+    "name": "Borucu",
+    "isPopular": false
+  },
+  {
+    "slug": "aynali",
+    "name": "Aynalı",
+    "isPopular": false
+  },
+  {
+    "slug": "yesilce",
+    "name": "Yeşilce",
+    "isPopular": false
+  },
+  {
+    "slug": "kampora",
+    "name": "Kampora",
+    "isPopular": false
+  },
+  {
+    "slug": "renkli",
+    "name": "Renkli",
+    "isPopular": false
+  },
+  {
+    "slug": "ahsapca",
+    "name": "Ahşapça",
+    "isPopular": false
+  },
+  {
+    "slug": "camsi",
+    "name": "Camsı",
+    "isPopular": false
+  },
+  {
+    "slug": "evora",
+    "name": "Evora",
+    "isPopular": false
+  },
+  {
+    "slug": "serinay",
+    "name": "Serinay",
+    "isPopular": false
+  },
+  {
+    "slug": "yumusak",
+    "name": "Yumuşak",
+    "isPopular": false
+  },
+  {
+    "slug": "gorsa",
+    "name": "Görsa",
+    "isPopular": false
+  }
+]

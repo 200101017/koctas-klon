@@ -1,0 +1,382 @@
+[
+  {
+    "slug": "mobilya",
+    "name": "Mobilya",
+    "icon": "🛋️",
+    "children": [
+      {
+        "slug": "koltuk-takimlari",
+        "name": "Koltuk Takımları"
+      },
+      {
+        "slug": "tv-uniteleri",
+        "name": "TV Üniteleri"
+      },
+      {
+        "slug": "gardiroplar",
+        "name": "Gardıroplar"
+      },
+      {
+        "slug": "calisma-masalari",
+        "name": "Çalışma Masaları"
+      },
+      {
+        "slug": "yatak-ve-ranza",
+        "name": "Yatak ve Ranza"
+      }
+    ]
+  },
+  {
+    "slug": "bahce-ve-balkon",
+    "name": "Bahçe ve Balkon",
+    "icon": "🌿",
+    "children": [
+      {
+        "slug": "bahce-mobilyalari",
+        "name": "Bahçe Mobilyaları"
+      },
+      {
+        "slug": "kamp-malzemeleri",
+        "name": "Kamp Malzemeleri"
+      },
+      {
+        "slug": "mangal",
+        "name": "Mangal"
+      },
+      {
+        "slug": "bahce-makineleri",
+        "name": "Bahçe Makineleri"
+      },
+      {
+        "slug": "toprak-ve-bitki",
+        "name": "Toprak ve Bitki"
+      }
+    ]
+  },
+  {
+    "slug": "isitma-ve-sogutma",
+    "name": "Isıtma ve Soğutma",
+    "icon": "🔥",
+    "children": [
+      {
+        "slug": "elektrikli-isiticilar",
+        "name": "Elektrikli Isıtıcılar"
+      },
+      {
+        "slug": "klima",
+        "name": "Klima"
+      },
+      {
+        "slug": "kombi",
+        "name": "Kombi"
+      },
+      {
+        "slug": "vantilator",
+        "name": "Vantilatör"
+      }
+    ]
+  },
+  {
+    "slug": "banyo",
+    "name": "Banyo",
+    "icon": "🛁",
+    "children": [
+      {
+        "slug": "bataryalar",
+        "name": "Bataryalar"
+      },
+      {
+        "slug": "dusakabin",
+        "name": "Duşakabin"
+      },
+      {
+        "slug": "banyo-dolaplari",
+        "name": "Banyo Dolapları"
+      },
+      {
+        "slug": "lavabo",
+        "name": "Lavabo"
+      },
+      {
+        "slug": "klozet-ve-rezervuar",
+        "name": "Klozet ve Rezervuar"
+      }
+    ]
+  },
+  {
+    "slug": "mutfak",
+    "name": "Mutfak",
+    "icon": "🍳",
+    "children": [
+      {
+        "slug": "mutfak-dolaplari",
+        "name": "Mutfak Dolapları"
+      },
+      {
+        "slug": "eviye",
+        "name": "Eviye"
+      },
+      {
+        "slug": "sofra-grubu",
+        "name": "Sofra Grubu"
+      },
+      {
+        "slug": "pisirme-urunleri",
+        "name": "Pişirme Ürünleri"
+      }
+    ]
+  },
+  {
+    "slug": "dekorasyon-ve-ev-gerecleri",
+    "name": "Dekorasyon ve Ev Gereçleri",
+    "icon": "🖼️",
+    "children": [
+      {
+        "slug": "ev-tekstili",
+        "name": "Ev Tekstili"
+      },
+      {
+        "slug": "duvar-dekorasyonu",
+        "name": "Duvar Dekorasyonu"
+      },
+      {
+        "slug": "saklama-kutulari",
+        "name": "Saklama Kutuları"
+      },
+      {
+        "slug": "yilbasi-urunleri",
+        "name": "Yılbaşı Ürünleri"
+      },
+      {
+        "slug": "halilar",
+        "name": "Halılar"
+      },
+      {
+        "slug": "temizlik-urunleri",
+        "name": "Temizlik Ürünleri"
+      }
+    ]
+  },
+  {
+    "slug": "aydinlatma-ve-elektrik",
+    "name": "Aydınlatma ve Elektrik",
+    "icon": "💡",
+    "children": [
+      {
+        "slug": "ampul",
+        "name": "Ampul"
+      },
+      {
+        "slug": "priz-ve-anahtar",
+        "name": "Priz ve Anahtar"
+      },
+      {
+        "slug": "abajur",
+        "name": "Abajur"
+      },
+      {
+        "slug": "elektrik-malzemeleri",
+        "name": "Elektrik Malzemeleri"
+      },
+      {
+        "slug": "avizeler",
+        "name": "Avizeler"
+      }
+    ]
+  },
+  {
+    "slug": "ahsap-ve-insaat",
+    "name": "Ahşap ve İnşaat",
+    "icon": "🧱",
+    "children": [
+      {
+        "slug": "parke",
+        "name": "Parke"
+      },
+      {
+        "slug": "kapi",
+        "name": "Kapı"
+      },
+      {
+        "slug": "seramik",
+        "name": "Seramik"
+      },
+      {
+        "slug": "yalitim",
+        "name": "Yalıtım"
+      },
+      {
+        "slug": "insaat-ve-izolasyon",
+        "name": "İnşaat ve İzolasyon"
+      }
+    ]
+  },
+  {
+    "slug": "hirdavat-el-aletleri-ve-oto",
+    "name": "Hırdavat El Aletleri ve Oto",
+    "icon": "🔧",
+    "children": [
+      {
+        "slug": "el-aletleri",
+        "name": "El Aletleri"
+      },
+      {
+        "slug": "kapi-kollari",
+        "name": "Kapı Kolları"
+      },
+      {
+        "slug": "oto-aksesuar",
+        "name": "Oto Aksesuar"
+      },
+      {
+        "slug": "vida-ve-dubel",
+        "name": "Vida ve Dübel"
+      },
+      {
+        "slug": "hirdavat-malzemeleri",
+        "name": "Hırdavat Malzemeleri"
+      }
+    ]
+  },
+  {
+    "slug": "elektrikli-el-aletleri",
+    "name": "Elektrikli El Aletleri",
+    "icon": "🪚",
+    "children": [
+      {
+        "slug": "matkaplar",
+        "name": "Matkaplar"
+      },
+      {
+        "slug": "taslama",
+        "name": "Taşlama"
+      },
+      {
+        "slug": "testereler",
+        "name": "Testereler"
+      },
+      {
+        "slug": "zimpara",
+        "name": "Zımpara"
+      }
+    ]
+  },
+  {
+    "slug": "elektronik",
+    "name": "Elektronik",
+    "icon": "📺",
+    "children": [
+      {
+        "slug": "televizyon",
+        "name": "Televizyon"
+      },
+      {
+        "slug": "kucuk-ev-aletleri",
+        "name": "Küçük Ev Aletleri"
+      },
+      {
+        "slug": "akilli-ev",
+        "name": "Akıllı Ev"
+      },
+      {
+        "slug": "kulaklik",
+        "name": "Kulaklık"
+      }
+    ]
+  },
+  {
+    "slug": "boya-ve-yapi-kimyasallari",
+    "name": "Boya ve Yapı Kimyasalları",
+    "icon": "🎨",
+    "children": [
+      {
+        "slug": "boya-malzemeleri",
+        "name": "Boya Malzemeleri"
+      },
+      {
+        "slug": "silikon-ve-mastikler",
+        "name": "Silikon ve Mastikler"
+      },
+      {
+        "slug": "astarlar",
+        "name": "Astarlar"
+      },
+      {
+        "slug": "dis-cephe-boyalar",
+        "name": "Dış Cephe Boyalar"
+      },
+      {
+        "slug": "ic-cephe-boyalar",
+        "name": "İç Cephe Boyalar"
+      },
+      {
+        "slug": "kapi-boyasi",
+        "name": "Kapı Boyası"
+      },
+      {
+        "slug": "metal-boyalari",
+        "name": "Metal Boyaları"
+      },
+      {
+        "slug": "sprey-boya",
+        "name": "Sprey Boya"
+      },
+      {
+        "slug": "tavan-boyalari",
+        "name": "Tavan Boyaları"
+      },
+      {
+        "slug": "yagli-boyalar",
+        "name": "Yağlı Boyalar"
+      },
+      {
+        "slug": "boya-rulosu",
+        "name": "Boya Rulosu"
+      },
+      {
+        "slug": "vernik",
+        "name": "Vernik"
+      },
+      {
+        "slug": "ahsap-boyalari",
+        "name": "Ahşap Boyaları"
+      },
+      {
+        "slug": "akrilik-boyalar",
+        "name": "Akrilik Boyalar"
+      },
+      {
+        "slug": "cam-ve-seramik-boyalari",
+        "name": "Cam ve Seramik Boyaları"
+      },
+      {
+        "slug": "kumas-boyalari",
+        "name": "Kumaş Boyaları"
+      },
+      {
+        "slug": "alci",
+        "name": "Alçı"
+      },
+      {
+        "slug": "cam-tugla",
+        "name": "Cam Tuğla"
+      },
+      {
+        "slug": "isi-yalitim-malzemeleri",
+        "name": "Isı Yalıtım Malzemeleri"
+      },
+      {
+        "slug": "ses-yalitim-malzemeleri",
+        "name": "Ses Yalıtım Malzemeleri"
+      },
+      {
+        "slug": "su-yalitim-malzemeleri",
+        "name": "Su Yalıtım Malzemeleri"
+      },
+      {
+        "slug": "derz-dolgu",
+        "name": "Derz Dolgu"
+      }
+    ]
+  }
+]
