@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const advantages = ['Binlerce yeni ürün', 'Üyelere özel indirimler', 'Mağazadan ücretsiz teslim alma', 'Kolay ve hızlı iade']
-const stores = ['App Store', 'Google Play', 'AppGallery']
+const stores = ['apple', 'google', 'huawei'] as const
 </script>
 
 <template>
@@ -10,9 +10,10 @@ const stores = ['App Store', 'Google Play', 'AppGallery']
       <li v-for="item in advantages" :key="item">{{ item }}</li>
     </ul>
     <h3>Mobil Uygulamada<br>Her Şey Daha Pratik!</h3>
-    <NuxtLink to="/mobil-uygulama" aria-label="Mobil uygulama sayfası">
-      <span v-for="store in stores" :key="store"><small>İndirin</small>{{ store }}</span>
-    </NuxtLink>
+    <div class="app">
+      <img src="/qr-mobil-uygulama.svg" alt="Mobil uygulama sayfasının QR kodu" width="122" height="122">
+      <div class="stores"><StoreBadge v-for="store in stores" :key="store" :store="store" /></div>
+    </div>
   </aside>
 </template>
 
@@ -41,24 +42,21 @@ ul {
   list-style: disc;
 }
 
-a {
+.app {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   gap: 10px;
   padding: 10px;
   border-radius: 4px;
   background: #fff;
 }
 
-span {
-  padding: 5px 16px;
-  border-radius: 4px;
-  background: #000;
-  font-weight: 500;
+.stores {
+  display: grid;
+  gap: 8px;
 }
 
-small {
-  display: block;
-  font-size: 9px;
+.stores :deep(.badge) {
+  height: 35px;
 }
 </style>

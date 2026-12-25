@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { footerGroups, otherCategories } from '~/config/navigation'
 
-const apps = ["App Store'dan İndirin", "Google Play'den İndirin", 'AppGallery ile Keşfedin']
+const stores = ['apple', 'google', 'huawei'] as const
 </script>
 
 <template>
@@ -13,7 +13,7 @@ const apps = ["App Store'dan İndirin", "Google Play'den İndirin", 'AppGallery 
         </div>
         <div class="apps">
           <h2>Mobil Uygulamalar</h2>
-          <NuxtLink v-for="app in apps" :key="app" to="/mobil-uygulama">{{ app }}</NuxtLink>
+          <StoreBadge v-for="store in stores" :key="store" :store="store" />
         </div>
         <h2 class="other__title">Diğer Kategoriler</h2>
         <ul class="other">
@@ -53,15 +53,6 @@ h2 {
   display: grid;
   gap: 10px;
   width: calc((100% - 32px - 120px) / 6);
-}
-
-.apps a {
-  padding: 10px;
-  border-radius: 5px;
-  background: #000;
-  color: #fff;
-  font-size: 12px;
-  text-align: center;
 }
 
 .other__title {
