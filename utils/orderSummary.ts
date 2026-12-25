@@ -5,9 +5,9 @@ const STANDARD_FEE = 89.9
 const EXPRESS_FEE = 149.9
 
 // Örnek promosyon kodları: indirim oranı ve en yüksek indirim tutarı
-const coupons: Record<string, { rate: number; max: number }> = {
-  HOSGELDIN10: { rate: 0.1, max: 500 },
-  EVIM5: { rate: 0.05, max: 1000 },
+export const coupons: Record<string, { title: string; rate: number; max: number }> = {
+  HOSGELDIN10: { title: 'Hoş geldin indirimi', rate: 0.1, max: 500 },
+  EVIM5: { title: 'Ev yenileme indirimi', rate: 0.05, max: 1000 },
 }
 
 export const roundPrice = (value: number) => Math.round(value * 100) / 100

@@ -1,5 +1,7 @@
 import type { CustomerReview, ImageSource } from './catalog'
 
+export type Gender = 'female' | 'male'
+
 export interface User {
   id: string
   firstName: string
@@ -7,6 +9,10 @@ export interface User {
   email: string
   phone: string
   acceptsMarketing: boolean
+  /** YYYY-AA-GG */
+  birthDate?: string
+  gender?: Gender
+  favoriteCategory?: string
 }
 
 export type UserProfile = Omit<User, 'id'>
