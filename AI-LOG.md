@@ -197,3 +197,12 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** Hazır soru, ürün arama, sohbet geçmişi ve eski `/asistan` adresinin yönlendirmesi denendi. Testler (35), `typecheck`, `build` ve `generate` hatasız.
 - **Değerlendirme:** Kundu görseli öğrencinin ekran görüntüsünden kesildiği için küçüktür. Koçtaş'taki sohbet ekranı görülemedi, çünkü sayfa insan doğrulaması istedi; sohbetin görünüşü ajanın tasarımıdır. Konu yanıtlarını ajan yazdı.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 20: Alt menü logoları, QR kod ve tanıtım yazısı
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci en alttaki banka kartı ve uygulama mağazası logolarının düzeltilmesini, QR kod konmasını ve ana sayfadaki tanıtım yazısının Koçtaş'taki gibi uzun ve açılır olmasını istedi. Sonra Yaşayan Evler Blog logosunun da benzemediğini söyledi.
+- **Üretilen çıktı:** 11 kart, üç uygulama mağazası, beş sosyal medya, Koç ve B&Q logosu basit SVG şekilleriyle çizildi. Alt menüye ve giriş sayfasına QR kod eklendi. Tanıtım yazısı altı başlığa çıkarıldı; devamı "Daha fazla göster" ile açılır. Yaşayan Evler Blog logosu blog sayfasında ve ana sayfada yeniden çizildi, Google giriş simgesi renklendirildi.
+- **Doğrulama:** QR kod okuyucuyla denendi, mobil uygulama sayfasının adresini veriyor. Masaüstü ve telefon genişliğinde alt menüye bakıldı. Testler (35), `typecheck`, `build` ve `generate` hatasız.
+- **Değerlendirme:** Logolar yaklaşık çizimlerdir, yazı tipleri asıllarıyla aynı değildir. Tanıtım metnini ajan yazdı; kuruluş yılları Koçtaş'ın sayfasından alındı. Koçtaş'ta QR kodun altında resmî kayıt (ETBİS) ibaresi vardır; bu proje kayıtlı olmadığı için yazılmadı.
+- **Elle yapılan düzeltmeler:** Yok.

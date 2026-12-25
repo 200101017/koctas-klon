@@ -44,7 +44,7 @@ Nuxt 3, Vue 3 (`<script setup lang="ts">`), TypeScript (strict), Pinia, Express 
 ## Klasörler
 
 ```text
-components/   atoms (15), molecules (35), organisms (58)
+components/   atoms (15), molecules (38), organisms (58)
 layouts/      default, auth, checkout, account
 pages/        73 sayfa dosyası
 stores/       auth, cart, favorites, catalog, ui, checkout, addresses, orders, reviews, recentlyViewed
@@ -75,7 +75,7 @@ Modlar `nuxt.config.ts` içindeki `routeRules` ile belirlenir.
 ## Görseller
 
 `assets/images` içindeki fotoğraflar ücretsiz lisanslıdır; kaynak ve lisanslar
-[KAYNAKLAR.md](assets/images/KAYNAKLAR.md) dosyasındadır. Koçtaş logosu SVG olarak yeniden çizildi, Kundu görseli Koçtaş'a aittir;
-ikisi de yalnızca bu ödev için, öğretim üyesinin izniyle kullanılır. Ürünler, fiyatlar, yorumlar ve mağazalar örnektir.
+[KAYNAKLAR.md](assets/images/KAYNAKLAR.md) dosyasındadır. Koçtaş, kart ve uygulama mağazası logoları SVG olarak yeniden çizildi, Kundu görseli Koçtaş'a aittir;
+hepsi yalnızca bu ödev için, öğretim üyesinin izniyle kullanılır. Ürünler, fiyatlar, yorumlar ve mağazalar örnektir.
 
 Yapay zeka kullanımı [AI-LOG.md](AI-LOG.md) dosyasında kayıtlıdır.
