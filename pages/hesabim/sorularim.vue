@@ -1,7 +1,10 @@
 <script setup lang="ts">
-useSeoMeta({ title: "Satıcı Sorularım", description: "Satıcı Sorularım sayfası", ogTitle: "Satıcı Sorularım | Koçtaş", ogDescription: "Satıcı Sorularım sayfası" })
+useSeoMeta({ title: 'Satıcı Sorularım', robots: 'noindex' })
 </script>
 
 <template>
-  <PagePlaceholder title="Satıcı Sorularım" />
+  <section>
+    <h1 class="account-title">Satıcı Sorularım</h1>
+    <EmptyState icon="💬" title="Henüz soru sormadınız" text="Satıcılara sorduğunuz sorular burada listelenir." />
+  </section>
 </template>
