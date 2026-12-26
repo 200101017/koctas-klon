@@ -264,3 +264,13 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** Boş formla, onay kutusu işaretsizken ve eksiksiz bilgiyle denendi; deneme siparişi onay sayfasına ulaştı. Testler, `typecheck`, `build`, `generate` ve bağlantı denetimi çalıştırıldı.
 - **Değerlendirme:** Hatayı öğrenci kullanırken fark etti; önceki denemelerde kutu hep işaretlendiği için görülmemişti. Sayfada gerçek video yoktur.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 27: Teslimat aşamaları ve ürün değerlendirme
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci yorum ve puanı yalnızca satın alanların verebilmesini, siparişlerin 5'er saniyelik aşamalarla kendiliğinden teslim edilmesini istedi.
+- **Üretilen çıktı:** `currentOrderStatus`, `useOrderStatus`, `combineRating`, `ProductReviews.vue`; ürün sayfasına "Ürünü Değerlendir" düğmesi.
+- **Karar:** Durum Firestore'a yazılmaz, sipariş saatinden hesaplanır. Böylece güvenlik kuralları değişmedi. "Teslim Aldım" düğmesi seçeneği elendi.
+- **Doğrulama:** Deneme siparişi tarayıcıda yaklaşık 5 ve 10. saniyede ilerledi; 1 yıldızlı yorum 4,5 olan ortalamayı 3,3 yaptı. Üç yeni birim testi yazıldı.
+- **Değerlendirme:** Satın alma ve teslim şartı yalnızca arayüzde denetlenir. İptal süresi 5 saniyeye indi.
+- **Elle yapılan düzeltmeler:** Yok.

@@ -72,7 +72,7 @@ Yukarıdaki 31 sayfanın tamamı yapıldı.
 
 ## 3. Bileşenler
 
-İlk plandır. Şu anki sayılar: 15 atom, 43 molecule, 59 organism.
+İlk plandır. Şu anki sayılar: 15 atom, 43 molecule, 60 organism.
 
 - **Atom (16):** BaseButton, BaseInput, BaseSelect, BaseCheckbox, BaseRadio, BaseBadge, BaseIcon, BaseImage, BaseSpinner, BaseSkeleton, BaseTag, BaseLabel, BasePrice, BaseRating, BaseDivider, BaseLogo
 - **Molecule (14):** SearchBar, ProductCard, ProductPrice, QuantitySelector, FormField, AppBreadcrumb, CartItem, PriceRangeFilter, FilterGroup, SortSelect, AppPagination, AddressCard, ReviewItem, EmptyState
@@ -119,7 +119,7 @@ Veri: 143 ürün, 12 kategori, 34 marka. Fiyat, puan ve yorumlar uydurmadır.
 ürün sayfasında görünmesi için yorumlar herkese açık okunur. Kurallar `firestore.rules`, kurulum `FIREBASE-KURULUM.md` dosyasında.
 
 Misafirin sepeti ve favorileri tarayıcıda durur, giriş yapınca hesaba katılır. Sipariş tutarı tarayıcıda hesaplanır;
-kurallar tutarın doğruluğunu denetleyemez (gerçek bir mağazada bunu sunucu yapmalıdır). Yorum için satın alma şartı da
+kurallar tutarın doğruluğunu denetleyemez (gerçek bir mağazada bunu sunucu yapmalıdır). Yorum için satın alma ve teslim şartı da
 yalnızca arayüzdedir.
 
 ## 7. Dikkat edilecekler

@@ -44,7 +44,7 @@ Nuxt 3, Vue 3 (`<script setup lang="ts">`), TypeScript (strict), Pinia, Express 
 ## Klasörler
 
 ```text
-components/   atoms (15), molecules (43), organisms (59)
+components/   atoms (15), molecules (43), organisms (60)
 layouts/      default, auth, checkout, account
 pages/        73 sayfa dosyası
 stores/       auth, cart, favorites, catalog, ui, checkout, addresses, orders, reviews, recentlyViewed
