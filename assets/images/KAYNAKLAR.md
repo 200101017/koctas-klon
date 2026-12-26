@@ -1,6 +1,6 @@
 # Fotoğraf kaynakları
 
-Tüm fotoğraflar Wikimedia Commons'tan alındı. Küçültülüp JPEG'e çevrildi; sayfada kırpılarak gösterilebilir.
+Fotoğraflar Wikimedia Commons'tan ve StockSnap'ten alındı. Küçültülüp JPEG'e çevrildi; sayfada kırpılarak gösterilebilir.
 CC BY ve CC BY-SA lisanslı olanlarda fotoğrafçının adı belirtilmelidir; bu liste silinmemelidir.
 
 | Dosya | Kaynak | Fotoğrafçı | Lisans |
@@ -93,3 +93,8 @@ CC BY ve CC BY-SA lisanslı olanlarda fotoğrafçının adı belirtilmelidir; bu
 | `kategori-yilbasi-urunleri` | [Christmas Baubles 7482](https://commons.wikimedia.org/wiki/File:Christmas_Baubles_7482.jpg) | Birch Landing Home | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `blog-kahve-kosesi` | [Espresso coffee pouring from retro espresso machine](https://commons.wikimedia.org/wiki/File:Espresso_coffee_pouring_from_retro_espresso_machine.jpg) | Shixart1985 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | `kundu` | [Kundu](https://kundu.koctas.com.tr) sayfasının ekran görüntüsünden kesildi | Koçtaş | Ücretsiz lisanslı değildir; yalnızca bu ödevde kullanılır |
+| `hizmet-mobilya` | [Craftsman Drill](https://stocksnap.io/photo/craftsman-drill-L8IBQZYEAL) | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `hizmet-mutfak` | [Level Construction](https://stocksnap.io/photo/level-construction-ROG47AU0LS) | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `hizmet-diger` | [Guy Man](https://stocksnap.io/photo/guy-man-Q67DPDQSC1) | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `hizmet-garanti` | [Happy Couple](https://stocksnap.io/photo/happy-couple-7HBHYQSHPL) | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `satici-ol` | [Interior Design](https://stocksnap.io/photo/interior-design-HIH67XC5G0) | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |

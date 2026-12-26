@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { FaqItem } from '~/types/content'
+import type { AvatarLook, FaqItem } from '~/types/content'
 
 const title = 'Hizmetlerimiz'
 const description = 'Mobilya, mutfak, banyo ve diğer montaj hizmetleri.'
@@ -7,18 +7,26 @@ useSeoMeta({ title, description, ogTitle: title, ogDescription: description })
 
 const photo = (name: string) => ({ name, icon: '🛠️', background: 'var(--color-primary-soft)' })
 const groups = [
-  { title: 'Mobilya', image: 'vitrin-p5', tags: ['Gardırop', 'Kitaplık', 'Ayakkabılık', 'TV Ünitesi', 'Yatak Odası', 'Çalışma Masası', 'Bahçe Mobilyası'] },
-  { title: 'Mutfak ve Banyo', image: 'vitrin-p18', tags: ['Lavabo', 'Klozet', 'Batarya', 'Duş Sistemi', 'Banyo Dolabı', 'Tezgah', 'Duşakabin'] },
-  { title: 'Diğer Montaj Hizmetleri', image: 'banner-b6', tags: ['Parke', 'Avize', 'Kapı', 'Kombi', 'Seramik', 'Perde ve Korniş', 'Ölçüye Göre Kesim', 'Boya Karıştırma'] },
+  { title: 'Mobilya', image: 'hizmet-mobilya', tags: ['Gardrop', 'Ayakkabılık, raf sistemleri', 'Portmanto ve Vestiyer', 'Genç Odası Mobilyaları', 'Bahçe Mobilyaları', 'Mutfak Masa Sandalye Seti', 'Çalışma Masası ve Kitaplık', 'Yatak Odası Takımı', 'TV Ünitesi', 'Bahçe Mobilyaları, Salıncaklar'] },
+  { title: 'Mutfak ve Banyo', image: 'hizmet-mutfak', tags: ['Lavabo', 'Duş Teknesi', 'Klozet, Klozet Kapağı', 'Banyo Dolabı', 'Mutfak Dolabı ve Tezgah', 'Batarya ve Duş Masaj Sistemi', 'Eviye ve Batarya', 'Metal Aksesuarlar', 'Duşakabin'] },
+  { title: 'Diğer Montaj Hizmetleri', image: 'hizmet-diger', tags: ['İç ve Dış Mekan Kapılar', 'Kombi ve Şofbenler', 'Avizeler ve Tavan Vantilatörleri', 'Anahtar Teslim Tadilat', 'Otel ve Site Tadilatları', 'Özel İmalat Mobilya Çözümleri', 'B2B ve Kurumsal Hizmetler', 'Parke ve Seramik İşçiliği'] },
 ]
-const questions: FaqItem[] = [
-  { question: 'Montaj ücretli mi?', answer: 'Evet. Ücret ürün türüne göre değişir ve hizmeti seçerken gösterilir.' },
-  { question: 'Montajı nasıl isterim?', answer: 'Siparişinizi verdikten sonra Bize Ulaşın sayfasından veya mağazadan talep oluşturabilirsiniz.' },
-  { question: 'Randevu nasıl belirleniyor?', answer: 'Ürün elinize ulaştıktan sonra ekip sizi arar ve uygun günü birlikte seçersiniz.' },
-  { question: 'Eski ürünümü söküyor musunuz?', answer: 'Söküm ayrı bir hizmettir. İhtiyacınız varsa randevu sırasında belirtin.' },
-  { question: 'Hizmet her yerde var mı?', answer: 'Hizmet verilen iller ürüne göre değişir. En yakın mağazadan bilgi alabilirsiniz.' },
+const questions: (FaqItem & { look: AvatarLook })[] = [
+  { question: 'Montaj ücretli mi?', answer: 'Evet, montaj ücretli bir hizmettir. Ürünün yanında montajı da sepetinize eklemeniz gerekir.', look: { background: '#b9ad6a', skin: '#efbf9d', hair: '#a4693a', shirt: '#36414f', hasBeard: true } },
+  { question: 'Montaj hizmetlerini nasıl satın alabilirim?', answer: 'Ürünle birlikte montajı da sepete ekleyebilirsiniz. Parke, seramik, kombi ve tadilat gibi keşif isteyen işler ile toplu talepler için size en yakın mağazadan bilgi alın.', look: { background: '#d8d5cd', skin: '#eab795', hair: '#3d2a22', shirt: '#23252b', hasLongHair: true } },
+  { question: 'Montaj randevumu nasıl oluşturabilirim?', answer: 'Ürün elinize ulaştıktan sonra hesabınızdaki siparişlerim bölümünden veya müşteri hizmetlerini arayarak randevu alabilirsiniz.', look: { background: '#c9c3bb', skin: '#e6b08c', hair: '#77706b', shirt: '#2b3442', hasBeard: true, hasGlasses: true } },
+  { question: 'Eski mobilyamı alıyor musunuz?', answer: 'Hayır, hizmet yalnızca yeni ürünün kurulumunu kapsar. Eski ürünün sökülmesi ayrıca ücretlendirilir.', look: { background: '#8d9aa0', skin: '#dba27c', hair: '#2a211d', shirt: '#7ba3cf' } },
+  { question: 'Montaj Hizmeti Nerelerde Bulunmaktadır?', answer: 'Koçtaş ve Koçtaş Fix mağazalarının olduğu şehirlerde verilir. Kapsam döneme ve ürün grubuna göre değişebilir.', look: { background: '#8b8b8d', skin: '#f2c8ab', hair: '#4a2c22', shirt: '#1f1f24', hasLongHair: true } },
 ]
-const rules = ['Yapılan işçilik iki yıl garanti kapsamındadır (örnek koşul).', 'Garanti yalnızca ekibimizin yaptığı montajlar için geçerlidir.', 'Randevuyu bir gün öncesine kadar değiştirebilirsiniz.', 'Montaj yapılacak alanın boş ve hazır olması gerekir.']
+const rules = [
+  'İşçilik iki yıl boyunca garantilidir.',
+  'Garanti yalnızca Koçtaş ekiplerinin yaptığı montajları kapsar.',
+  'Arıza üründen kaynaklanıyorsa üretici garantisi geçerlidir.',
+  'Tamamlanan montaj iade edilemez.',
+  'Montajı en geç bir gün önceden iptal edebilirsiniz.',
+  'Montaj alanını hazır hale getirmek müşterinin sorumluluğundadır.',
+  'Randevu günü adreste kimse yoksa hizmet verilmiş sayılır.',
+]
 </script>
 
 <template>
@@ -33,15 +41,15 @@ const rules = ['Yapılan işçilik iki yıl garanti kapsamındadır (örnek koş
     <h2>Sıkça Sorulan Sorular</h2>
     <dl>
       <div v-for="item in questions" :key="item.question">
-        <span class="face"><BaseIcon name="user-fill" :size="40" /></span>
+        <span class="face"><PersonAvatar :look="item.look" /></span>
         <dt>{{ item.question }}</dt>
         <dd>{{ item.answer }}</dd>
-        <span class="face face--answer"><BaseIcon name="tools" :size="34" /></span>
+        <span class="face face--answer"><BaseLogo variant="house" /></span>
       </div>
     </dl>
     <h2>Garanti ve Diğer Hususlar</h2>
     <div class="guarantee">
-      <span><BaseImage :image="photo('banner-b7')" alt="Yenilenmiş salon" /></span>
+      <span><BaseImage :image="photo('hizmet-garanti')" alt="Evinde oturan mutlu bir çift" /></span>
       <ul><li v-for="rule in rules" :key="rule">{{ rule }}</li></ul>
     </div>
   </div>
@@ -101,7 +109,7 @@ h1,
 /* Soru solda, yanıt sağda konuşma balonu olarak görünür */
 dl {
   display: grid;
-  gap: 28px;
+  gap: 4px;
   max-width: 800px;
   margin: 0 auto 56px;
 }
@@ -109,46 +117,72 @@ dl {
 dl > div {
   display: grid;
   grid-template-columns: 90px 1fr 90px;
-  gap: 14px 24px;
+  column-gap: 20px;
 }
 
 .face {
-  display: grid;
-  grid-area: 1 / 1 / span 2;
-  place-items: center;
+  grid-row: 1 / span 2;
+  align-self: start;
   width: 90px;
   height: 90px;
+  margin-top: 42px;
   border-radius: 50%;
-  background: #e9ebf1;
-  color: #8b91a3;
 }
 
 .face--answer {
-  grid-area: 2 / 3;
-  background: #fff;
+  display: grid;
+  grid-area: 3 / 3;
+  place-items: center;
+  margin-top: 0;
   box-shadow: 0 2px 12px rgb(0 0 0 / 15%);
-  color: var(--color-primary);
 }
 
 dt,
 dd {
+  position: relative;
   margin: 0;
-  padding: 16px 28px;
-  border-radius: 18px;
+  padding: 16px 30px;
+  border-radius: 28px;
+  color: #000;
   font-size: 16px;
 }
 
 dt {
   grid-area: 1 / 2;
   justify-self: start;
-  background: #eef0f5;
+  background: linear-gradient(#fff, #e2e5ea);
   font-weight: 700;
 }
 
 dd {
   grid-area: 2 / 2;
-  background: linear-gradient(#fff6ed, #fbe0c9);
-  line-height: 1.5;
+  margin: 20px 0 0 80px;
+  background: linear-gradient(#fff, #f8e2cd);
+  line-height: 1.3;
+}
+
+/* Balonun köşesindeki iki küçük daire */
+dt::before,
+dd::before {
+  position: absolute;
+  bottom: -8px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: currentcolor;
+  box-shadow: 13px 12px 0 -3px currentcolor;
+  content: '';
+}
+
+dt::before {
+  left: -9px;
+  box-shadow: -13px 12px 0 -3px currentcolor;
+  color: #dfe3e8;
+}
+
+dd::before {
+  right: -9px;
+  color: #f8e2cd;
 }
 
 .guarantee {
@@ -182,7 +216,11 @@ dd {
 
   dl > div {
     grid-template-columns: 48px 1fr 48px;
-    gap: 10px;
+    column-gap: 14px;
+  }
+
+  dd {
+    margin-left: 0;
   }
 
   .face {
