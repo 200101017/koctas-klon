@@ -72,7 +72,7 @@ Yukarıdaki 31 sayfanın tamamı yapıldı.
 
 ## 3. Bileşenler
 
-İlk plandır. Şu anki sayılar: 15 atom, 39 molecule, 58 organism.
+İlk plandır. Şu anki sayılar: 15 atom, 41 molecule, 59 organism.
 
 - **Atom (16):** BaseButton, BaseInput, BaseSelect, BaseCheckbox, BaseRadio, BaseBadge, BaseIcon, BaseImage, BaseSpinner, BaseSkeleton, BaseTag, BaseLabel, BasePrice, BaseRating, BaseDivider, BaseLogo
 - **Molecule (14):** SearchBar, ProductCard, ProductPrice, QuantitySelector, FormField, AppBreadcrumb, CartItem, PriceRangeFilter, FilterGroup, SortSelect, AppPagination, AddressCard, ReviewItem, EmptyState

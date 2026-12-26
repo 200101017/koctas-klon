@@ -244,3 +244,13 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** Asgari sayılar, açık `any` kullanımı, bileşen bağımlılık yönü ve render modları koddan ölçüldü. Testler, `typecheck`, `build` ve `generate` hatasız.
 - **Değerlendirme:** Teknik şartlar karşılanıyor. Logolar ve tanıtım yazısı belgedeki telif notundan ayrılıyor; öğrenci, öğretim üyesinin buna sözlü izin verdiğini aktardı.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 25: Mağaza haritası, Hizmetlerimiz ve Satıcı Ol
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci mağaza sayfasında harita istedi; hizmet görsellerinin ve Satıcı Ol içeriğinin Koçtaş'takine benzemediğini söyledi.
+- **Üretilen çıktı:** OpenStreetMap kareleriyle çalışan `StoreMap.vue`, 16 örnek mağaza, StockSnap'ten beş ücretsiz fotoğraf, çizilmiş yüzler ve resimler. Başlıklar, sorular ve sıralama Koçtaş'takine göre düzenlendi.
+- **Bulunan ve düzeltilen hatalar:** Seçilen mağazanın iğnesi büyümüyor, sürüklenen harita fareyi geriden izliyordu.
+- **Doğrulama:** Üç sayfa tarayıcıda Koçtaş'ınkiyle karşılaştırıldı, telefon genişliği denendi. Testler (36), `typecheck`, `build`, `generate` ve bağlantı denetimi çalıştırıldı.
+- **Değerlendirme:** Koçtaş'ın fotoğrafları alınmadı, benzerleri kullanıldı; açıklama ve yanıtlar yeniden yazıldı. Mağaza adresleri örnek, konumlar yaklaşıktır.
+- **Elle yapılan düzeltmeler:** Yok.
