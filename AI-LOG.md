@@ -215,3 +215,12 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** Aynı pencere genişliğinde Koçtaş'ın sayfasıyla yan yana bakıldı. Testler, `typecheck`, `build` ve `generate` çalıştırıldı.
 - **Değerlendirme:** Koçtaş'ın resim dosyası indirilmedi, desen yeniden çizildi. Yazı tipi yakındır, aynısı değildir. Telefonda gösterilmez.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 22: Slider, rozetler ve canlı yayın logosu
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci, ajanın ekran görüntüsünde fark ettiği üç şeyin yapılmasını istedi: "koçtaş live" logosu, slider'da 10 slayt ve ürün rozetleri.
+- **Üretilen çıktı:** Logo ve rozetler SVG olarak çizildi. Slider 10 slayta çıktı; fotoğrafın yanına renkli başlık alanı kondu. "Koçtaş Öneriyor" ve "Peşin Fiyatına 7 Taksit" rozetleri eklendi.
+- **Doğrulama:** Koçtaş'ın sayfasıyla yan yana bakıldı, telefon genişliği denendi. Testler, `typecheck`, `build`, `generate` ve bağlantı denetimi çalıştırıldı.
+- **Değerlendirme:** Rozetler örnek veridir: puan, fiyat ve yorum sayısına göre dağıtıldı, birkaçı elle değiştirildi. Yeni dört slayt projedeki fotoğrafları kullanır.
+- **Elle yapılan düzeltmeler:** Yok.
