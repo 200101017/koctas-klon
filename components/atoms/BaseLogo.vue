@@ -1,5 +1,5 @@
 <script setup lang="ts">
-withDefaults(defineProps<{ variant?: 'site' | 'house' | 'live' }>(), { variant: 'site' })
+withDefaults(defineProps<{ variant?: 'site' | 'house' | 'live' | 'live-house' }>(), { variant: 'site' })
 const gradientId = useId()
 </script>
 
@@ -12,6 +12,12 @@ const gradientId = useId()
     <text x="0" y="24" textLength="50" lengthAdjust="spacingAndGlyphs">koçtaş</text>
     <text class="live__name" x="53" y="24" textLength="33" lengthAdjust="spacingAndGlyphs">live</text>
     <path d="M85 9a4 4 0 0 1 4 4M85 5a8 8 0 0 1 8 8M85 1a12 12 0 0 1 12 12" />
+  </svg>
+  <svg v-else-if="variant === 'live-house'" class="live live--house" viewBox="-28 0 126 32" role="img" aria-label="Koçtaş Live">
+    <path class="live__house" d="M-15 5-3 14v15h-24V14z" /><path class="live__door" d="M-21 22v-5l6-5 6 5v5h-3a3 3 0 0 0-6 0z" />
+    <text x="0" y="28" textLength="50" lengthAdjust="spacingAndGlyphs">koçtaş</text>
+    <text class="live__name" x="53" y="28" textLength="33" lengthAdjust="spacingAndGlyphs">live</text>
+    <path d="M85 11a4 4 0 0 1 4 4M85 7a8 8 0 0 1 8 8M85 3a12 12 0 0 1 12 12" />
   </svg>
   <span v-else class="logo">
     <svg viewBox="0 0 52 54" aria-hidden="true">
@@ -62,6 +68,16 @@ const gradientId = useId()
   fill: none;
   stroke: #e23b1f;
   stroke-width: 2;
+}
+
+.live .live__house {
+  fill: #f0701f;
+  stroke: none;
+}
+
+.live .live__door {
+  fill: #fff;
+  stroke: none;
 }
 
 .logo {
