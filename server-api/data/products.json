@@ -158,7 +158,8 @@
         "icon": "🧴",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "1004",
@@ -373,7 +374,8 @@
         "icon": "💡",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "1008",
@@ -479,7 +481,8 @@
         "icon": "🔥",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "1102",
@@ -532,7 +535,8 @@
         "icon": "🏮",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "1103",
@@ -1566,7 +1570,7 @@
       "background": "#fff"
     },
     "oldPrice": 1899,
-    "badge": "İndirimli Ürün",
+    "badge": "Yıldızı Bol",
     "brandSlug": "renkli",
     "categorySlug": "boya-ve-yapi-kimyasallari",
     "subcategorySlug": "ic-cephe-boyalar",
@@ -1731,7 +1735,7 @@
       "background": "#fff"
     },
     "oldPrice": 1859,
-    "badge": "İndirimli Ürün",
+    "badge": "Koçtaş Öneriyor",
     "brandSlug": "akarsu",
     "categorySlug": "mutfak",
     "subcategorySlug": "eviye",
@@ -1951,7 +1955,7 @@
       "background": "#fff"
     },
     "oldPrice": 21165,
-    "badge": "İndirimli Ürün",
+    "badge": "Yıldızı Bol",
     "brandSlug": "ahsapca",
     "categorySlug": "mobilya",
     "subcategorySlug": "yatak-ve-ranza",
@@ -2376,7 +2380,8 @@
         "icon": "🛋️",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2002",
@@ -2384,7 +2389,7 @@
     "name": "Tekli Berjer Ahşap Ayaklı",
     "price": 6490,
     "oldPrice": 8890,
-    "badge": "İndirimli Ürün",
+    "badge": "Peşin Fiyatına 7 Taksit",
     "rating": 4.2,
     "reviewCount": 15,
     "freeShipping": true,
@@ -2500,7 +2505,8 @@
         "icon": "🛋️",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2004",
@@ -2625,7 +2631,8 @@
         "icon": "📺",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2006",
@@ -2633,7 +2640,7 @@
     "name": "3 Kapaklı Gardırop",
     "price": 7990,
     "oldPrice": 8936,
-    "badge": "İndirimli Ürün",
+    "badge": "Peşin Fiyatına 7 Taksit",
     "rating": 3.8,
     "reviewCount": 18,
     "freeShipping": true,
@@ -2696,7 +2703,7 @@
     "name": "Sürgülü Gardırop Aynalı",
     "price": 13490,
     "oldPrice": 15699,
-    "badge": "İndirimli Ürün",
+    "badge": "Peşin Fiyatına 7 Taksit",
     "rating": 4.2,
     "reviewCount": 67,
     "freeShipping": true,
@@ -2759,7 +2766,7 @@
     "name": "Çok Amaçlı Dolap 4 Raflı",
     "price": 3150,
     "oldPrice": 3732,
-    "badge": "İndirimli Ürün",
+    "badge": "Yıldızı Bol",
     "rating": 4.8,
     "reviewCount": 107,
     "freeShipping": true,
@@ -2938,7 +2945,8 @@
         "icon": "🖥️",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2011",
@@ -2991,7 +2999,8 @@
         "icon": "🖥️",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2012",
@@ -3052,7 +3061,8 @@
         "icon": "🛏️",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2013",
@@ -3114,7 +3124,8 @@
         "icon": "🛏️",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2014",
@@ -3175,7 +3186,8 @@
         "icon": "🪑",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2015",
@@ -3236,7 +3248,8 @@
         "icon": "🪑",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2016",
@@ -3289,7 +3302,8 @@
         "icon": "🪑",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2017",
@@ -3413,7 +3427,8 @@
         "icon": "⛺",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2019",
@@ -3421,7 +3436,7 @@
     "name": "Katlanır Kamp Masası",
     "price": 749,
     "oldPrice": 930,
-    "badge": "İndirimli Ürün",
+    "badge": "Yıldızı Bol",
     "rating": 4.9,
     "reviewCount": 93,
     "freeShipping": true,
@@ -3521,7 +3536,8 @@
         "icon": "🍖",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2021",
@@ -3635,7 +3651,7 @@
     "name": "Duvar Tipi Klima 12000 BTU",
     "price": 24990,
     "oldPrice": 28318,
-    "badge": "İndirimli Ürün",
+    "badge": "Peşin Fiyatına 7 Taksit",
     "rating": 4.6,
     "reviewCount": 46,
     "freeShipping": true,
@@ -3744,7 +3760,8 @@
         "icon": "❄️",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2025",
@@ -3797,7 +3814,8 @@
         "icon": "🔥",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2026",
@@ -3866,7 +3884,7 @@
     "name": "Kule Tipi Vantilatör",
     "price": 1990,
     "oldPrice": 2756,
-    "badge": "İndirimli Ürün",
+    "badge": "Çok Favorilenen",
     "rating": 4.4,
     "reviewCount": 26,
     "freeShipping": true,
@@ -3974,7 +3992,8 @@
         "icon": "🚿",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2029",
@@ -4027,7 +4046,8 @@
         "icon": "🚿",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2030",
@@ -4088,7 +4108,8 @@
         "icon": "🛁",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2031",
@@ -4535,7 +4556,8 @@
         "icon": "🥛",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2039",
@@ -4543,7 +4565,7 @@
     "name": "Seramik Servis Tabağı",
     "price": 349.9,
     "oldPrice": 418,
-    "badge": "İndirimli Ürün",
+    "badge": "Çok Favorilenen",
     "rating": 4.5,
     "reviewCount": 99,
     "freeShipping": false,
@@ -4659,7 +4681,7 @@
     "name": "Döküm Tava 28 cm",
     "price": 1190,
     "oldPrice": 1409,
-    "badge": "İndirimli Ürün",
+    "badge": "Çok Favorilenen",
     "rating": 4.7,
     "reviewCount": 128,
     "freeShipping": true,
@@ -4837,7 +4859,7 @@
     "name": "Pötikareli Masa Örtüsü",
     "price": 399.9,
     "oldPrice": 447,
-    "badge": "İndirimli Ürün",
+    "badge": "Çok Favorilenen",
     "rating": 4,
     "reviewCount": 105,
     "freeShipping": false,
@@ -4953,7 +4975,8 @@
         "icon": "🪞",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2046",
@@ -5578,7 +5601,8 @@
         "icon": "💡",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2057",
@@ -5798,7 +5822,8 @@
         "icon": "🔌",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2061",
@@ -5806,7 +5831,7 @@
     "name": "Laminat Parke 8 mm (Paket)",
     "price": 899,
     "oldPrice": 1092,
-    "badge": "İndirimli Ürün",
+    "badge": "Çok Favorilenen",
     "rating": 4.5,
     "reviewCount": 90,
     "freeShipping": true,
@@ -6199,7 +6224,7 @@
     "name": "Çekiç Fiber Saplı 500 g",
     "price": 279.9,
     "oldPrice": 371,
-    "badge": "İndirimli Ürün",
+    "badge": "Çok Favorilenen",
     "rating": 4.4,
     "reviewCount": 114,
     "freeShipping": false,
@@ -6572,7 +6597,8 @@
         "icon": "🪛",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2075",
@@ -6625,7 +6651,8 @@
         "icon": "🪛",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2076",
@@ -6678,7 +6705,8 @@
         "icon": "🪛",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2077",
@@ -6686,7 +6714,7 @@
     "name": "Avuç Taşlama 115 mm",
     "price": 4290,
     "oldPrice": 5765,
-    "badge": "İndirimli Ürün",
+    "badge": "Yıldızı Bol",
     "rating": 4.8,
     "reviewCount": 81,
     "freeShipping": true,
@@ -6901,7 +6929,8 @@
         "icon": "📺",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2081",
@@ -6909,7 +6938,7 @@
     "name": "Filtre Kahve Makinesi",
     "price": 1990,
     "oldPrice": 2247,
-    "badge": "İndirimli Ürün",
+    "badge": "Çok Favorilenen",
     "rating": 4,
     "reviewCount": 96,
     "freeShipping": true,
@@ -7009,7 +7038,8 @@
         "icon": "🧽",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Peşin Fiyatına 7 Taksit"
   },
   {
     "id": "2083",
@@ -7062,7 +7092,8 @@
         "icon": "🏠",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2084",
@@ -7185,7 +7216,8 @@
         "icon": "🎨",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2086",
@@ -7352,7 +7384,8 @@
         "icon": "🎨",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2089",
@@ -7468,7 +7501,7 @@
     "name": "Ahşap Boyası Su Bazlı 0.75 L",
     "price": 590,
     "oldPrice": 788,
-    "badge": "İndirimli Ürün",
+    "badge": "Çok Favorilenen",
     "rating": 4.1,
     "reviewCount": 133,
     "freeShipping": true,
@@ -7691,7 +7724,8 @@
         "icon": "🖌️",
         "background": "#eef3f7"
       }
-    ]
+    ],
+    "badge": "Koçtaş Öneriyor"
   },
   {
     "id": "2095",
@@ -7921,7 +7955,7 @@
     "name": "Döner Başlıklı Temizlik Seti",
     "price": 1190,
     "oldPrice": 1589,
-    "badge": "İndirimli Ürün",
+    "badge": "Çok Favorilenen",
     "rating": 4.1,
     "reviewCount": 91,
     "freeShipping": true,
@@ -7976,7 +8010,7 @@
     "name": "Mikrofiber Bez 4'lü",
     "price": 179.9,
     "oldPrice": 224,
-    "badge": "İndirimli Ürün",
+    "badge": "Yıldızı Bol",
     "rating": 4.9,
     "reviewCount": 32,
     "freeShipping": false,
