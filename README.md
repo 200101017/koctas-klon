@@ -26,8 +26,9 @@ npm run dev
 
 Site <http://localhost:3000>, API <http://localhost:3001/api> adresinde açılır.
 
-Ürünler, arama ve sepet bu hâliyle çalışır. Giriş, ödeme ve hesap sayfaları için Firebase bilgileri gerekir; adımlar
-[FIREBASE-KURULUM.md](FIREBASE-KURULUM.md) dosyasında. `npm run seed` deneme kullanıcısını ve örnek siparişi oluşturur.
+Ürünler, arama ve sepet bu hâliyle çalışır. Giriş, ödeme ve hesap sayfaları için Firebase bilgileri gerekir.
+**Teslim edilen klasörde bu bilgiler `.env` dosyasında hazırdır, ek adım gerekmez.** GitHub'dan indirilen kopyada `.env` yoktur; adımlar
+depodaki [FIREBASE-KURULUM.md](FIREBASE-KURULUM.md) dosyasındadır. `npm run seed` deneme kullanıcısını ve örnek siparişi oluşturur.
 
 | Komut | İşi |
 |---|---|
