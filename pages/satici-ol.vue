@@ -1,33 +1,35 @@
 <script setup lang="ts">
-import type { FaqItem, Feature } from '~/types/content'
+import type { FaqItem } from '~/types/content'
 
 const title = 'Koçtaş\'ta Satıcı Ol'
 const description = 'Ürünlerinizi ev ve yapı ürünleri arayan müşterilerle buluşturun.'
 useSeoMeta({ title, description, ogTitle: title, ogDescription: description })
 
-const image = { name: 'vitrin-p1', icon: '🛋️', background: 'var(--color-primary-soft)' }
-const features: Feature[] = [
-  { icon: 'user', title: 'İlgili müşteri', text: 'Ürünleriniz, evini yenilemek isteyen ziyaretçilere gösterilir.' },
-  { icon: 'card', title: 'Açık komisyon', text: 'Kategorinize göre oranı satışa başlamadan görürsünüz.' },
-  { icon: 'truck', title: 'Kargo desteği', text: 'Anlaşmalı kargo ile gönderi hazırlamak kolaylaşır.' },
-  { icon: 'store', title: 'Kendi vitrininiz', text: 'Tüm ürünleriniz mağaza adınızla listelenir.' },
-  { icon: 'headset', title: 'Yanınızda bir ekip', text: 'Ürün yüklemede ve sipariş yönetiminde yardım alırsınız.' },
-  { icon: 'map', title: 'Mağazalarda görünürlük', text: 'Ürünleriniz mağazalardaki ekranlarda da yer alabilir.' },
-]
+const image = { name: 'satici-ol', icon: '🛋️', background: 'var(--color-primary-soft)' }
+const features = [
+  { art: 'visitors', title: 'Rakamlarla Koçtaş', text: 'Ayda ortalama 15 milyon ziyaretçi' },
+  { art: 'commission', title: 'Avantajlı Komisyon', text: 'Uygun komisyon oranlarıyla satışlarınızı büyütün.' },
+  { art: 'shipping', title: 'Avantajlı Kargo Seçeneği', text: 'Koçtaş\'ın anlaşmalı kargo fiyatlarından siz de faydalanın.' },
+  { art: 'customers', title: 'Ev Geliştirme Odaklı Müşteri', text: 'Evi için alışveriş yapan müşterilerin karşısına çıkın.' },
+  { art: 'logo', title: '25 Yılı Aşkın Deneyim', text: 'Yaşam alanlarını güzelleştirme deneyimimizi dijitalde sürdürüyoruz.' },
+  { art: 'stores', title: 'Mağazalarımızın Gücü', text: 'Ürünleriniz 315 mağazamızdaki dijital ekranlarda da görünsün.' },
+] as const
 const steps = [
-  { title: 'Başvurun', text: 'Formu doldurun, ekibimiz bilgilerinizi incelesin.' },
-  { title: 'Mağazanızı açın', text: 'Belgelerinizi iletin, satıcı hesabınız hazırlansın.' },
-  { title: 'Satışa başlayın', text: 'Ürünlerinizi yükleyin, gelen siparişleri gönderin.' },
+  { title: 'Hemen Başvur!', paragraphs: ['Başvur düğmesine tıkla, çalışma talebini gönder.', 'Ekibimiz değerlendirip seninle iletişime geçsin. Durumunu bu sayfadan takip edebilirsin.'] },
+  { title: 'Satış Ortağımız Ol!', paragraphs: ['Hedefimiz tüm yaşam alanlarını daha güzel hale getirmek.', 'Mağazanı aç, ürün gruplarımızda satış yap ve bu hedefe ortak ol.'] },
+  { title: 'Ürünlerini Listele ve Satışa Başla!', paragraphs: ['Mağazan açılınca kataloğunu yükle ve satışa geç.', 'Ürün çeşidini artır, müşteri memnuniyetini hep ön planda tut.'] },
 ]
 const questions: FaqItem[] = [
-  { question: 'Satıcı olmak için ne gerekiyor?', answer: 'Vergi kaydı olan bir işletme, iletişim bilgileri ve satacağınız ürünlerin gerekli belgeleri.' },
-  { question: 'Hangi kargo ile gönderirim?', answer: 'Anlaşmalı kargoyu kullanabilir veya kendi kargonuzla gönderebilirsiniz.' },
-  { question: 'Hangi ürünleri satabilirim?', answer: 'Mobilya, dekorasyon, bahçe, banyo ve yapı market ürünlerini satabilirsiniz.' },
-  { question: 'Ürünleri topluca yükleyebilir miyim?', answer: 'Evet, ürün listenizi dosya ile veya entegrasyon üzerinden aktarabilirsiniz.' },
-  { question: 'Komisyon nasıl hesaplanır?', answer: 'Oran ürünün kategorisine göre değişir ve satış tutarı üzerinden hesaplanır.' },
-  { question: 'Ödememi ne zaman alırım?', answer: 'Teslim edilen siparişlerin ödemesi belirli günlerde hesabınıza aktarılır.' },
-  { question: 'Başvurumu nasıl takip ederim?', answer: 'Sayfanın üstündeki "Başvuru Sorgula" düğmesine başvuru numaranızı yazın.' },
-  { question: 'İade gelirse ne olur?', answer: 'İade süreci satıcı panelinden izlenir; ürün size ulaştıktan sonra tutar müşteriye ödenir.' },
+  { question: 'Satıcı Olmak için Neler Gerekiyor?', answer: 'Vergi kaydı olan bir işletme, iletişim bilgileri ve satacağınız ürünlerin belgeleri gerekir.' },
+  { question: 'Hangi Kargo ve Lojistik Firmaları ile Çalışıyorsunuz?', answer: 'Anlaşmalı kargo firmalarının güncel listesi başvurunuz onaylandığında sizinle paylaşılır.' },
+  { question: 'Hangi Ürünlerin Satışını Yapabilirim?', answer: 'Mobilya, dekorasyon, bahçe, banyo ve yapı market ürünlerini satabilirsiniz.' },
+  { question: 'Hangi Entegratörler ile Çalışıyorsunuz?', answer: 'Ürünlerinizi dosya ile veya kullandığınız entegrasyon firması üzerinden aktarabilirsiniz.' },
+  { question: 'Komisyon Oranlarınız Nelerdir, Nasıl Hesaplanıyor?', answer: 'Oran ürünün kategorisine göre değişir ve satış tutarı üzerinden hesaplanır.' },
+  { question: 'Ürünlerimi Kendi Anlaşmalı Kargom ya da Araçlarım ile Gönderebilir miyim?', answer: 'Evet, gönderi bilgilerini satıcı panelinden girerek kendi kargonuzu kullanabilirsiniz.' },
+  { question: 'Başvurumu Nasıl Takip Edebilirim?', answer: 'Sayfanın üstündeki "Başvuru Sorgula" düğmesine başvuru numaranızı yazın.' },
+  { question: 'Mağazada da Satış Yapmak İstiyorum. Ne Yapmalıyım?', answer: 'Tedarikçi başvuru formunu doldurarak mağaza satışı için talep oluşturabilirsiniz.' },
+  { question: 'Satış Yönetimini Nasıl Yapacağım?', answer: 'Ürün, stok, fiyat ve siparişlerinizi satıcı panelinden yönetirsiniz.' },
+  { question: 'İnternet sitenizdeki ürünleri mağazalarınızda teşhir edebiliyor muyum?', answer: 'Uygun ürünler mağazalardaki dijital ekranlarda gösterilebilir.' },
 ]
 
 const isApplying = ref(false)
@@ -50,8 +52,8 @@ function check() {
       <BaseImage :image="image" alt="" priority />
       <div class="hero__shade">
         <div class="container">
-          <h1>Ev ürünlerinde<br>güçlü bir vitrinde<br>satışa başlayın!</h1>
-          <p>{{ description }}</p>
+          <h1>Ev geliştirmenin lider platformunda satışa başlayın!</h1>
+          <p>Milyonlarca müşteriye <b>koctas.com.tr</b> ile ulaşın, işinizi büyütün!</p>
           <button type="button" @click="isApplying = true">Başvur</button>
           <button class="outlined" type="button" @click="isChecking = true">Başvuru Sorgula</button>
         </div>
@@ -59,19 +61,23 @@ function check() {
     </div>
     <section class="why">
       <div class="container">
-        <h2>Satıcı platformunda sizi neler bekliyor?</h2>
+        <h2>Koçtaş satıcı platformunda sizi neler bekliyor?</h2>
         <ul>
-          <li v-for="feature in features" :key="feature.title"><BaseIcon :name="feature.icon" :size="64" /><b>{{ feature.title }}</b><p>{{ feature.text }}</p></li>
+          <li v-for="feature in features" :key="feature.title">
+            <span v-if="feature.art === 'logo'" class="brand" aria-hidden="true"><svg viewBox="0 0 26 32"><path d="m13 0 13 12v20H0V12z" /></svg>koçtaş</span>
+            <SellerIllustration v-else :name="feature.art" />
+            <b>{{ feature.title }}</b><p>{{ feature.text }}</p>
+          </li>
         </ul>
       </div>
     </section>
     <div class="container rest">
-      <h2>3 adımda satışa başlayın!</h2>
+      <h2>3 adımda Koçtaş’ta satışa başlayın!</h2>
       <ol>
-        <li v-for="(step, index) in steps" :key="step.title"><span>{{ index + 1 }}</span><b>{{ step.title }}</b><p>{{ step.text }}</p></li>
+        <li v-for="(step, index) in steps" :key="step.title"><span>{{ index + 1 }}</span><b>{{ step.title }}</b><p v-for="text in step.paragraphs" :key="text">{{ text }}</p></li>
       </ol>
       <div class="band">
-        <p><b>Mağazanızı bugün açın!</b>Binlerce ev sahibi ürünlerinizi görsün.</p>
+        <p><b>Ev geliştirmenin lider platformunda satışa başlayın!</b>Milyonlarca müşteriye koctas.com.tr ile ulaşın!</p>
         <button type="button" @click="isApplying = true">Satıcı Ol</button>
         <NuxtLink class="outlined" to="/giris">Giriş Yap</NuxtLink>
       </div>
@@ -83,6 +89,7 @@ function check() {
         </details>
       </div>
     </div>
+    <AboutText />
     <AppModal v-model="isApplying" title="Satıcı başvurusu"><ApplicationForm type="seller" title="Bilgileriniz" /></AppModal>
     <AppModal v-model="isChecking" title="Başvuru Sorgula">
       <form class="check" @submit.prevent="check">
@@ -110,8 +117,9 @@ function check() {
 }
 
 h1 {
-  font-size: 40px;
-  line-height: 1.2;
+  max-width: 380px;
+  font-size: 36px;
+  line-height: 1.25;
 }
 
 .hero p {
@@ -126,7 +134,7 @@ h1 {
   display: inline-block;
   margin-right: 14px;
   padding: 13px 30px;
-  border: 1px solid #fff;
+  border: 2px solid #fff;
   border-radius: 26px;
   background: #fff;
   color: var(--color-primary);
@@ -153,16 +161,31 @@ h2 {
 ol {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 36px 48px;
+  gap: 20px 24px;
 }
 
-.why svg {
-  color: var(--color-primary);
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 80px;
+  color: #ec6a1f;
+  font: 40px Impact, 'Arial Narrow', Roboto, sans-serif;
+}
+
+.brand svg {
+  width: 27px;
+  height: 32px;
+  fill: currentcolor;
 }
 
 li b {
   display: block;
-  margin-block: 14px 8px;
+  margin-block: 10px 8px;
+}
+
+li p + p {
+  margin-top: 16px;
 }
 
 .rest {
@@ -187,7 +210,8 @@ ol span {
   gap: 12px;
   margin-block: 56px;
   padding: 28px 50px;
-  background: var(--color-primary);
+  border-radius: 3px;
+  background: #ec6f32;
   color: #fff;
 }
 
