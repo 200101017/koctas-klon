@@ -254,3 +254,13 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** Üç sayfa tarayıcıda Koçtaş'ınkiyle karşılaştırıldı, telefon genişliği denendi. Testler (36), `typecheck`, `build`, `generate` ve bağlantı denetimi çalıştırıldı.
 - **Değerlendirme:** Koçtaş'ın fotoğrafları alınmadı, benzerleri kullanıldı; açıklama ve yanıtlar yeniden yazıldı. Mağaza adresleri örnek, konumlar yaklaşıktır.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 26: Ödeme düğmesi ve Koçtaş Live
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci kart bilgilerini girince siparişi tamamlayamadığını, Koçtaş Live sayfasının benzemediğini ve kampanya başlığının "Mega Haftasonum Fırsatları" olması gerektiğini bildirdi.
+- **Üretilen çıktı:** Koçtaş Live sayfası baştan yazıldı: yayın kapağı, ürün ve yorum sekmeleri, dikey video kartları (`LiveCover.vue`, `LiveClip.vue`). Başlık düzeltildi.
+- **Bulunan ve düzeltilen hatalar:** Sözleşme onaylanmadığında uyarı ekranın dışında çıkıyor, düğme çalışmıyor gibi görünüyordu. Eksik bilgi artık düğmenin altında yazar ve ilgili alana gidilir.
+- **Doğrulama:** Boş formla, onay kutusu işaretsizken ve eksiksiz bilgiyle denendi; deneme siparişi onay sayfasına ulaştı. Testler, `typecheck`, `build`, `generate` ve bağlantı denetimi çalıştırıldı.
+- **Değerlendirme:** Hatayı öğrenci kullanırken fark etti; önceki denemelerde kutu hep işaretlendiği için görülmemişti. Sayfada gerçek video yoktur.
+- **Elle yapılan düzeltmeler:** Yok.
