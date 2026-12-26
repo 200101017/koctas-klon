@@ -7,6 +7,7 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Tarih:** 25.12.2026
 - **İstem (özet):** Proje gereksinim PDF'i verildi, hedef site olarak Koçtaş seçildi.
 - **Üretilen çıktı:** `PLAN.md` (31 sayfalık envanter, render modları, bileşen ve API listesi) ve `AGENTS.md`.
+- **Doğrulama:** Bu adımda kod yazılmadı, çalıştırılacak bir şey yoktu.
 - **Bilinen eksik:** Ödeme adımları ve hesap içi sayfalar hedef sitede incelenmedi.
 - **Değerlendirme:** Hedef siteyi (Koçtaş) öğrenci seçti. İçeriği belirsiz sayfaların kapsam dışı bırakılmasını doğru bulmadı; bu karar Kayıt 3'te değişti.
 - **Elle yapılan düzeltmeler:** Yok; düzeltmeler ajana yaptırıldı.
@@ -144,6 +145,7 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **İstem (özet):** Öğrenci mevcut bölümlerin tamamlanmasını ve ödevdeki teknoloji yığınının kontrol edilmesini istedi.
 - **Üretilen çıktı:** 26 adres telefon, tablet ve masaüstü genişliğinde tarandı; ödevdeki teknolojiler ve asgari sayılar koddan ölçüldü.
 - **Bulunan ve düzeltilen hatalar:** Hesap sayfaları konsola sayfa geçişi uyarısı yazıyordu; boş sepette sayfa başlığı yoktu. İlk düzeltme yeni bir uyarı doğurdu, tekrar denenince görüldü ve giderildi.
+- **Doğrulama:** Düzeltmelerden sonra sayfalar yeniden açılıp konsola bakıldı.
 - **Değerlendirme:** Taşma, kırık görsel ve hidrasyon hatası bulunmadı; asgari sayıların hepsi karşılanıyor. Hesap ve ödeme sayfaları Koçtaş'ın üyelere açık ekranları görülmeden tasarlandı; öğrencinin göndereceği görüntülerle karşılaştırılacak.
 - **Elle yapılan düzeltmeler:** Yok.
 
@@ -182,7 +184,7 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Tarih:** 26.12.2026
 - **İstem (özet):** Öğrenci her şeyin eklenip eklenmediğinin ve her butonun bir işe yarayıp yaramadığının kontrol edilmesini istedi.
 - **Yöntem:** Ajan sitedeki 372 iç bağlantıyı açtı, butonları kodda taradı ve Koçtaş'ın ana sayfa, kategori, ürün listesi, ürün ve mağaza sayfalarına tarayıcıda baktı.
-- **Bulunan eksikler ve üretilen çıktı:** Geri sayımlı haftalık fırsat kutusu, konum seçme penceresi, alt kategorileri satır satır gösteren ana kategori sayfası, "Mağaza Bul" düzeni, renk ve "Yeni Ürün" filtreleri eklendi. Alt menüdeki sosyal medya simgeleri bağlantı değildi, bağlandı.
+- **Üretilen çıktı:** Geri sayımlı haftalık fırsat kutusu, konum seçme penceresi, alt kategorileri satır satır gösteren ana kategori sayfası, "Mağaza Bul" düzeni, renk ve "Yeni Ürün" filtreleri eklendi. Alt menüdeki sosyal medya simgeleri bağlantı değildi, bağlandı.
 - **Bulunan ve düzeltilen hatalar:** Bozuk bağlantı çıkmadı. Kaydırılacak ürün yokken görünen oklar gizlendi; ana kategoride "Temizle" listeden çıkarıyordu.
 - **Doğrulama:** Yeni bölümler tarayıcıda denendi. Testler (35), `typecheck`, `build` ve `generate` hatasız.
 - **Değerlendirme:** Kategori satırlarında alt başlık yerine o kategorinin ürünleri görünür; örnek veride üçüncü kategori düzeyi yoktur. Konum penceresinde ilçe ve mahalle listeden seçilmez, yazılır. Koçtaş'ın ödeme adımları yine görülmedi.
@@ -223,4 +225,22 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Üretilen çıktı:** Logo ve rozetler SVG olarak çizildi. Slider 10 slayta çıktı; fotoğrafın yanına renkli başlık alanı kondu. "Koçtaş Öneriyor" ve "Peşin Fiyatına 7 Taksit" rozetleri eklendi.
 - **Doğrulama:** Koçtaş'ın sayfasıyla yan yana bakıldı, telefon genişliği denendi. Testler, `typecheck`, `build`, `generate` ve bağlantı denetimi çalıştırıldı.
 - **Değerlendirme:** Rozetler örnek veridir: puan, fiyat ve yorum sayısına göre dağıtıldı, birkaçı elle değiştirildi. Yeni dört slayt projedeki fotoğrafları kullanır.
+- **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 23: Tanıtım yazısı
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Ana sayfanın altındaki yazının Koçtaş'takiyle aynı olması istendi.
+- **Üretilen çıktı:** Öğrencinin Koçtaş'tan alıp verdiği metin yerleştirildi, 11 bağlantı projedeki kategorilere yönlendirildi.
+- **Doğrulama:** Açılıp kapanması denendi; testler ve bağlantı denetimi hatasız.
+- **Değerlendirme:** Metin Koçtaş'a aittir; ajanın Kayıt 20'de yazdığı metnin yerine geçti.
+- **Elle yapılan düzeltmeler:** Metni öğrenci sağladı.
+
+## Kayıt 24: Gereksinim belgesiyle son karşılaştırma
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci, teknoloji kurallarına ve belgedeki isteklere uyulduğunun kontrol edilmesini istedi.
+- **Üretilen çıktı:** Giriş, kayıt, sepet ve şifre sıfırlama sayfalarına açıklama ve Open Graph etiketleri, günlüğe eksik başlıklar eklendi.
+- **Doğrulama:** Asgari sayılar, açık `any` kullanımı, bileşen bağımlılık yönü ve render modları koddan ölçüldü. Testler, `typecheck`, `build` ve `generate` hatasız.
+- **Değerlendirme:** Teknik şartlar karşılanıyor. Logolar ve tanıtım yazısı belgedeki telif notundan ayrılıyor; öğrenci, öğretim üyesinin buna sözlü izin verdiğini aktardı.
 - **Elle yapılan düzeltmeler:** Yok.
