@@ -139,4 +139,4 @@ yalnızca arayüzdedir.
 7. Sepet, ödeme, sipariş — yapıldı
 8. Hesap sayfaları ve giriş penceresi — yapıldı.
 9. Hızlı bakış, statik sayfalar, SEO, hata ekranları, birim testleri — yapıldı
-10. README ve rapor taslağı — yapıldı. Demo videosu (`VIDEO-PLANI.md`) ve Git geçmişi kaldı
+10. README ve rapor taslağı — yapıldı. Demo videosu ve Git geçmişi kaldı
