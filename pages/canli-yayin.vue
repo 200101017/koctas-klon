@@ -19,7 +19,7 @@ const schedule = [
   <div>
     <div class="container live">
       <AppBreadcrumb :items="[{ label: title }]" />
-      <h1>koçtaş<b>live</b></h1>
+      <h1><BaseLogo class="live-logo" variant="live" /></h1>
       <div class="stage">
         <div class="screen">
           <BaseImage :image="cover" alt="Yayın kapağı" priority />
@@ -48,12 +48,10 @@ const schedule = [
 
 h1 {
   margin-bottom: 16px;
-  color: var(--color-primary);
-  font-size: 32px;
 }
 
-h1 b {
-  color: var(--color-text-strong);
+.live-logo {
+  height: 48px;
 }
 
 .stage {

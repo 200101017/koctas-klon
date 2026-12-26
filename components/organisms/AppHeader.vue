@@ -64,7 +64,7 @@ function search(term: string) {
         Tüm Kategoriler <BaseIcon name="chevron-down" :size="16" />
       </button>
       <NuxtLink v-for="link in mainLinks" :key="link.to" :to="link.to" :style="{ color: link.color }">{{ link.label }}</NuxtLink>
-      <NuxtLink class="nav__live" to="/canli-yayin">koçtaş<b>live</b></NuxtLink>
+      <NuxtLink to="/canli-yayin"><BaseLogo variant="live" /></NuxtLink>
       <NuxtLink class="nav__assistant" to="/kundu" target="_blank"><img :src="kunduFace" alt=""> KUNDU'YA SOR</NuxtLink>
     </nav>
 
@@ -188,16 +188,6 @@ function search(term: string) {
   display: flex;
   align-items: center;
   gap: 8px;
-}
-
-.nav__live {
-  color: var(--color-primary);
-  font-size: 18px;
-  font-weight: 700;
-}
-
-.nav__live b {
-  color: var(--color-text-strong);
 }
 
 .nav__assistant {

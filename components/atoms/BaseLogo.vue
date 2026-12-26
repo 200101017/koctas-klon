@@ -1,5 +1,5 @@
 <script setup lang="ts">
-withDefaults(defineProps<{ variant?: 'site' | 'house' }>(), { variant: 'site' })
+withDefaults(defineProps<{ variant?: 'site' | 'house' | 'live' }>(), { variant: 'site' })
 const gradientId = useId()
 </script>
 
@@ -7,6 +7,11 @@ const gradientId = useId()
   <svg v-if="variant === 'house'" class="house" viewBox="0 0 90 104" role="img" aria-label="Koçtaş">
     <path fill="#e8590c" d="M45 0 90 42v62H0V42z" />
     <text x="19" y="98" textLength="86" lengthAdjust="spacingAndGlyphs" transform="rotate(-44 19 98)">koçtaş</text>
+  </svg>
+  <svg v-else-if="variant === 'live'" class="live" viewBox="0 0 98 30" role="img" aria-label="Koçtaş Live">
+    <text x="0" y="24" textLength="50" lengthAdjust="spacingAndGlyphs">koçtaş</text>
+    <text class="live__name" x="53" y="24" textLength="33" lengthAdjust="spacingAndGlyphs">live</text>
+    <path d="M85 9a4 4 0 0 1 4 4M85 5a8 8 0 0 1 8 8M85 1a12 12 0 0 1 12 12" />
   </svg>
   <span v-else class="logo">
     <svg viewBox="0 0 52 54" aria-hidden="true">
@@ -36,6 +41,27 @@ const gradientId = useId()
   fill: #fff;
   font-family: Impact, 'Arial Narrow', Roboto, sans-serif;
   font-size: 27px;
+}
+
+.live {
+  display: block;
+  height: 28px;
+}
+
+.live text {
+  fill: #f05a1a;
+  font-family: Impact, 'Arial Narrow', Roboto, sans-serif;
+  font-size: 24px;
+}
+
+.live .live__name {
+  fill: #1d1d1b;
+}
+
+.live path {
+  fill: none;
+  stroke: #e23b1f;
+  stroke-width: 2;
 }
 
 .logo {
