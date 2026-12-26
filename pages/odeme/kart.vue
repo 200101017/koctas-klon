@@ -9,6 +9,7 @@ const checkout = useCheckoutStore()
 const form = useTemplateRef('form')
 const isPaying = ref(false)
 const failure = ref('')
+const problem = ref('')
 
 const address = computed(() => addresses.items.find((item) => item.id === checkout.addressId))
 
@@ -34,15 +35,8 @@ async function pay({ lastDigits, installments }: { lastDigits: string; installme
     <section class="checkout-panel">
       <h1>Ödeme</h1>
       <p v-if="address"><b>Teslimat:</b> {{ address.title }}, {{ address.district }} / {{ address.city }} <NuxtLink to="/odeme/teslimat"><u>Değiştir</u></NuxtLink></p>
-      <PaymentForm ref="form" :total="summary.total" @pay="pay" />
-      <p v-if="failure" class="failure" role="alert">{{ failure }}</p>
+      <PaymentForm ref="form" :total="summary.total" @pay="pay" @problem="problem = $event" />
     </section>
-    <CheckoutSummary :button-text="isPaying ? 'Ödeme alınıyor...' : 'Siparişi Tamamla'" :disabled="isPaying" @proceed="form?.submit()" />
+    <CheckoutSummary :button-text="isPaying ? 'Ödeme alınıyor...' : 'Siparişi Tamamla'" :disabled="isPaying" :error="problem || failure" @proceed="form?.submit()" />
   </div>
 </template>
-
-<style scoped>
-.failure {
-  color: var(--color-error);
-}
-</style>

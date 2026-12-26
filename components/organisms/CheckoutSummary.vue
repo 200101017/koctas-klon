@@ -1,5 +1,5 @@
 <script setup lang="ts">
-withDefaults(defineProps<{ buttonText: string; disabled?: boolean; allowCoupon?: boolean }>(), { allowCoupon: false })
+withDefaults(defineProps<{ buttonText: string; disabled?: boolean; error?: string; allowCoupon?: boolean }>(), { allowCoupon: false })
 const emit = defineEmits<{ proceed: [] }>()
 
 const { summary } = useCart()
@@ -38,6 +38,7 @@ function applyCoupon() {
     </template>
 
     <BaseButton variant="success" :disabled="disabled" @click="emit('proceed')">{{ buttonText }}</BaseButton>
+    <p v-if="error" class="summary__error" role="alert">{{ error }}</p>
   </aside>
 </template>
 
@@ -64,6 +65,12 @@ form {
   min-height: 44px;
   border: 1px solid var(--color-muted);
   border-radius: 3px;
+}
+
+.summary__error {
+  color: var(--color-error);
+  font-weight: 500;
+  text-align: center;
 }
 
 .coupon {

@@ -1,6 +1,11 @@
 <script setup lang="ts">
 const props = defineProps<{ total: number }>()
-const emit = defineEmits<{ pay: [payment: { lastDigits: string; installments: number }] }>()
+const emit = defineEmits<{
+  pay: [payment: { lastDigits: string; installments: number }]
+  /** Form gönderilemediyse ilk eksik; form doğruysa boş metin */
+  problem: [message: string]
+}>()
+const form = useTemplateRef('form')
 
 const { values, errors, touch, validate } = useFormValidation(
   { holder: '', number: '', expiry: '', cvv: '' },
@@ -29,16 +34,29 @@ const plans = computed(() => [{ months: 1, monthly: props.total, total: props.to
 const hasAccepted = ref(false)
 const consentError = ref('')
 
-function submit() {
+// Kullanıcı bir şeyi düzeltince düğmenin altındaki uyarı kalkar
+watch([values, hasAccepted], () => {
+  consentError.value = ''
+  emit('problem', '')
+})
+
+async function submit() {
   consentError.value = hasAccepted.value ? '' : 'Devam etmek için sözleşmeyi onaylayın'
-  if (!validate() || !hasAccepted.value) return
+  const isValid = validate()
+  emit('problem', errors.value.holder ?? errors.value.number ?? errors.value.expiry ?? errors.value.cvv ?? consentError.value)
+  if (!isValid || !hasAccepted.value) {
+    // Eksik alan ekranın dışında kalabilir; kullanıcı oraya götürülür
+    await nextTick()
+    form.value?.querySelector<HTMLElement>('[aria-invalid="true"], .payment__consent input')?.focus()
+    return
+  }
   emit('pay', { lastDigits: digitsOnly(values.number).slice(-4), installments: installments.value })
 }
 defineExpose({ submit })
 </script>
 
 <template>
-  <form class="payment" novalidate @submit.prevent="submit">
+  <form ref="form" class="payment" novalidate @submit.prevent="submit">
     <p class="payment__note">
       <b>Bu bir ödeme simülasyonudur.</b> Gerçek kart bilgisi girmeyin; para çekilmez.
       Deneme kartı: 4242 4242 4242 4242, ileri bir tarih ve herhangi üç haneli CVV.
@@ -59,7 +77,7 @@ defineExpose({ submit })
       </label>
     </fieldset>
 
-    <BaseCheckbox v-model="hasAccepted" label="Ön bilgilendirme formunu ve mesafeli satış sözleşmesini onaylıyorum." />
+    <BaseCheckbox v-model="hasAccepted" class="payment__consent" :class="{ 'has-error': consentError }" label="Ön bilgilendirme formunu ve mesafeli satış sözleşmesini onaylıyorum." />
     <small v-if="consentError" role="alert">{{ consentError }}</small>
     <button type="submit" hidden>Öde</button>
   </form>
@@ -81,6 +99,11 @@ defineExpose({ submit })
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
+}
+
+.has-error {
+  outline: 1px solid var(--color-error);
+  outline-offset: 4px;
 }
 
 fieldset {
