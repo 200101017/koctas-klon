@@ -3,13 +3,22 @@ useSeoMeta({ title: 'Sipariş Detayı', robots: 'noindex' })
 
 const id = String(useRoute().params.id)
 const { orders, load, cancel } = useOrders()
+const { withStatus } = useOrderStatus()
 const { showToast } = useToast()
 const { status, error, refresh } = useAsyncData(`order-${id}`, load, { lazy: true })
-const order = computed(() => orders.find(id))
+const order = computed(() => {
+  const saved = orders.find(id)
+  return saved && withStatus(saved)
+})
 const isCancelling = ref(false)
 
 async function cancelOrder() {
   if (!order.value || isCancelling.value || !confirm('Sipariş iptal edilsin mi?')) return
+  // Onay penceresi açıkken sipariş kargoya verilmiş olabilir
+  if (currentOrderStatus(order.value) !== 'preparing') {
+    showToast('Sipariş kargoya verildi, iptal edilemez')
+    return
+  }
   isCancelling.value = true
   try {
     await cancel(order.value)
