@@ -2,7 +2,6 @@
 
 Tüm fotoğraflar Wikimedia Commons'tan alındı. Küçültülüp JPEG'e çevrildi; sayfada kırpılarak gösterilebilir.
 CC BY ve CC BY-SA lisanslı olanlarda fotoğrafçının adı belirtilmelidir; bu liste silinmemelidir.
-Fotoğraflar küçültülmüştür. Adı `-kucuk` ile biten dosyalar aynı fotoğrafın slider küçük resmidir.
 
 | Dosya | Kaynak | Fotoğrafçı | Lisans |
 |---|---|---|---|

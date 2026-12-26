@@ -4,17 +4,17 @@
     "label": "Kampanyalar",
     "banners": [
       {
-        "id": "b1",
-        "title": "Evini Yenileyenlere",
-        "highlight": "Gece Fırsatları! 🕰️",
+        "id": "b11",
+        "title": "Yıl Bitmeden",
+        "highlight": "Son Fırsatları Yakala ❄️",
         "buttonText": "ALIŞVERİŞE BAŞLA",
-        "to": "/kampanya/gece-firsatlari",
-        "artTitle": "GECEYE ÖZEL İNDİRİM",
-        "artSubtitle": "22.00 – 08.00 saatleri arasında",
+        "to": "/kampanya/sahane-cuma",
+        "artTitle": "YILIN SON İNDİRİMLERİ",
+        "artSubtitle": "Stoklarla sınırlı",
         "image": {
-          "name": "banner-b1",
-          "icon": "🌙",
-          "background": "linear-gradient(135deg, #0b1445, #27408f)"
+          "name": "vitrin-p1",
+          "icon": "❄️",
+          "background": "linear-gradient(135deg, #0b6aa8, #7cc7ee)"
         }
       },
       {
@@ -32,31 +32,17 @@
         }
       },
       {
-        "id": "b3",
-        "title": "Ustanın Tercihi",
-        "highlight": "El Aletlerinde Fırsat",
-        "buttonText": "HEMEN KEŞFET",
-        "to": "/kampanya/el-aletleri",
-        "artTitle": "TAMİR ZAMANI",
-        "artSubtitle": "Setlerde avantajlı fiyatlar",
+        "id": "b12",
+        "title": "Hafta Sonuna Özel",
+        "highlight": "Mega Fırsatlar 🧡",
+        "buttonText": "FIRSATLARI GÖR",
+        "to": "/kampanya/firsat-urunleri",
+        "artTitle": "MEGA HAFTA SONU",
+        "artSubtitle": "Seçili ürünlerde indirim",
         "image": {
-          "name": "banner-b3",
-          "icon": "🧰",
-          "background": "linear-gradient(135deg, #c2410c, #fb8b3c)"
-        }
-      },
-      {
-        "id": "b4",
-        "title": "Tatlı Uykular",
-        "highlight": "Yatak Odası Günleri",
-        "buttonText": "ÜRÜNLERİ GÖR",
-        "to": "/kampanya/yatak-odasi",
-        "artTitle": "RAHAT BİR UYKU",
-        "artSubtitle": "Yatak, baza ve tekstil",
-        "image": {
-          "name": "banner-b4",
-          "icon": "🛏️",
-          "background": "linear-gradient(135deg, #5b2a6e, #a35bb5)"
+          "name": "vitrin-p12",
+          "icon": "🛍️",
+          "background": "linear-gradient(135deg, #3b1a94, #7c3aed)"
         }
       },
       {
@@ -74,6 +60,34 @@
         }
       },
       {
+        "id": "b4",
+        "title": "Tatlı Uykular",
+        "highlight": "Yatak Odası Günleri",
+        "buttonText": "ÜRÜNLERİ GÖR",
+        "to": "/kampanya/yatak-odasi",
+        "artTitle": "RAHAT BİR UYKU",
+        "artSubtitle": "Yatak, baza ve tekstil",
+        "image": {
+          "name": "banner-b4",
+          "icon": "🛏️",
+          "background": "linear-gradient(135deg, #5b2a6e, #a35bb5)"
+        }
+      },
+      {
+        "id": "b1",
+        "title": "Evini Yenileyenlere",
+        "highlight": "Gece Fırsatları! 🕰️",
+        "buttonText": "ALIŞVERİŞE BAŞLA",
+        "to": "/kampanya/gece-firsatlari",
+        "artTitle": "GECEYE ÖZEL İNDİRİM",
+        "artSubtitle": "22.00 – 08.00 saatleri arasında",
+        "image": {
+          "name": "banner-b1",
+          "icon": "🌙",
+          "background": "linear-gradient(135deg, #0b1445, #27408f)"
+        }
+      },
+      {
         "id": "b6",
         "title": "Herkesin Aldığı",
         "highlight": "Yılın Çok Satanları",
@@ -85,6 +99,48 @@
           "name": "banner-b6",
           "icon": "🏆",
           "background": "linear-gradient(135deg, #1d4ed8, #60a5fa)"
+        }
+      },
+      {
+        "id": "b13",
+        "title": "Evinin Işığını Yenile",
+        "highlight": "Aydınlatma Günleri 💡",
+        "buttonText": "MODELLERİ GÖR",
+        "to": "/kategori/avizeler",
+        "artTitle": "SÜPER FIRSATLAR",
+        "artSubtitle": "Avize ve lambalarda",
+        "image": {
+          "name": "kategori-avizeler",
+          "icon": "💡",
+          "background": "linear-gradient(135deg, #2b2420, #6b5746)"
+        }
+      },
+      {
+        "id": "b14",
+        "title": "Soğuk Günlere Hazır Ol",
+        "highlight": "Sıcacık Fiyatlar 🔥",
+        "buttonText": "ÜRÜNLERİ KEŞFET",
+        "to": "/kategori/elektrikli-isiticilar",
+        "artTitle": "TURUNCU TREND ALARMI",
+        "artSubtitle": "Isıtıcılarda büyük fırsat",
+        "image": {
+          "name": "vitrin-p6",
+          "icon": "🔥",
+          "background": "linear-gradient(135deg, #ff6a00, #a51200)"
+        }
+      },
+      {
+        "id": "b3",
+        "title": "Ustanın Tercihi",
+        "highlight": "El Aletlerinde Fırsat",
+        "buttonText": "HEMEN KEŞFET",
+        "to": "/kampanya/el-aletleri",
+        "artTitle": "TAMİR ZAMANI",
+        "artSubtitle": "Setlerde avantajlı fiyatlar",
+        "image": {
+          "name": "banner-b3",
+          "icon": "🧰",
+          "background": "linear-gradient(135deg, #c2410c, #fb8b3c)"
         }
       }
     ]

@@ -12,9 +12,6 @@ const banners = computed(() => props.groups[groupIndex.value]?.banners ?? [])
 const current = computed(() => banners.value[index.value])
 const currentPhoto = computed(() => current.value && findImage(current.value.image.name))
 
-/** Küçük resimler için hazırlanan küçük dosya; yoksa asıl fotoğraf */
-const findThumbnail = (name: string) => findImage(`${name}-kucuk`) ?? findImage(name)
-
 function selectGroup(next: number) {
   groupIndex.value = next
   index.value = 0
@@ -74,11 +71,9 @@ onBeforeUnmount(() => clearInterval(timer))
         </span>
         <span class="slide__art" :style="{ background: current.image.background }">
           <span class="slide__count">{{ index + 1 }} / {{ banners.length }}</span>
-          <img v-if="currentPhoto" class="slide__photo" :src="currentPhoto" :alt="current.artTitle" fetchpriority="high">
-          <template v-else>
-            <span class="slide__copy"><b>{{ current.artTitle }}</b>{{ current.artSubtitle }}</span>
-            <span class="slide__icon" aria-hidden="true">{{ current.image.icon }}</span>
-          </template>
+          <img v-if="currentPhoto" class="slide__photo" :src="currentPhoto" alt="" fetchpriority="high">
+          <span v-else class="slide__icon" aria-hidden="true">{{ current.image.icon }}</span>
+          <span class="slide__copy"><b>{{ current.artTitle }}</b><span>{{ current.artSubtitle }}</span></span>
         </span>
       </NuxtLink>
 
@@ -94,8 +89,7 @@ onBeforeUnmount(() => clearInterval(timer))
           :aria-label="banner.artTitle"
           @click="index = i"
         >
-          <img v-if="findThumbnail(banner.image.name)" :src="findThumbnail(banner.image.name)" alt="">
-          <template v-else>{{ banner.artTitle }}</template>
+          {{ banner.artTitle }}
         </button>
         <button class="thumbs__arrow" type="button" aria-label="Sonraki slayt" @click="move(1)"><BaseIcon name="arrow-right" :size="16" /></button>
       </div>
@@ -181,36 +175,54 @@ onBeforeUnmount(() => clearInterval(timer))
 
 .slide__art {
   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 48px;
+  display: grid;
+  grid-template-columns: 52% 1fr;
+  gap: 8px;
+  min-width: 0;
+  padding: 8px;
   color: #fff;
 }
 
 .slide__photo {
-  position: absolute;
-  inset: 0;
   width: 100%;
-  height: 100%;
+  height: 370px;
+  border-radius: 6px;
   object-fit: cover;
 }
 
 .slide__copy {
-  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 8px;
+  padding: 16px;
+  border: 1px solid rgb(255 255 255 / 55%);
+  border-radius: 6px;
+  text-align: center;
+}
+
+.slide__copy > span {
+  padding: 6px 16px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  font-size: 15px;
 }
 
 .slide__copy b {
-  display: block;
-  margin-bottom: 12px;
-  font-size: 48px;
-  line-height: 1.05;
+  font-family: Impact, 'Arial Narrow', Roboto, sans-serif;
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 1.08;
+  text-shadow: 0 3px 0 rgb(0 0 0 / 25%);
 }
 
 .slide__icon {
-  font-size: 170px;
+  align-self: center;
+  font-size: 150px;
   line-height: 1;
+  text-align: center;
 }
 
 .thumbs {
@@ -234,18 +246,14 @@ onBeforeUnmount(() => clearInterval(timer))
 .thumbs__item {
   width: 70px;
   height: 50px;
-  padding: 2px;
+  padding: 3px;
+  overflow: hidden;
   border-radius: 6px;
   color: #fff;
-  font-size: 9px;
-  font-weight: 700;
-}
-
-.thumbs__item img {
-  width: 100%;
-  height: 100%;
-  border-radius: 4px;
-  object-fit: cover;
+  font-family: Impact, 'Arial Narrow', Roboto, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.1;
 }
 
 .thumbs__item.active {
@@ -273,7 +281,16 @@ onBeforeUnmount(() => clearInterval(timer))
   }
 
   .slide__icon {
-    font-size: 110px;
+    font-size: 90px;
+  }
+
+  .thumbs {
+    gap: 8px;
+  }
+
+  .thumbs__item {
+    width: 60px;
+    font-size: 10px;
   }
 }
 
@@ -290,7 +307,10 @@ onBeforeUnmount(() => clearInterval(timer))
 
   .slide__art {
     height: 180px;
-    padding: 24px;
+  }
+
+  .slide__photo {
+    height: 164px;
   }
 
   .slide__count {
@@ -306,7 +326,14 @@ onBeforeUnmount(() => clearInterval(timer))
   }
 
   .slide__copy {
-    font-size: 13px;
+    gap: 8px;
+    margin: 0;
+    padding: 8px;
+  }
+
+  .slide__copy > span {
+    padding: 3px 8px;
+    font-size: 11px;
   }
 
   .slide__copy b {
@@ -314,7 +341,7 @@ onBeforeUnmount(() => clearInterval(timer))
   }
 
   .slide__icon {
-    font-size: 80px;
+    font-size: 70px;
   }
 
   .slide__text {
