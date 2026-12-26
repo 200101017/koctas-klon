@@ -3,11 +3,14 @@ import type { CartItem } from '~/types/cart'
 
 const props = defineProps<{ item: Pick<CartItem, 'productId' | 'brand' | 'name' | 'image'> }>()
 const isOpen = defineModel<boolean>({ required: true })
-const { save } = useReviews()
+const emit = defineEmits<{ saved: [] }>()
+const { reviews, save } = useReviews()
 const { showToast } = useToast()
 
-const { values, errors, touch, validate } = useFormValidation({ text: '' }, { text: [minLength(10, 'En az 10 karakter yazın')] })
-const rating = ref(5)
+// Daha önce yazılmış yorum varsa onunla başlar; ürün başına bir yorum tutulur
+const previous = reviews.find(props.item.productId)
+const { values, errors, touch, validate } = useFormValidation({ text: previous?.text ?? '' }, { text: [minLength(10, 'En az 10 karakter yazın')] })
+const rating = ref(previous?.rating ?? 5)
 const isPending = ref(false)
 
 async function submit() {
@@ -16,6 +19,7 @@ async function submit() {
   try {
     await save(props.item, rating.value, values.text.trim())
     isOpen.value = false
+    emit('saved')
     showToast('Değerlendirmeniz yayınlandı')
   } catch {
     showToast('Değerlendirme kaydedilemedi, tekrar deneyin')

@@ -44,8 +44,9 @@ function toggleFavorite() {
 
 // Üye yorumları Firestore'dan tarayıcıda okunur ve Express'ten gelenlerin üstünde gösterilir
 const { getForProduct } = useReviews()
-const { data: memberReviews } = useAsyncData(`member-reviews-${id}`, () => getForProduct(id), { server: false, lazy: true })
+const { data: memberReviews, refresh: refreshReviews } = useAsyncData(`member-reviews-${id}`, () => getForProduct(id), { server: false, lazy: true })
 const allReviews = computed(() => [...(memberReviews.value ?? []), ...reviews].sort((a, b) => b.date.localeCompare(a.date)))
+const ratedProduct = computed(() => combineRating(product, (memberReviews.value ?? []).map((review) => review.rating)))
 
 const activeTab = ref('info')
 function openTab(tab: string) {
@@ -72,7 +73,7 @@ useSeoMeta({ title, description: product.description, ogTitle: title, ogDescript
           v-model:options="options"
           v-model:quantity="quantity"
           v-model:delivery="delivery"
-          :product="product"
+          :product="ratedProduct"
           :is-favorite="favorites.has(id)"
           @add="addSelection"
           @toggle-favorite="toggleFavorite"
@@ -81,11 +82,11 @@ useSeoMeta({ title, description: product.description, ogTitle: title, ogDescript
       </div>
     </div>
     <ProductSlider v-if="similar.length" title="Benzer Ürünler" :to="`/kategori/${product.categorySlug}`" :products="similar" />
-    <ProductTabs v-model="activeTab" :product="product" :reviews="allReviews" />
+    <ProductTabs v-model="activeTab" :product="ratedProduct" :reviews="allReviews" @reviewed="refreshReviews()" />
     <RecentlyViewed :current-id="id" />
     <ProductSlider title="Bu Ürünle Birlikte Satın Alınanlar" to="/kampanya/cok-satanlar" :products="boughtTogether" />
 
-    <ProductStickyBar v-if="isOverviewPast" :product="product" @add="addSelection" @show-reviews="openTab('reviews')" />
+    <ProductStickyBar v-if="isOverviewPast" :product="ratedProduct" @add="addSelection" @show-reviews="openTab('reviews')" />
     <SimilarDock v-if="isOverviewPast && similar.length" :products="similar" />
   </div>
 </template>

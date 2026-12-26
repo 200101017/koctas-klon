@@ -2,6 +2,7 @@
 import type { CustomerReview, ProductDetail } from '~/types/catalog'
 
 const props = defineProps<{ product: ProductDetail; reviews: CustomerReview[] }>()
+const emit = defineEmits<{ reviewed: [] }>()
 const activeTab = defineModel<string>({ required: true })
 
 const tabs = computed(() => [
@@ -50,12 +51,7 @@ const installments = computed(() => getInstallments(props.product.price))
         <p v-else-if="activeSection === 'delivery'">Siparişiniz tahmini 2-4 iş günü içinde kargoya verilir. Dilerseniz mağazadan ücretsiz teslim alabilirsiniz.</p>
         <p v-else>{{ warranty ? `Garanti süresi: ${warranty}.` : 'Bu ürün için garanti bilgisi bulunmuyor.' }}</p>
       </div>
-      <div v-else-if="activeTab === 'reviews'">
-        <p class="average"><strong>{{ product.rating }}</strong> <BaseRating :value="product.rating" /> {{ product.reviewCount }} değerlendirme</p>
-        <p v-if="reviews.length">En yeni {{ reviews.length }} yorum:</p>
-        <p v-else>Bu ürüne henüz yorum yapılmamış.</p>
-        <CustomerReviewItem v-for="review in reviews" :key="review.id" :review="review" />
-      </div>
+      <ProductReviews v-else-if="activeTab === 'reviews'" :product="product" :reviews="reviews" @saved="emit('reviewed')" />
       <table v-else-if="activeTab === 'installments'">
         <caption><NuxtLink to="/taksitler"><u>Kartlara göre taksit seçenekleri</u></NuxtLink></caption>
         <thead><tr><th>Taksit</th><th>Aylık</th><th>Toplam</th></tr></thead>
@@ -124,14 +120,6 @@ const installments = computed(() => getInstallments(props.product.price))
 .info nav [aria-pressed='true'] {
   background: var(--color-surface);
   font-weight: 700;
-}
-
-.average {
-  margin-bottom: 12px;
-}
-
-.average strong {
-  font-size: 28px;
 }
 
 table {

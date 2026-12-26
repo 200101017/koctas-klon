@@ -4,6 +4,7 @@ import type { CartItem } from '~/types/cart'
 useSeoMeta({ title: 'Ürün Değerlendirmelerim', robots: 'noindex' })
 
 const { orders, load: loadOrders } = useOrders()
+const { withStatus } = useOrderStatus()
 const { reviews, load: loadReviews, remove } = useReviews()
 const { showToast } = useToast()
 const { status, error, refresh } = useAsyncData('my-reviews', async () => {
@@ -11,9 +12,9 @@ const { status, error, refresh } = useAsyncData('my-reviews', async () => {
   return true
 }, { lazy: true })
 
-/** Satın alınmış ama henüz yorum yazılmamış ürünler */
+/** Teslim edilmiş ama henüz yorum yazılmamış ürünler */
 const waiting = computed(() => {
-  const items = orders.items.filter((order) => order.status !== 'cancelled').flatMap((order) => order.items)
+  const items = orders.items.filter((order) => withStatus(order).status === 'delivered').flatMap((order) => order.items)
   const unique = new Map(items.map((item) => [item.productId, item]))
   return [...unique.values()].filter((item) => !reviews.find(item.productId))
 })
@@ -42,7 +43,7 @@ async function removeReview(id: string) {
       <BaseButton @click="refresh()">Tekrar Dene</BaseButton>
     </EmptyState>
     <BaseSkeleton v-else-if="status !== 'success'" class="skeleton" />
-    <EmptyState v-else-if="!waiting.length && !reviews.items.length" icon="⭐" title="Değerlendirilecek ürün yok" text="Satın aldığınız ürünler burada listelenir." />
+    <EmptyState v-else-if="!waiting.length && !reviews.items.length" icon="⭐" title="Değerlendirilecek ürün yok" text="Ürünleriniz teslim edilince burada listelenir." />
     <div v-else class="account-list">
       <template v-if="waiting.length">
         <h2>Değerlendirme Bekleyenler</h2>
