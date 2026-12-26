@@ -37,7 +37,7 @@ Nuxt 3, Vue 3 (Composition API), TypeScript (strict), Pinia, Express (yerel JSON
 
 - Options API kullanma.
 - `json-server` gibi hazır API araçları kullanma.
-- Koçtaş'ın fotoğraflarını veya metinlerini kopyalama; sitesine otomatik istek atma. Logo ve Kundu görseli istisnadır: öğretim üyesi izin verdi (öğrencinin aktardığı).
+- Koçtaş'ın fotoğraflarını veya metinlerini kopyalama; sitesine otomatik istek atma. Logo, Kundu görseli ve ana sayfadaki tanıtım yazısı istisnadır: öğretim üyesi izin verdi (öğrencinin aktardığı).
 - Gizli anahtar isteme, okuma veya koda yazma. `.env` dosyasını açma; yalnızca `.env.example` düzenlenir.
 - Var olduğunu doğrulamadığın paket veya API kullanma.
 - Gerçek ödeme entegrasyonu ekleme.
