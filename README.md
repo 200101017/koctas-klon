@@ -79,4 +79,12 @@ Modlar `nuxt.config.ts` içindeki `routeRules` ile belirlenir.
 [KAYNAKLAR.md](assets/images/KAYNAKLAR.md) dosyasındadır. Koçtaş, kart ve uygulama mağazası logoları SVG olarak yeniden çizildi, Kundu görseli Koçtaş'a aittir;
 hepsi yalnızca bu ödev için, öğretim üyesinin izniyle kullanılır. Ürünler, fiyatlar, yorumlar ve mağazalar örnektir.
 
+## Bilinen eksikler
+
+- Ödeme ve teslimat simülasyondur; gerçek para çekilmez, kargo yoktur.
+- Sipariş tutarı ve değerlendirme şartı tarayıcıda denetlenir; gerçek bir mağazada bunu sunucu yapmalıdır.
+- Mağaza, kurumsal metin ve ürün verileri örnektir; başvuru formları kaydedilmez.
+- Canlı yayın sayfasında gerçek video yoktur; Kundu hazır yanıtlarla çalışır.
+- Bazı ürünler aynı fotoğrafı paylaşır, dört ürünün fotoğrafı yoktur.
+
 Yapay zeka kullanımı [AI-LOG.md](AI-LOG.md) dosyasında kayıtlıdır.
