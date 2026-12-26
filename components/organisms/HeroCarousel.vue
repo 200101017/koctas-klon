@@ -51,7 +51,8 @@ onBeforeUnmount(() => clearInterval(timer))
     @focusin="isPaused = true"
     @focusout="isPaused = false"
   >
-    <div class="container">
+    <HeroPattern />
+    <div class="container hero__content">
       <div class="hero__tabs">
         <button
           v-for="(group, i) in groups"
@@ -104,8 +105,14 @@ onBeforeUnmount(() => clearInterval(timer))
 
 <style scoped>
 .hero {
+  position: relative;
+  overflow: hidden;
   padding-block: 20px;
   background: linear-gradient(100deg, #fdeee8, #ece8f8 55%, #f8e6ee);
+}
+
+.hero__content {
+  position: relative;
 }
 
 .hero__tabs {
