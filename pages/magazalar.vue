@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { storeList } from '~/config/stores'
+import type { Store } from '~/types/content'
 
 const title = 'Mağazalar'
 const description = 'Size yakın mağazayı bulun; çalışma saatlerini ve sunulan hizmetleri görün.'
@@ -17,9 +18,22 @@ const cityStores = computed(() => storeList.filter((store) => store.city === cit
 const cityOptions = toOptions(storeList.map((store) => store.city))
 const districtOptions = computed(() => toOptions(cityStores.value.map((store) => store.district)))
 const stores = computed(() => cityStores.value.filter((store) => !district.value || store.district === district.value))
+const selected = ref<Store>()
+const openInfo = ref('')
 watch(city, () => {
   district.value = ''
 })
+watch(stores, () => {
+  selected.value = undefined
+  openInfo.value = ''
+})
+
+/** Her seferinde yeni nesne verilir; aynı mağazaya tekrar basınca da harita ona döner */
+function show(store: Store) {
+  selected.value = { ...store }
+}
+
+const directionsTo = (store: Store) => `https://www.google.com/maps/dir/?api=1&destination=${store.latitude},${store.longitude}`
 
 const ui = useUiStore()
 const { location } = useDeliveryLocation()
@@ -50,23 +64,32 @@ function applySavedLocation() {
         <h1>Mağaza Bul</h1>
         <p>En yakınınızdaki mağazaları bulmak için il/ilçe seçin veya <button type="button" @click="applySavedLocation">konumunuzu kullanın</button>.</p>
         <label>İl * <BaseSelect v-model="city" label="İl" :options="cityOptions" /></label>
-        <label>İlçe <BaseSelect v-model="district" label="İlçe" :options="districtOptions" :disabled="!city" /></label>
+        <label>İlçe * <BaseSelect v-model="district" label="İlçe" :options="districtOptions" :disabled="!city" /></label>
         <p v-if="hasNoStoreNearby && !city" role="status">Kayıtlı konumunuzun ilinde mağaza bulunmuyor.</p>
+        <section v-if="city" aria-live="polite">
+          <h2 class="count">Toplam {{ stores.length }} Mağaza</h2>
+          <ul class="stores">
+            <li v-for="store in stores" :key="store.name" :class="{ 'is-selected': store.name === selected?.name }">
+              <h3>{{ store.name }}</h3>
+              <p>{{ store.address }}<br>{{ store.district }} / {{ store.city }}</p>
+              <div class="stores__links">
+                <a :href="directionsTo(store)" target="_blank" rel="noopener">Yol Tarifi</a>
+                <button type="button" @click="show(store)">Haritada Göster</button>
+                <button type="button" :aria-expanded="openInfo === store.name" @click="openInfo = openInfo === store.name ? '' : store.name">Mağaza Bilgileri</button>
+              </div>
+              <p v-if="openInfo === store.name" class="stores__info">Her gün {{ store.hours }}<br>Hizmetler: {{ store.services.join(', ') }}</p>
+              <BaseIcon class="stores__arrow" name="chevron-right" :size="16" />
+            </li>
+          </ul>
+        </section>
       </div>
       <div v-if="!city" class="radar">
-        <span aria-hidden="true">📍</span>
-        <p>Mağazaların konumu burada görüntülenecektir.</p>
+        <StoreMap :stores="storeList" still />
+        <p>Mağazaların konumu burada görüntülenecektir...</p>
       </div>
-      <ul v-else class="stores">
-        <li v-for="store in stores" :key="store.name">
-          <h2>{{ store.name }}</h2>
-          <p><BaseIcon name="pin" :size="16" /> {{ store.district }} / {{ store.city }}</p>
-          <p>Her gün {{ store.hours }}</p>
-          <p class="services"><span v-for="service in store.services" :key="service">{{ service }}</span></p>
-        </li>
-      </ul>
+      <StoreMap v-else class="finder__map" :stores="stores" :selected="selected" @select="show" />
     </div>
-    <p class="note">Listelenen mağazalar örnektir.</p>
+    <p class="note">Listelenen mağazalar ve adresler örnektir.</p>
   </div>
 </template>
 
@@ -102,8 +125,9 @@ function applySavedLocation() {
 
 .finder {
   display: grid;
-  grid-template-columns: 440px minmax(0, 1fr);
-  gap: 60px;
+  grid-template-columns: 442px minmax(0, 1fr);
+  align-items: start;
+  gap: 98px;
 }
 
 .form {
@@ -130,60 +154,59 @@ label {
   display: grid;
   place-content: center;
   justify-items: center;
-  min-height: 420px;
+  height: 492px;
   background: repeating-radial-gradient(circle, transparent 0 58px, #e6e6e6 59px 60px, transparent 61px);
   mask-image: radial-gradient(circle, #000 60%, transparent 75%);
-}
-
-.radar span {
-  display: grid;
-  place-items: center;
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  background: #d8dbe0;
-  font-size: 44px;
 }
 
 .radar p {
   margin-top: 16px;
   padding: 7px 16px;
-  border-radius: 6px;
+  border-radius: 16px;
   background: #6e6e6e;
   color: #fff;
 }
 
-.stores {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  align-content: start;
-  gap: 16px;
+.count {
+  padding-block: 12px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: 14px;
+  font-weight: 500;
 }
 
 .stores li {
+  position: relative;
   display: grid;
-  gap: 8px;
-  padding: 20px;
-  border: 1px solid var(--color-border);
-  border-radius: 4px;
+  gap: 10px;
+  padding: 16px 48px 16px 15px;
+  border-bottom: 1px solid var(--color-border);
 }
 
-.stores h2 {
-  font-size: 16px;
+.stores .is-selected {
+  background: var(--color-primary-soft);
 }
 
-.stores p {
+.stores h3 {
+  font-size: 15px;
+}
+
+.stores__links {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
+  gap: 6px 22px;
+  font-size: 12px;
 }
 
-.services span {
-  padding: 3px 8px;
-  border-radius: 3px;
-  background: var(--color-surface-strong);
-  font-size: 12px;
+.stores__links > * {
+  text-decoration: underline;
+}
+
+.stores__arrow {
+  position: absolute;
+  top: 50%;
+  right: 22px;
+  translate: 0 -50%;
 }
 
 .note {
@@ -196,6 +219,10 @@ label {
   .finder {
     grid-template-columns: minmax(0, 1fr);
     gap: 24px;
+  }
+
+  .finder__map {
+    height: 380px;
   }
 }
 </style>

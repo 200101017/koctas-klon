@@ -33,6 +33,12 @@ export interface Store {
   name: string
   city: string
   district: string
+  address: string
+  /** Haritadaki yer: enlem ve boylam */
+  latitude: number
+  longitude: number
+  /** Küçük mahalle mağazası (Koçtaş Fix) */
+  isFix?: boolean
   hours: string
   services: string[]
 }
@@ -79,4 +85,15 @@ export interface Chat {
   title: string
   topic: string
   messages: ChatMessage[]
+}
+
+/** Çizilmiş yüz resminin renkleri ve ayrıntıları */
+export interface AvatarLook {
+  background: string
+  skin: string
+  hair: string
+  shirt: string
+  hasLongHair?: boolean
+  hasBeard?: boolean
+  hasGlasses?: boolean
 }

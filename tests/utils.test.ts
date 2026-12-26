@@ -4,6 +4,7 @@ import { defaultOptions } from '~/utils/defaultOptions'
 import { formatDate } from '~/utils/formatDate'
 import { formatPrice } from '~/utils/formatPrice'
 import { getInstallments } from '~/utils/installments'
+import { fitMap, toPixel } from '~/utils/mapProjection'
 import { safeRedirect } from '~/utils/safeRedirect'
 
 describe('yardımcı işlevler', () => {
@@ -32,5 +33,14 @@ describe('yardımcı işlevler', () => {
   it('Firebase hatasını Türkçe söyler', () => {
     const error = Object.assign(new Error('x'), { code: 'auth/invalid-credential' })
     expect(authErrorMessage(error)).toBe('E-posta veya şifre hatalı.')
+  })
+
+  it('harita bütün mağazaların sığdığı yakınlığı seçer', () => {
+    expect(toPixel({ latitude: 0, longitude: 0 }, 1)).toEqual({ x: 256, y: 256 })
+    const near = { latitude: 40.2, longitude: 29 }
+    expect(fitMap([near]).zoom).toBe(13)
+    const far = fitMap([near, { latitude: 41, longitude: 39.7 }])
+    expect(far.zoom).toBeLessThan(8)
+    expect(far.x).toBeGreaterThan(toPixel(near, far.zoom).x)
   })
 })
