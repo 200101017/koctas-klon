@@ -6,7 +6,7 @@
 
 Koçtaş'ın internet sitesinin ön yüzü Nuxt 3, Vue 3, TypeScript ve Pinia ile yeniden geliştirildi. Ürün, kategori, marka ve
 kampanya verisi Express ile yazılan 17 uçlu yerel bir API'den gelir. Üyelik, sepet, favori, adres, sipariş ve yorumlar
-Firebase'de tutulur. Projede 73 sayfa dosyası, 4 layout, 111 bileşen, 10 Pinia store ve 4 route middleware vardır.
+Firebase'de tutulur. Projede 73 sayfa dosyası, 4 layout, 112 bileşen, 10 Pinia store ve 4 route middleware vardır.
 
 Herkese açık sayfalar sunucuda (SSR), bilgi sayfaları build sırasında (SSG), sepet ve hesap sayfaları tarayıcıda (CSR) oluşturulur.
 

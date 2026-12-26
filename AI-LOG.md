@@ -206,3 +206,12 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Doğrulama:** QR kod okuyucuyla denendi, mobil uygulama sayfasının adresini veriyor. Masaüstü ve telefon genişliğinde alt menüye bakıldı. Testler (35), `typecheck`, `build` ve `generate` hatasız.
 - **Değerlendirme:** Logolar yaklaşık çizimlerdir, yazı tipleri asıllarıyla aynı değildir. Tanıtım metnini ajan yazdı; kuruluş yılları Koçtaş'ın sayfasından alındı. Koçtaş'ta QR kodun altında resmî kayıt (ETBİS) ibaresi vardır; bu proje kayıtlı olmadığı için yazılmadı.
 - **Elle yapılan düzeltmeler:** Yok.
+
+## Kayıt 21: Slider arka planı
+
+- **Tarih:** 26.12.2026
+- **İstem (özet):** Öğrenci ekran görüntüsü atıp ana sayfadaki slider'ın etrafına Koçtaş'taki "KOÇTAŞ'TA VAR YA!" yazılı kaplamanın eklenmesini istedi.
+- **Üretilen çıktı:** `HeroPattern` bileşeni eklendi. Yazılar SVG eğrileri üzerinde (`textPath`) akar.
+- **Doğrulama:** Aynı pencere genişliğinde Koçtaş'ın sayfasıyla yan yana bakıldı. Testler, `typecheck`, `build` ve `generate` çalıştırıldı.
+- **Değerlendirme:** Koçtaş'ın resim dosyası indirilmedi, desen yeniden çizildi. Yazı tipi yakındır, aynısı değildir. Telefonda gösterilmez.
+- **Elle yapılan düzeltmeler:** Yok.
