@@ -1,6 +1,7 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useSeoMeta({ title: 'Şifre Sıfırlama', robots: 'noindex' })
+const description = 'Şifrenizi e-posta adresinize gelen bağlantıyla yenileyin.'
+useSeoMeta({ title: 'Şifre Sıfırlama', description, ogTitle: 'Şifre Sıfırlama', ogDescription: description, robots: 'noindex' })
 
 const { sendResetEmail } = useAuth()
 const { values, errors, touch, validate } = useFormValidation({ email: '' }, { email: [emailAddress] })

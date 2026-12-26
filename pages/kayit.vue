@@ -1,6 +1,7 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useSeoMeta({ title: 'Üye Ol', robots: 'noindex' })
+const description = 'Ücretsiz üye olun, sipariş verin ve fırsatlardan yararlanın.'
+useSeoMeta({ title: 'Üye Ol', description, ogTitle: 'Üye Ol', ogDescription: description, robots: 'noindex' })
 const route = useRoute()
 </script>
 

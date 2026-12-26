@@ -1,6 +1,7 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useSeoMeta({ title: 'Giriş Yap', robots: 'noindex' })
+const description = 'Koçtaş hesabınıza giriş yapın, siparişlerinizi ve favorilerinizi görün.'
+useSeoMeta({ title: 'Giriş Yap', description, ogTitle: 'Giriş Yap', ogDescription: description, robots: 'noindex' })
 const route = useRoute()
 </script>
 

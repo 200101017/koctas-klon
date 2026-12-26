@@ -3,7 +3,8 @@ import type { CartItem } from '~/types/cart'
 import { getSeller } from '~/config/sellers'
 
 definePageMeta({ layout: 'checkout' })
-useSeoMeta({ title: 'Sepetim', robots: 'noindex' })
+const description = 'Sepetinizdeki ürünleri görün ve alışverişinizi tamamlayın.'
+useSeoMeta({ title: 'Sepetim', description, ogTitle: 'Sepetim', ogDescription: description, robots: 'noindex' })
 
 const { cart } = useCart()
 const auth = useAuthStore()
