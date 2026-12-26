@@ -272,5 +272,5 @@ Kullanılan araç: Claude Code (Claude Opus 5.6)
 - **Üretilen çıktı:** `currentOrderStatus`, `useOrderStatus`, `combineRating`, `ProductReviews.vue`; ürün sayfasına "Ürünü Değerlendir" düğmesi.
 - **Karar:** Durum Firestore'a yazılmaz, sipariş saatinden hesaplanır. Böylece güvenlik kuralları değişmedi. "Teslim Aldım" düğmesi seçeneği elendi.
 - **Doğrulama:** Deneme siparişi tarayıcıda yaklaşık 5 ve 10. saniyede ilerledi; 1 yıldızlı yorum 4,5 olan ortalamayı 3,3 yaptı. Üç yeni birim testi yazıldı.
-- **Değerlendirme:** Satın alma ve teslim şartı yalnızca arayüzde denetlenir. İptal süresi 5 saniyeye indi.
+- **Değerlendirme:** Satın alma ve teslim şartı yalnızca arayüzde denetlenir. İptal süresi 5 saniyeye indi; öğrenci bunu kısa bulunca ilk aşama 10 saniyeye çıkarıldı.
 - **Elle yapılan düzeltmeler:** Yok.

@@ -7,9 +7,9 @@ const createdAt = '2026-12-26T10:00:00.000Z'
 const after = (seconds: number) => Date.parse(createdAt) + seconds * 1000
 
 describe('sipariş durumu', () => {
-  it('beş saniyede bir ilerler', () => {
+  it('10. saniyede kargoya verilir, 15. saniyede teslim edilir', () => {
     const order = { status: 'preparing', createdAt } as const
-    expect([0, 4.9, 5, 9.9, 10, 9999].map((seconds) => currentOrderStatus(order, after(seconds)))).toEqual([
+    expect([0, 9.9, 10, 14.9, 15, 9999].map((seconds) => currentOrderStatus(order, after(seconds)))).toEqual([
       'preparing', 'preparing', 'shipped', 'shipped', 'delivered', 'delivered',
     ])
   })
